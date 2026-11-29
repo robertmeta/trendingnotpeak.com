@@ -1,0 +1,460 @@
+{
+  "date": "2026-11-29",
+  "title": "TNP - 2026-11-29",
+  "intro": "Welcome to Trending Not Peak. It's Sunday, November 29. Today, let a model revisit what it read, answer an agent from your phone, and borrow native speed inside Clojure. This episode uses AI-assisted writing and a synthetic voice. Explore the stories at trending not peak dot com.",
+  "outro": "Three places to start: Pippin to answer agents remotely, Native regions to compile numeric loops, and BugStage to host project discussions. Find the sources at trending not peak dot com. This is Trending Not Peak. Have fun making something useful, and save a few minutes to find out where a little word arithmetic takes you.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-29/trending-not-peak-2026-11-29-kinetic-grid-r2.mp3",
+    "duration_seconds": 633.787143,
+    "bytes": 10143042,
+    "embedded_chapters": 13,
+    "sha256": "cf33086647356b3677b1fa0c82936009320d37a6747dc28c08e63485a8d66234"
+  },
+  "stories": [
+    {
+      "title": "Let a model revisit context before continuing",
+      "script": "First up, Sample-Efficient In-Context Adaptation via Sleep explores a useful kind of pause. Instead of accepting more input, a transformer repeatedly processes recent context, refining its attention memory before generation continues. The researchers pretrained models up to one point two billion parameters with this mechanism. On held-out code, their four-pass model matches the ordinary model's prediction loss with two point three nine times fewer context tokens. Model researchers could investigate learning the patterns of an unfamiliar codebase from fewer examples. This requires a model trained with sleep; it isn't a setting you can switch on in any assistant. The tradeoff also extends beyond generation. The authors say sleep multiplies training computation and makes prompt processing roughly as many times slower as the number of passes. That makes decoding-heavy work especially interesting. A revealing experiment would measure how quickly a model adapts to unfamiliar code, including the time spent reading it.",
+      "why_now": "Submitted November 24, 2026 and highlighted November 28 at 04:00:01-05:00. At 2026-11-29T08:00:05.972465+00:00, the discovery post had 214 likes, 15 replies and 10967 views. The retrieved paper page displayed 147 saves. This is one interest observation, not measured acceleration.",
+      "why_early": "Recent primary research extends sleep mechanisms to transformer in-context adaptation, with models up to 1.2B parameters pretrained on up to 100B tokens. The 2.39x result concerns held-out-code prediction loss. Training and prefill costs increase with recurrence. The author thread says code remains under internal review; independent reproduction is unestablished. Global saturation is unknown within the configured sources.",
+      "watch_next": "Independent evaluations comparing adaptation quality, prefill time, generation latency and training costs on unfamiliar code.",
+      "id": "story-389b4a4fca13",
+      "number": 1,
+      "category": "AI architecture research",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://www.alphaxiv.org/abs/2611.sample-efficient-in-context-adaptation-sleep",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/askalphaxiv/status/2126601997445173303",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-11-28T04:00:01-05:00",
+          "observed_at": "2026-11-29T08:00:05.972465+00:00",
+          "url": "https://www.alphaxiv.org/abs/2611.sample-efficient-in-context-adaptation-sleep",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 214,
+            "comments": 15,
+            "views": 10967,
+            "url": "https://x.com/askalphaxiv/status/2126601997445173303"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-11-29T08:00:05.972465+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Answer a waiting agent from your phone",
+      "script": "Closer to your own workflow, Pippin gives a waiting agent a way to reach you away from the computer. Start a browser room, bring in the agent, then open that room on your phone. Developers could use Pippin to answer agents remotely when a bounded task needs a decision. It supports agents that can run a script or use MCP, including Claude Code, Codex and OpenCode. The script route requires Node twenty-two or newer. Pippin describes end-to-end encrypted messages and signed replies, while its server retains metadata including message sizes and times. Anyone with the room link can read its history, so that link deserves care. On iPhone, notifications require adding the site to your Home Screen. Start with a harmless question about a test task. Check which device receives the request, who can answer it, and whether the agent resumes with the choice you actually made.",
+      "why_now": "Show HN introduced Pippin November 28, 2026 at 18:17:58+00:00. The discussion had 40 points and 23 comments at 2026-11-29T08:00:05.972465+00:00.",
+      "why_early": "A fresh public introduction supplies browser rooms, a dependency-free client file and an MCP route for agent communication. Encryption and reply-authentication behavior are project descriptions without independent security validation. Rooms expire thirty days after the last message or when closed.",
+      "watch_next": "Independent checks of device enrollment, reply authentication, notification delivery and agent resumption.",
+      "id": "story-e9cdf64c96a0",
+      "number": 2,
+      "category": "Agent communication tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://pippin.chat",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50680411",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-11-28T18:17:58+00:00",
+          "observed_at": "2026-11-29T08:00:05.972465+00:00",
+          "url": "https://pippin.chat",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 40,
+            "comments": 23,
+            "url": "https://news.ycombinator.com/item?id=50680411"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-11-29T08:00:05.972465+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Compile a numeric corner of Clojure into C",
+      "script": "Turning to language experiments, Native regions adds a small compiled escape hatch inside Jolt's Clojure environment. You write a numeric subset of Clojure inside a native macro. A build compiles that region into C and links it into the binary; an interactive session compiles it when the call site first loads. Developers working on array-heavy calculations could use Native regions to compile numeric loops while keeping surrounding code in the higher-level language. The interesting boundary is the data. Regions borrow the storage of Jolt's existing arrays directly, avoiding the allocation and copying the author encountered through ordinary foreign-function calls. An ownership checker tracks allocated arrays and their cleanup. This is a new implementation account, with safety and overhead described by its author. Take one small calculation with a known answer and compare the region with the ordinary implementation. Include tiny inputs, where crossing the language boundary can dominate the work.",
+      "why_now": "The first-person implementation account is dated November 28, 2026. Its Lobsters posting at 14:50:35.186-06:00 had 8 points and 4 comments at 2026-11-29T08:00:05.972465+00:00.",
+      "why_early": "The new mechanism combines a numeric Clojure subset, C compilation, direct borrowing of Jolt array storage and ownership checking inspired by Carp. The author's 6.3x measurement concerns a preliminary static-C comparison, not a demonstrated universal native-region speedup. Independent safety and performance evaluations remain open.",
+      "watch_next": "Examples testing ownership failures, exception cleanup and complete call costs across input sizes.",
+      "id": "story-d9ed052bb1c3",
+      "number": 3,
+      "category": "Programming language experiments",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/vx6ovd/native_regions_borrow_checked",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-11-28T14:50:35.186-06:00",
+          "observed_at": "2026-11-29T08:00:05.972465+00:00",
+          "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 8,
+            "comments": 4,
+            "url": "https://lobste.rs/s/vx6ovd/native_regions_borrow_checked"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-11-29T08:00:05.972465+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Make a local receipt reader question its first answer",
+      "script": "Over at the receipt pile, OpenBMB has highlighted a bookkeeping agent built by community developer Dogukan Urker. It combines three local models: MiniCPM-V four point seven chooses where to inspect, MiniCPM-OCR one point zero reads receipt regions, and MiniCPM-OCR Jev scores those readings. Developers building document-entry tools get an example of using uncertainty to request another look. In the reported demonstration, a low score prompted a closer crop that corrected a misread product name. The agent also checks arithmetic and marks uncertain fields for review. OpenBMB reports that all sixty totals accepted without a review flag were correct on degraded CORD-version-two receipts. That's the accepted subset, and it doesn't tell us how many receipts needed review. The team says all three models fit on one RTX thirty-sixty using ten point two gigabytes of video memory. An interesting next experiment is measuring both correct totals and the amount of human review needed to obtain them.",
+      "why_now": "OpenBMB highlighted the community bookkeeping implementation November 27, 2026 at 08:19:47-05:00. The post had 40 likes, 4 replies and 2561 views at 2026-11-29T08:00:05.972465+00:00.",
+      "why_early": "The fresh contribution is a concrete three-model bookkeeping workflow with selective rereading and human-review flags. The underlying OCR suite was released October 28. Hardware use and the sixty correct accepted totals are lab-reported; the total evaluation size, review rate and independent accuracy are unestablished. This is distinct from prior parcel-search coverage.",
+      "watch_next": "A reproducible receipt evaluation reporting total sample size, acceptance coverage, field errors and review workload.",
+      "id": "story-15ab44d76828",
+      "number": 4,
+      "category": "Local vision experiments",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://x.com/openbmb/status/2126304982093947118",
+          "kind": "source"
+        },
+        {
+          "url": "https://github.com/OpenBMB/MiniCPM-V",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-11-27T08:19:47-05:00",
+          "observed_at": "2026-11-29T08:00:05.972465+00:00",
+          "url": "https://github.com/OpenBMB/MiniCPM-V",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 40,
+            "comments": 4,
+            "views": 2561,
+            "url": "https://x.com/openbmb/status/2126304982093947118"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-11-29T08:00:05.972465+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Study a game rewrite driven by iteration time",
+      "script": "Down in game development, Sebastian at Madrigal Games has rewritten Traction Point from Zig into C3. The reason is wonderfully concrete: hot reloading had become central to adjusting interfaces, animation and debugging, but Windows rebuilds interrupted that loop. The author reports a full debug build of a little over one hundred thousand lines of Zig taking around twenty-four seconds, with a one-line warm-cache rebuild taking more than fifteen. The C3 version builds the full game without caching in about three seconds, sometimes two point six. Those are measurements from this project, rather than a language-wide ranking. Game developers weighing a toolchain change can examine the actual migration constraints: compatible memory behavior, WebAssembly output for mods, and code that mostly translated concept by concept. The modding SDK is still due to follow. Before contemplating your own rewrite, time one representative edit from save through visible result. That wait is part of the design process too.",
+      "why_now": "Madrigal Games published the migration account November 27, 2026. Its November 28 Lobsters posting at 03:19:47.157-06:00 had 36 points and 26 comments at 2026-11-29T08:00:05.972465+00:00.",
+      "why_early": "A fresh practitioner account documents a completed game-code migration and project-specific build measurements. C3 itself is established work. The modding SDK migration is pending the next playtest release, and independent comparisons under matched build configurations are unestablished.",
+      "watch_next": "The next playtest and SDK migration, with reproducible build settings and hot-reload examples.",
+      "id": "story-97f436700de4",
+      "number": 5,
+      "category": "Developer workflows",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-11-28T03:19:47.157-06:00",
+          "observed_at": "2026-11-29T08:00:05.972465+00:00",
+          "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 36,
+            "comments": 26,
+            "url": "https://lobste.rs/s/8djplv/so_i_rewrote_my_game_c3"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-11-29T08:00:05.972465+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Train one model pass from its deeper continuations",
+      "script": "Back from the break, Learning from Recurrence investigates whether extra model computation can become useful training material. The researchers retrofit OLMo-two one-B with a shared block that runs repeatedly before predicting a token. They then take continuations produced with four passes and train that block through just one pass, without reference answers or correctness filtering. They call the transfer preference write-back. Model researchers could investigate whether deeper computation produces preferences worth teaching back into the same weights. At their target depths, the updated models beat a non-recurrent control matched for mid-training data and token budget across six math benchmarks, with mean relative accuracy gains of up to forty-six point two percent. That isn't a forty-six-point gain. The behavior also depends on architecture: a one-pass training advantage over full-depth training disappears without input injection. A useful reproduction would inspect both answer accuracy and total computation, asking what the deeper continuations actually taught.",
+      "why_now": "Submitted November 24, 2026 and highlighted November 28 at 12:13:43-05:00. The discovery post had 118 likes, 23 replies and 8826 views at 2026-11-29T08:00:05.972465+00:00.",
+      "why_early": "Recent primary research studies preference write-back in a retrofitted OLMo-2-1B recurrent model. This differs from previously covered cross-loop memory sharing and sleep-based context refinement. Results are author-reported, architecture-dependent and concentrated on mathematical reasoning; independent reproduction and broader transfer remain open.",
+      "watch_next": "Compute-adjusted reproductions examining input injection, target quality and transfer beyond the evaluated math tasks.",
+      "id": "story-438eca85698e",
+      "number": 6,
+      "category": "AI training research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2611.33468",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/omarsar0/status/2126726244066898203",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-11-28T12:13:43-05:00",
+          "observed_at": "2026-11-29T08:00:05.972465+00:00",
+          "url": "https://arxiv.org/abs/2611.33468",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 118,
+            "comments": 23,
+            "views": 8826,
+            "url": "https://x.com/omarsar0/status/2126726244066898203"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-11-29T08:00:05.972465+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Put assembly implementations beside machine-checked proofs",
+      "script": "At the verification bench, Verified Garbage is a newly announced experimental cryptography library with an ambitious construction method. Its developers write algorithm specifications in Lean, model processor instructions, then prove that assembly implementations match those specifications and satisfy constant-time properties. They describe using language models to make that work feasible across many algorithms and processor families. Cryptographic-library researchers could explore how generated low-level code connects to a machine-checked claim about its behavior. The project says it covers every algorithm used by pyca slash cryptography across six instruction-set families, and includes a provider for the Rust TLS library rustls. Those are substantial project claims that deserve examination. A proof establishes properties relative to its specifications and processor model; those definitions need scrutiny alongside the assembly. Follow one algorithm from specification through implementation and proof. That's a concrete way to investigate whether faster code can arrive with a more inspectable explanation of why it works.",
+      "why_now": "The primary announcement is dated November 28, 2026. Its Lobsters posting at 18:41:34.752-06:00 had 5 points and no comments at 2026-11-29T08:00:05.972465+00:00.",
+      "why_early": "A newly announced experimental library combines Lean algorithm and ISA specifications with proofs over assembly, using LLM assistance. Coverage and verification properties are developer claims. Independent review of specifications, proof assumptions and implementation integration is unestablished. This concerns cryptography, not cryptocurrency.",
+      "watch_next": "Independent audits tracing specification assumptions, instruction models and constant-time claims through complete implementations.",
+      "id": "story-39011d70e30d",
+      "number": 7,
+      "category": "Software verification",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://verified-garbage.dev/posts/announcing-verified-garbage",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-11-28T18:41:34.752-06:00",
+          "observed_at": "2026-11-29T08:00:05.972465+00:00",
+          "url": "https://verified-garbage.dev/posts/announcing-verified-garbage",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 5,
+            "comments": 0,
+            "url": "https://lobste.rs/s/jmjpzz/verified_garbage_experimental_formally"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-11-29T08:00:05.972465+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Show a click immediately while keeping success unconfirmed",
+      "script": "Returning to interfaces, two fresh demonstrations explore immediate intent: acknowledging a click right away while waiting for the server before displaying success. One Datastar example gives you a switch and controls for latency and offline behavior. Press it, and the button visibly stays pressed. After half a second without an answer, it starts blinking. The final switch state changes when the server returns reconciled HTML. Interface developers can use this to explore a useful distinction between receiving a request and completing it. The accompanying essays argue strongly against unmarked optimistic updates; their demonstrations don't establish that one pattern wins for every application. The concrete opportunity is testing your own interaction under failure. Put a reversible preference change behind a delayed response, then disconnect the network. Can a person tell whether the app heard them, whether it's still waiting, and whether the change survived? You can investigate that without making the interface feel inert.",
+      "why_now": "The Datastar demonstration appeared on Lobsters November 27, 2026 at 14:01:50.431-06:00, with 53 points and 22 comments at 2026-11-29T08:00:05.972465+00:00. A related immediate-intent demonstration posted November 28 at 08:14:55.705-06:00 had 23 points and 3 comments at the same observation.",
+      "why_early": "The fresh contributions are interactive demonstrations and practitioner arguments about representing pending server operations. Related rows are merged here. Publication dates of the pages are unestablished, and comparative user-study benefits are not demonstrated. Broader claims and cited medical examples are not adopted as evidence of the pattern's efficacy.",
+      "watch_next": "User tests comparing comprehension of pending, failed and completed operations under controlled latency and disconnection.",
+      "id": "story-be7e21592a81",
+      "number": 8,
+      "category": "Interface experiments",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive",
+          "kind": "source"
+        },
+        {
+          "url": "https://romshark.github.io/ux-immediate-intent",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-11-27T14:01:50.431-06:00",
+          "observed_at": "2026-11-29T08:00:05.972465+00:00",
+          "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 53,
+            "comments": 22,
+            "url": "https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-11-29T08:00:05.972465+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        },
+        {
+          "kind": "lobsters",
+          "published_at": "2026-11-28T08:14:55.705-06:00",
+          "observed_at": "2026-11-29T08:00:05.972465+00:00",
+          "url": "https://romshark.github.io/ux-immediate-intent",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 23,
+            "comments": 3,
+            "url": "https://lobste.rs/s/brcqm7/optimistic_update_vs_immediate_intent"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-11-29T08:00:05.972465+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give a solo project a discussion-first home",
+      "script": "For maintainers, BugStage offers a deliberately small home for code, releases and conversations. Its fresh introduction describes a self-hosted Git web server built around a single maintainer's needs. Contributors discuss a change and attach inline code or a Git patch, rather than opening a pull request. Solo developers could use BugStage to host project discussions while letting users subscribe to release or security notifications. The author explains that the discussion-first approach is meant to encourage small suggestions that are easy to review. There are practical boundaries: built-in continuous integration is absent, and Git operations use go-git, with substantial costs on repositories carrying long histories. In the author's PocketBase example, a full clone takes around five minutes, while a shallow clone takes about three seconds. Start with a small side project and one patch discussion. See whether the simpler contribution path suits how you actually maintain it.",
+      "why_now": "BugStage's Lobsters introduction is timestamped November 28, 2026 at 21:00:00.020-06:00. It had 13 points and 2 comments at 2026-11-29T08:00:05.972465+00:00.",
+      "why_early": "A fresh public introduction documents a narrowly scoped, self-hosted forge with discussion-based patches and granular notifications. The page explicitly calls it a side project tailored to personal needs. Its initial release date is unestablished; large-repository performance limitations and absent built-in CI/CD are acknowledged.",
+      "watch_next": "Independent small-project deployments testing patch discussions, subscriptions, backups and repository performance.",
+      "id": "story-c9e5825103c8",
+      "number": 9,
+      "category": "Self-hosted developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://bugstage.dev",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-11-28T21:00:00.020-06:00",
+          "observed_at": "2026-11-29T08:00:05.972465+00:00",
+          "url": "https://bugstage.dev",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 13,
+            "comments": 2,
+            "url": "https://lobste.rs/s/eri4yk/bugstage_git_web_server_discussions"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-11-29T08:00:05.972465+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Turn word-vector arithmetic into a daily puzzle",
+      "script": "And finally, King Minus Man turns an old machine-learning illustration into a daily guessing game. Words occupy positions in a learned map, and you guess where adding and subtracting those positions will land. The familiar example takes king, subtracts man, adds woman, and arrives at queen. The newly introduced site offers ten rounds a day and a three-round tutorial. For developers learning embeddings, or teachers looking for an approachable demonstration, this makes a mathematical representation something you can poke at through ordinary vocabulary. The site describes its map as learned from news articles, but doesn't identify the underlying model in the introductory text. Treat a surprising answer as a question about that learned map. Write down your guess before revealing the result, then ask what association might explain the difference. Apparently, even a little word arithmetic can give you something to argue about over breakfast.",
+      "why_now": "Show HN introduced King Minus Man November 27, 2026 at 15:50:53+00:00. The discussion had 44 points and 18 comments at 2026-11-29T08:00:05.972465+00:00.",
+      "why_early": "The fresh contribution is a publicly introduced daily word-vector game with ten rounds and a tutorial, rather than a new embedding method. The underlying model, corpus details and consistency of analogy results are not established by the introductory page.",
+      "watch_next": "An implementation explanation identifying the embeddings, answer-selection method and handling of ambiguous analogies.",
+      "id": "story-4ff7f5bf3347",
+      "number": 10,
+      "category": "Offbeat AI experiments",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://kingminusman.com",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50668269",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-11-27T15:50:53+00:00",
+          "observed_at": "2026-11-29T08:00:05.972465+00:00",
+          "url": "https://kingminusman.com",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 44,
+            "comments": 18,
+            "url": "https://news.ycombinator.com/item?id=50668269"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-11-29T08:00:05.972465+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 5,
+    "title": "Thanks to Intelligrit",
+    "script": "While that next build runs, thank you to Intelligrit, this episode's sponsor. Take a moment to explore intelligrit dot com."
+  }
+}

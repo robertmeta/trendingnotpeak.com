@@ -1,0 +1,57 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 21.353,
+      "title": "Let a model revisit context before continuing"
+    },
+    {
+      "startTime": 81.032,
+      "title": "Answer a waiting agent from your phone"
+    },
+    {
+      "startTime": 130.951,
+      "title": "Compile a numeric corner of Clojure into C"
+    },
+    {
+      "startTime": 186.468,
+      "title": "Make a local receipt reader question its first answer"
+    },
+    {
+      "startTime": 248.145,
+      "title": "Study a game rewrite driven by iteration time"
+    },
+    {
+      "startTime": 308.379,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 317.255,
+      "title": "Train one model pass from its deeper continuations"
+    },
+    {
+      "startTime": 379.491,
+      "title": "Put assembly implementations beside machine-checked proofs"
+    },
+    {
+      "startTime": 444.364,
+      "title": "Show a click immediately while keeping success unconfirmed"
+    },
+    {
+      "startTime": 503.321,
+      "title": "Give a solo project a discussion-first home"
+    },
+    {
+      "startTime": 559.795,
+      "title": "Turn word-vector arithmetic into a daily puzzle"
+    },
+    {
+      "startTime": 612.746,
+      "title": "Closing"
+    }
+  ]
+}
