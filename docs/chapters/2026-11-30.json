@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 20.642,
+      "title": "Connect agents across machines you control"
+    },
+    {
+      "startTime": 76.88,
+      "title": "Follow Go changes before they reach your code"
+    },
+    {
+      "startTime": 137.196,
+      "title": "Explore a hardware-aware local AI setup"
+    },
+    {
+      "startTime": 195.353,
+      "title": "Rebuild agent incidents with matched controls"
+    },
+    {
+      "startTime": 258.79,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 269.823,
+      "title": "Move from running a gesture model to training it"
+    },
+    {
+      "startTime": 330.137,
+      "title": "Follow a Vulkan game's route onto macOS"
+    },
+    {
+      "startTime": 386.693,
+      "title": "Explore permissioned records on AT Protocol"
+    },
+    {
+      "startTime": 448.608,
+      "title": "Search a newly introduced window into the early web"
+    },
+    {
+      "startTime": 511.645,
+      "title": "Build a React interface inside a Minitel-sized grid"
+    },
+    {
+      "startTime": 571.401,
+      "title": "Closing"
+    }
+  ]
+}
