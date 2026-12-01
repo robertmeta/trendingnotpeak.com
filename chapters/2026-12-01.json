@@ -1,0 +1,57 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 20.647,
+      "title": "Study small models with their training history attached"
+    },
+    {
+      "startTime": 81.043,
+      "title": "Give coding agents tickets and separate checkouts"
+    },
+    {
+      "startTime": 136.159,
+      "title": "Translate browser text on a Ryzen AI NPU"
+    },
+    {
+      "startTime": 197.355,
+      "title": "Let a memory manager revise how it learns"
+    },
+    {
+      "startTime": 259.59,
+      "title": "Try Roc's first numbered language release"
+    },
+    {
+      "startTime": 315.827,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 325.663,
+      "title": "Evaluate open models alongside their safeguards"
+    },
+    {
+      "startTime": 387.255,
+      "title": "Inspect a compact UTF-8 validator with error recovery"
+    },
+    {
+      "startTime": 443.732,
+      "title": "Clean up iPhone dictation on the phone"
+    },
+    {
+      "startTime": 495.41,
+      "title": "Connect an agent's traces to the person it served"
+    },
+    {
+      "startTime": 548.283,
+      "title": "Build dependable conveyor systems from unreliable parts"
+    },
+    {
+      "startTime": 600.04,
+      "title": "Closing"
+    }
+  ]
+}
