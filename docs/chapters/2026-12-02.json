@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 21.525,
+      "title": "Screen possible cell interventions before lab testing"
+    },
+    {
+      "startTime": 90.804,
+      "title": "Try Python type checking at a new production milestone"
+    },
+    {
+      "startTime": 152.958,
+      "title": "Measure whether a drafting model actually saves time"
+    },
+    {
+      "startTime": 214.233,
+      "title": "Optimize prompts with an evaluation-and-revision loop"
+    },
+    {
+      "startTime": 275.346,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 286.301,
+      "title": "Build a Rust web app with Laravel conventions"
+    },
+    {
+      "startTime": 351.256,
+      "title": "Put model routing behind a self-hosted gateway"
+    },
+    {
+      "startTime": 415.41,
+      "title": "Build group-scoped AT Protocol apps in the public beta"
+    },
+    {
+      "startTime": 479.888,
+      "title": "Explore a computer designed around sliding pegs"
+    },
+    {
+      "startTime": 543.086,
+      "title": "Closing"
+    }
+  ]
+}
