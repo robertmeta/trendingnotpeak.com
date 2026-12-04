@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 20.961,
+      "title": "Explore protocol states on a desktop GPU"
+    },
+    {
+      "startTime": 83.516,
+      "title": "Tune the media pipeline feeding your model"
+    },
+    {
+      "startTime": 146.472,
+      "title": "Study what a small agent needs before post-training"
+    },
+    {
+      "startTime": 210.708,
+      "title": "Move TypeScript validator work into the build"
+    },
+    {
+      "startTime": 270.546,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 281.741,
+      "title": "Adapt waypoint prediction to another kind of robot"
+    },
+    {
+      "startTime": 345.177,
+      "title": "Pick up terminal work from another device"
+    },
+    {
+      "startTime": 399.415,
+      "title": "Parse photographed pages and uncommon scripts"
+    },
+    {
+      "startTime": 460.613,
+      "title": "Examine an agent-assisted scientific code modernization"
+    },
+    {
+      "startTime": 525.246,
+      "title": "Make your program satisfy a poetic meter"
+    },
+    {
+      "startTime": 581.164,
+      "title": "Closing"
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-04",
+  "title": "TNP - 2026-12-04",
+  "intro": "Welcome to Trending Not Peak for Friday, December 4. Today, check protocols on a GPU, explore smaller agents, and write code that has to scan as poetry. This episode uses AI-assisted writing and a synthetic voice. Find the projects and sources at trending not peak dot com.",
+  "outro": "A few experiments for the weekend: Warpspec to check protocol models, TorchCodec to decode media into tensors, and ArkType to validate TypeScript inputs. Explore today's projects and sources at trending not peak dot com. This is Trending Not Peak. Have fun building something useful, and if your program needs alliteration, give yourself a little extra debugging time.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-04/trending-not-peak-2026-12-04-kinetic-grid-r2.mp3",
+    "duration_seconds": 604.771247,
+    "bytes": 9678572,
+    "embedded_chapters": 12,
+    "sha256": "e5c1bbba11dc6a87667f8691861cd4ce8f899bbf204d31d2082cda271c0df0c5"
+  },
+  "stories": [
+    {
+      "title": "Explore protocol states on a desktop GPU",
+      "script": "First up, Warpspec gives a desktop GPU a job beyond generating things: exploring the states of a distributed protocol. Praveen Perera's new tool compiles a TLA-plus specification and configuration into a compact Rust state machine, then searches it on an NVIDIA GPU or a multicore CPU. Systems developers could use Warpspec to check protocol models before implementing their assumptions in a service. For one PaxosCommit configuration, Perera reports three point six five seconds on an RTX fifty-ninety, compared with four hours forty minutes for TLC using twenty-four workers. There's an important measurement boundary: Warpspec's figures cover search time, while TLC's are reported totals. Across models both finish, the author reports matching state counts and search depth. The project is Apache-two licensed. Start with a small specification whose answer TLC already establishes, introduce a known invariant violation, and compare the counterexample traces. That makes correctness part of the speed experiment.",
+      "why_now": "The primary implementation account is dated December 1, 2026. Show HN introduced it December 2 at 15:51:19+00:00; it had 103 points and 19 comments at 2026-12-04T08:00:05.898669+00:00. This is one interest observation, not measured acceleration.",
+      "why_early": "A newly introduced open-source compiler and checker provides fixed-size state representations and GPU exploration. Benchmark results and agreement with TLC are author-reported. Search-only and total timings differ, and independent correctness, specification coverage and end-to-end comparisons remain open. Global saturation is unknown within the configured sources.",
+      "watch_next": "Independent reproductions comparing complete execution times, supported specifications and counterexamples against TLC.",
+      "id": "story-332cd10de9a8",
+      "number": 1,
+      "category": "Formal verification tools",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50730725",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-02T15:51:19+00:00",
+          "observed_at": "2026-12-04T08:00:05.898669+00:00",
+          "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 103,
+            "comments": 19,
+            "url": "https://news.ycombinator.com/item?id=50730725"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-04T08:00:05.898669+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Tune the media pipeline feeding your model",
+      "script": "Closer to the model's input, TorchCodec one point zero opens up more of the machinery between a media file and a tensor. The PyTorch library handles video, audio and images, with encoding as well as decoding. Its new low-level APIs let developers arrange their own decoding pipelines, including threaded or multiprocess work, raw YUV access and custom color conversion. Teams building multimodal applications can use TorchCodec to decode media into tensors while investigating where input preparation consumes time. NVIDIA video decoding uses NVDEC, a dedicated hardware decoder separate from the CUDA cores doing model computation. You can also request frames by timestamp or index, and read cloud-hosted video without first fetching the whole file. TorchCodec already has more than two years of production use; the emerging part is this added control and official API milestone. Pick one representative video workload, measure decoding separately from inference, and change one pipeline setting at a time.",
+      "why_now": "PyTorch published the TorchCodec 1.0 release article December 2, 2026. Its announcement at 14:34:33-05:00 had 190 likes, 10 replies and 16848 views at 2026-12-04T08:00:05.898669+00:00.",
+      "why_early": "The material change is version 1.0 and new low-level decoding APIs, rather than the already deployed library itself. The release identifies existing use in Hugging Face libraries, vLLM and SGLang. Workload-specific performance improvements from custom pipelines require measurement.",
+      "watch_next": "Reproducible pipeline examples reporting decoding time, inference overlap, memory use and complete workload throughput.",
+      "id": "story-a9180c1841a9",
+      "number": 2,
+      "category": "AI developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/pytorch/status/2128211236206895317",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-02T14:34:33-05:00",
+          "observed_at": "2026-12-04T08:00:05.898669+00:00",
+          "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 190,
+            "comments": 10,
+            "views": 16848,
+            "url": "https://x.com/pytorch/status/2128211236206895317"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-04T08:00:05.898669+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Study what a small agent needs before post-training",
+      "script": "Turning to smaller agents, MobileLLM-R2 studies how to prepare a compact language model for acting through applications. The researchers' central finding is that post-training depends heavily on abilities established earlier. Their recipe repeatedly adjusts pretraining and mid-training data, adding synthetic examples that connect domains when capabilities compete. Later training accommodates both single-turn reasoning and longer agent interactions. Researchers developing local assistants get a concrete hypothesis to test: a missing behavior may need better foundations, rather than another round of final-stage tuning. The authors trained a two-point-five-billion-parameter model from scratch on one point two trillion pretraining tokens. They report leading the evaluated models up to seven point three billion parameters on several tasks, including a fifteen-point-three-percentage-point lead on SWE-Bench Verified. Those are benchmark results, not a phone latency measurement. A useful next experiment would pair the agent evaluations with actual device memory, response time and successful task completion.",
+      "why_now": "The paper page dates publication November 29, 2026 and submission to Hugging Face December 2. The December 2 discovery post at 16:04:23-05:00 had 104 likes, 18 replies and 17700 views at 2026-12-04T08:00:05.898669+00:00.",
+      "why_early": "Recent primary research presents an end-to-end training recipe for a compact agentic model. The reported comparison concerns evaluated benchmarks and models. Downloadable weights, deployment requirements, independent reproduction and measured on-device operation are not established by the excerpt.",
+      "watch_next": "Implementation releases and independent device evaluations connecting benchmark quality with memory, latency and complete agent tasks.",
+      "id": "story-e7e1d10bbb6b",
+      "number": 3,
+      "category": "Compact model research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://huggingface.co/papers/2611.39870",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/_akhaliq/status/2128233841693503762",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-02T16:04:23-05:00",
+          "observed_at": "2026-12-04T08:00:05.898669+00:00",
+          "url": "https://huggingface.co/papers/2611.39870",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 104,
+            "comments": 18,
+            "views": 17700,
+            "url": "https://x.com/_akhaliq/status/2128233841693503762"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-04T08:00:05.898669+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Move TypeScript validator work into the build",
+      "script": "Over in TypeScript, ArkType three point zero adds build-time precompilation to its runtime validators. A plugin turns each type definition into a standalone validator while preserving the definitions and inferred types, according to the release account. Application developers can use ArkType to validate TypeScript inputs at boundaries where data arrives without the compiler's guarantees. Think of a submitted form or an API response. The project reports that precompiled ArkType beat Zod four in all thirty-two scenarios of its benchmark, with a median fifteen-times speed advantage. That's the project's comparison, and your schemas deserve their own run. The migration guidance has a useful practical detail: dependencies that require Zod may still need Zod retained at that boundary. Choose one schema with transformations and custom errors, then feed valid and invalid examples through both implementations. ArkType's new build step becomes interesting when the resulting behavior stays understandable alongside the performance.",
+      "why_now": "The primary page announces general availability of ArkType 3.0. Its Show HN introduction appeared December 3, 2026 at 17:15:40+00:00 and had 41 points and 12 comments at 2026-12-04T08:00:05.898669+00:00.",
+      "why_early": "The meaningful release change is precompilation through a build plugin. Performance and migration compatibility are project claims; the announcement acknowledges cases requiring retained Zod dependencies. Independent migration fidelity and workload-specific gains remain open.",
+      "watch_next": "Independent migrations checking transformations, custom errors, dependency compatibility and emitted validator size.",
+      "id": "story-ea140642dfa5",
+      "number": 4,
+      "category": "Developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://arktype.io/docs/blog/3.0",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50749041",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-03T17:15:40+00:00",
+          "observed_at": "2026-12-04T08:00:05.898669+00:00",
+          "url": "https://arktype.io/docs/blog/3.0",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 41,
+            "comments": 12,
+            "url": "https://news.ycombinator.com/item?id=50749041"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-04T08:00:05.898669+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Adapt waypoint prediction to another kind of robot",
+      "script": "Back from the break, NVIDIA's Alpamayo two Edge for robotics extends a navigation model beyond passenger vehicles. The new two-billion-parameter vision-language-action model takes camera observations and natural-language instructions, then predicts waypoints describing position and heading. Robotics developers could investigate adapting that navigation layer to a humanoid or a mobile robot with a compatible motion controller. That last piece matters: predicting a waypoint doesn't itself move the machine safely through the world. NVIDIA is also releasing a supervised fine-tuning recipe using task demonstrations, plus a separate mixture-of-experts recipe for combining specialized driving experts. The opportunity is examining how navigation changes with a different camera viewpoint, movement constraint or environment. Begin with a bounded simulated route and inspect the proposed waypoints before attempting hardware integration. The broader ambition is navigation across many robot bodies; this release provides a model and adaptation recipes with which to investigate that ambition.",
+      "why_now": "NVIDIA published the technical release account December 3, 2026. Its announcement at 10:11:59-05:00 had 120 likes, 9 replies and 11346 views at 2026-12-04T08:00:05.898669+00:00.",
+      "why_early": "The concrete change is a new robotics variant of Alpamayo 2 Edge and adaptation recipes extending beyond passenger vehicles. Waypoint prediction requires a compatible motion controller. Independent embodiment transfer and physical deployment reliability are unestablished; numerical claims appearing only in the page's AI-generated summary are not adopted.",
+      "watch_next": "Independent adaptations documenting camera conventions, controller integration and closed-loop navigation outcomes.",
+      "id": "story-fd50eb6dc1b8",
+      "number": 5,
+      "category": "Robotics models",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://nvda.ws/49pQ1wZ",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/nvidiarobotics/status/2128507547737030784",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-03T10:11:59-05:00",
+          "observed_at": "2026-12-04T08:00:05.898669+00:00",
+          "url": "https://nvda.ws/49pQ1wZ",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 120,
+            "comments": 9,
+            "views": 11346,
+            "url": "https://x.com/nvidiarobotics/status/2128507547737030784"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-04T08:00:05.898669+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Pick up terminal work from another device",
+      "script": "Back at the terminal, Rex has removed its waitlist. The release combines a native Mac terminal with a server that holds your sessions, plus iPhone and iPad clients. Separate servers run on Linux, Windows and FreeBSD. Developers with a remote build machine could check a long-running job from a phone, or answer an agent waiting for input. Rex says sessions continue when you disconnect and can be picked up on another device. Its Activity Mode groups processes by working, waiting and done. There's also a scripting surface: the CLI can start a command in a pane, wait for completion and capture its output. That offers a route to building a small control panel around existing terminal programs. The immediate experiment is straightforward. Start a harmless job on a development server, disconnect, reconnect from another device, and check both its output and exit status. See whether the handoff fits an interruption you actually have.",
+      "why_now": "Superlogical removed Rex's waitlist December 3, 2026, following public testing that began October 5. Its Lobsters posting at 12:37:43.094-06:00 had 57 points and 38 comments at 2026-12-04T08:00:05.898669+00:00.",
+      "why_early": "The material change is unrestricted download without an invite or account, with documented clients, servers and scripting APIs. Rex reports tens of thousands of daily users, so the product is not presented as undiscovered. Session restoration and reliability claims need independent operational testing.",
+      "watch_next": "Independent multi-device trials checking disconnects, server restarts, exit-status handling and agent notifications.",
+      "id": "story-ca552eb61db1",
+      "number": 6,
+      "category": "Developer environments",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-03T12:37:43.094-06:00",
+          "observed_at": "2026-12-04T08:00:05.898669+00:00",
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 57,
+            "comments": 38,
+            "url": "https://lobste.rs/s/hfgpx2/rex_is_now_available_everyone"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-04T08:00:05.898669+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Parse photographed pages and uncommon scripts",
+      "script": "Turning to documents, PaddleOCR-VL one point eight targets pages that refuse to behave like neat scans. It retains a two-stage design and a zero-point-nine-billion-parameter recognition model, while adding a layout model that predicts four-sided boxes, estimates page geometry and works out reading order. Its recognition data also puts more attention on rare characters, complex tables and minority scripts. Developers building searchable archives could investigate extracting useful text from photographed books or bent pages, where recognizing letters is only part of the job. The authors report four point three four pages per second on one A-one-hundred GPU. On a benchmark covering eight Chinese ethnic-minority languages, they report a character-recognition score of zero point eight six eight, against zero point seven zero three for the strongest compared baseline. Those results make particular scripts worth testing. Bring a page with a known transcription, then check reading order, table structure and the uncommon characters individually.",
+      "why_now": "The paper page dates publication December 2, 2026 and author submission December 3. The discovery post at 03:29:19-05:00 had 102 likes, 30 replies and 16706 views at 2026-12-04T08:00:05.898669+00:00.",
+      "why_early": "The newly described version adds PP-DocLayoutV4 and rebuilt recognition data while retaining the series' 0.9B recognizer. Benchmark results and A100 throughput are author-reported. Independent language-specific accuracy, hardware requirements and real archive performance remain open. The CMLOCRBench score is 1 minus character error rate.",
+      "watch_next": "Independent evaluations of photographed pages, reading order, complex tables and supported minority scripts with disclosed hardware.",
+      "id": "story-9b3ad16dd821",
+      "number": 7,
+      "category": "Document AI research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://huggingface.co/papers/2612.04209",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/_akhaliq/status/2128406211007770772",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-03T03:29:19-05:00",
+          "observed_at": "2026-12-04T08:00:05.898669+00:00",
+          "url": "https://huggingface.co/papers/2612.04209",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 102,
+            "comments": 30,
+            "views": 16706,
+            "url": "https://x.com/_akhaliq/status/2128406211007770772"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-04T08:00:05.898669+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Examine an agent-assisted scientific code modernization",
+      "script": "Meanwhile, Helion has published an unusually concrete account of modernizing scientific software with coding agents. Its computational science manager describes a thirty-five-thousand-line Fortran simulation used for more than a decade to guide fusion-machine design. The code models plasma as a conducting fluid, together with magnetic fields and parts of the pulsed-power system. Helion reports creating a new version in eight days and describes it as twelve times faster. Its pulse-replay example falls from forty-one hours to about three. Scientific software teams could use this account to frame a modernization experiment around a representative simulation, rather than starting with a whole-codebase rewrite. The useful outcome would be more design comparisons within the same working week. These are company-reported results; the account doesn't establish that faster simulation delivers fusion electricity sooner. Pick one trusted case, preserve its physical assumptions, and compare numerical outputs as carefully as elapsed time. A quicker answer earns its place when it still answers the same scientific question.",
+      "why_now": "Helion published the first-person implementation account December 3, 2026. Its announcement at 15:40:34-05:00 had 112 likes, 5 replies and 4645 views at 2026-12-04T08:00:05.898669+00:00.",
+      "why_early": "The fresh contribution is a practitioner account of agent-assisted modernization of a long-used scientific simulator. The eight-day effort, 12x headline and rounded 41-hour-to-three-hour example are company-reported. The excerpt does not establish numerical equivalence, independent reproduction or an effect on fusion deployment schedules.",
+      "watch_next": "Technical validation documenting numerical agreement, hardware, optimization changes and performance across multiple simulation cases.",
+      "id": "story-10bdea819362",
+      "number": 8,
+      "category": "Scientific developer workflows",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.helionenergy.com/blog/simulate-faster-build-faster-how-ai-agents-are-speeding-our-path-to-fusion-electricity",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/helion_energy/status/2128590237412827480",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-03T15:40:34-05:00",
+          "observed_at": "2026-12-04T08:00:05.898669+00:00",
+          "url": "https://www.helionenergy.com/blog/simulate-faster-build-faster-how-ai-agents-are-speeding-our-path-to-fusion-electricity",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 112,
+            "comments": 5,
+            "views": 4645,
+            "url": "https://x.com/helion_energy/status/2128590237412827480"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-04T08:00:05.898669+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Make your program satisfy a poetic meter",
+      "script": "And finally, Hávamál makes program correctness only part of the puzzle. Jói Sigurdsson's new language also asks your code to follow a poetic meter and alliteration, using wording closer to modern Icelandic than Old Norse. Underneath the verse is a concatenative stack-and-box language inspired by APL and Joy. There's a simpler internal form called Kjarni, so you can work out the computation before arranging its poetic expression. Puzzle-loving developers can edit, debug and run programs in an online editor; the author says no data leaves the browser. Sigurdsson reports checking the language against a full set of personal Advent of Code twenty-twenty solutions, adding features including priority queues and automatic memoization along the way. The project credits collaboration with Claude. Choose a tiny calculation, make it work in Kjarni, then see what the verse demands. Your algorithm now has another constraint, and this one may require a better synonym.",
+      "why_now": "Sigurdsson published the first-person project account December 2, 2026. Its Show HN introduction at 10:27:45+00:00 had 58 points and 15 comments at 2026-12-04T08:00:05.898669+00:00.",
+      "why_early": "A newly introduced art-project language combines executable stack-oriented programs with meter and alliteration constraints, supported by a browser editor and simpler internal representation. Browser-local operation and Advent of Code coverage are author descriptions; independent language completeness and implementation correctness are unestablished.",
+      "watch_next": "Independent small programs demonstrating the translation from Kjarni into valid metrical Hávamál and the editor's diagnostics.",
+      "id": "story-9f57847137a8",
+      "number": 9,
+      "category": "Offbeat programming experiments",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://joisig.com/code-like-a-viking",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50727375",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-02T10:27:45+00:00",
+          "observed_at": "2026-12-04T08:00:05.898669+00:00",
+          "url": "https://joisig.com/code-like-a-viking",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 58,
+            "comments": 15,
+            "url": "https://news.ycombinator.com/item?id=50727375"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-04T08:00:05.898669+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "Before we move from software inputs to robot movement, thank you to Intelligrit, this episode's sponsor. Take your next curious idea over to intelligrit dot com."
+  }
+}
