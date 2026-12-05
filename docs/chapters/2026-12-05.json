@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 20.644,
+      "title": "Evolve a solver around the problems you actually have"
+    },
+    {
+      "startTime": 84.399,
+      "title": "Route model requests using explicit benchmark constraints"
+    },
+    {
+      "startTime": 150.461,
+      "title": "Explore spatial vision through native Transformers support"
+    },
+    {
+      "startTime": 210.377,
+      "title": "Make dependency conflicts an explicit build decision"
+    },
+    {
+      "startTime": 270.773,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 281.73,
+      "title": "Try browser-local media tools on one familiar file"
+    },
+    {
+      "startTime": 340.682,
+      "title": "Generate several viewpoints from shared video memory"
+    },
+    {
+      "startTime": 401.315,
+      "title": "Attach Lean proofs to Erlang and Elixir code"
+    },
+    {
+      "startTime": 459.627,
+      "title": "Give HTTP jobs a self-hosted queue"
+    },
+    {
+      "startTime": 522.02,
+      "title": "Find the disc holding a simulated arch together"
+    },
+    {
+      "startTime": 583.058,
+      "title": "Closing"
+    }
+  ]
+}
