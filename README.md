@@ -1,7 +1,7 @@
 # Trending Not Peak
 
-The public story archive for a daily AI and developer podcast: ten emerging
-stories around ten minutes, with room for the most useful ideas and links to the evidence.
+Liam, Mara and John discuss emerging AI and developer tools on this daily podcast.
+Episodes usually run 9–15 minutes. This archive has the stories, transcripts and sources.
 
 Read it at **https://trendingnotpeak.com/**.
 
