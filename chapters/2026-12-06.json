@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 19.707,
+      "title": "Reconsider the balance between video data and model size"
+    },
+    {
+      "startTime": 100.64,
+      "title": "Swap the engine beneath a Polars query"
+    },
+    {
+      "startTime": 181.434,
+      "title": "Test agent boundaries under economic pressure"
+    },
+    {
+      "startTime": 263.887,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 275.013,
+      "title": "Explore composite signatures in OpenSSH development"
+    },
+    {
+      "startTime": 340.658,
+      "title": "Review worktrees, documents and images in a Git client"
+    },
+    {
+      "startTime": 402.656,
+      "title": "Explore a new Linux anti-cheat deployment path"
+    },
+    {
+      "startTime": 460.639,
+      "title": "Ask an AI game master to respect the spell slots"
+    },
+    {
+      "startTime": 534.999,
+      "title": "Closing"
+    }
+  ]
+}
