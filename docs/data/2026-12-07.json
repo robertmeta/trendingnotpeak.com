@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-07",
+  "title": "TNP - 2026-12-07",
+  "intro": "Mara: A paper's result changed. Did its conclusion follow? That's where we begin on Trending Not Peak for Monday, December 7. I'm Mara, joining our host Liam and John. AI helped write this episode, and all our voices are synthetic. Explore the stories at trending not peak dot com.",
+  "outro": "John: ResearchVC to track research claims, Rootbar to switch project windows, and Aseprite Model Maker to paint polygonal models. Three useful places to start exploring. Find the projects and sources at trending not peak dot com. I'm John, with Liam and Mara. Thanks for listening to Trending Not Peak. If you send someone an Enigma message, perhaps send the settings separately.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-07/trending-not-peak-2026-12-07-panel-v2.mp3",
+    "duration_seconds": 635.711497,
+    "bytes": 10173366,
+    "embedded_chapters": 11,
+    "sha256": "edc83e3d95ee13c273ff9ab0a28c81d95d7b2b193b51c464180c2086bc5f3f8c"
+  },
+  "stories": [
+    {
+      "title": "Catch the paper result that stopped matching its run",
+      "script": "Liam: First up, ResearchVC catches a particularly ordinary research mistake. Your paper says seventy-one point two. The run now says seventy-three point eight. Which sentence needs attention?\nMara: That's its opening example. ResearchVC tracks runs, datasets, manuscripts and the evidence connecting their claims. Researchers can use ResearchVC to track research claims alongside Git. Its numeric audit compares a bound claim with its run metric at the precision printed in the paper.\nJohn: Bound is doing useful work there. Somebody has to connect the sentence to the right experiment. A beautifully maintained link to the wrong run would still give me a beautifully wrong paper.\nMara: Yes. I'd begin with one table whose provenance I already understand. Change the evaluation dataset, rerun the experiment, and see which claims become stale. The project also keeps failed runs. That's valuable when the tempting alternative is remembering only the experiment that worked.\nLiam: Does checking the paper involve handing it to another model?\nMara: The numeric comparisons are deterministic. Heuristic and AI audit tiers are optional and labeled. My first experiment would use the numeric checks alone.\nJohn: I'd accept that bargain. One table, one corrected dataset, and a deliberate mismatch. Let it earn responsibility for the second table.",
+      "why_now": "ResearchVC's developer introduced it December 5, 2026 at 10:50:27-05:00. At 2026-12-07T08:00:06.313286+00:00, the announcement had 92 likes, 5 replies and 4072 views. This is one observation of interest, not measured acceleration.",
+      "why_early": "The fresh introduction documents explicitly early, local-first research versioning alongside Git, including provenance and deterministic comparisons between bound manuscript numbers and run metrics. Correctness, integration completeness and independent operational experience remain unestablished. Global saturation is unknown within the configured sources.",
+      "watch_next": "Independent small-project audits testing changed datasets, failed runs, printed rounding and conflicting manuscript claims.",
+      "id": "story-ef07b28267f7",
+      "number": 1,
+      "category": "Research developer tools",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://researchvc.xyz",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/cneuralnetwork/status/2129242004714594571",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-05T10:50:27-05:00",
+          "observed_at": "2026-12-07T08:00:06.313286+00:00",
+          "url": "https://researchvc.xyz",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 92,
+            "comments": 5,
+            "views": 4072,
+            "url": "https://x.com/cneuralnetwork/status/2129242004714594571"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-07T08:00:06.313286+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Divide difficult searches among communicating agents",
+      "script": "Mara: Turning to search, SID-2 Swarm gives several small agents separate contexts and lets them share findings. That could help when a difficult question needs documents from several directions, rather than another long examination of the first few results.\nJohn: Or six agents could discover the same document and congratulate one another.\nMara: Which is why the comparison matters. The researchers report that coordinated swarms improve retrieval quality per unit of computation more than combining independent runs. With six agents, they report a document-ranking score of zero point seven in eighteen seconds of model inference.\nLiam: Explain the score's job.\nMara: It measures how well relevant documents rise toward the top. It doesn't certify the final answer. For a team building technical search, I'd compare which useful documents a coordinated search finds that a single agent misses. The authors say SID-2 is available through their API.\nJohn: Include the whole wait. Eighteen seconds of inference isn't necessarily eighteen seconds from pressing Search to reading results.\nMara: Agreed. And inspect the distinct evidence each worker contributes. If the extra agents keep returning the same page, we can retire the committee early.",
+      "why_now": "The SID-2 technical report was submitted December 1, 2026 and highlighted December 5 at 18:53:54-05:00. The discovery post had 90 likes, 2 replies and 5152 views at 2026-12-07T08:00:06.313286+00:00. The primary page includes an author announcement of API availability.",
+      "why_early": "Recent primary research introduces coordinated search agents with separate contexts and shared findings. Retrieval quality, inference timings and compute comparisons are author-reported on the evaluated difficult-search benchmark. Independent reproduction, complete request latency and workload transfer remain open.",
+      "watch_next": "Independent comparisons of coordinated and independent searches using equal compute, complete latency and inspectable document rankings.",
+      "id": "story-5aa1b9f8e2e7",
+      "number": 2,
+      "category": "AI search research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.alphaxiv.org/abs/2612.sid-2-scaling-search-swarms",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/askalphaxiv/status/2129363666328007158",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-05T18:53:54-05:00",
+          "observed_at": "2026-12-07T08:00:06.313286+00:00",
+          "url": "https://www.alphaxiv.org/abs/2612.sid-2-scaling-search-swarms",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 90,
+            "comments": 2,
+            "views": 5152,
+            "url": "https://x.com/askalphaxiv/status/2129363666328007158"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-07T08:00:06.313286+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Switch between projects instead of hunting through apps",
+      "script": "John: Closer to the desktop, Rootbar starts with a complaint I understand. Switching to your terminal still leaves you choosing which of twelve terminal windows you meant.\nLiam: Rootbar puts a project bar above the Mac Dock. Add a project's folder, and it says it groups the related terminals, editors and browser tabs automatically. Someone juggling several repositories could use Rootbar to switch project windows.\nMara: The preview is useful too. I'd want to see the terminal before entering it. You can move through projects and windows with the keyboard, including windows on other full-screen Spaces.\nJohn: Automatic sorting is where I'd spend the three-day trial. Give it two projects with similar names and different browser profiles. A misplaced window is a small interruption that happens repeatedly.\nLiam: It requires Apple silicon and macOS twenty-six or later. The listed price is twenty-nine dollars once. There's also a careful detail in terminal restoration: it can reopen the folder with a command typed in, but you press Return yourself.\nJohn: Good. Remembering my place is helpful. Remembering my place and immediately doing something there requires a longer conversation.",
+      "why_now": "Show HN introduced Rootbar December 6, 2026 at 14:23:59+00:00. It had 32 points and 20 comments at 2026-12-07T08:00:06.313286+00:00. The primary page displayed version 1.0.9.",
+      "why_early": "A fresh public introduction documents folder-based grouping of terminals, editors and browser tabs. Automatic classification and cross-Space behavior are product claims awaiting independent testing. Availability is limited to Apple silicon Macs running macOS 26 or later.",
+      "watch_next": "Independent trials checking project attribution across browser profiles, full-screen Spaces and ambiguous window titles.",
+      "id": "story-a5647179bcad",
+      "number": 3,
+      "category": "Developer workspace tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://rootbar.app",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50784033",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-06T14:23:59+00:00",
+          "observed_at": "2026-12-07T08:00:06.313286+00:00",
+          "url": "https://rootbar.app",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 32,
+            "comments": 20,
+            "url": "https://news.ycombinator.com/item?id=50784033"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-07T08:00:06.313286+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Explore one perception foundation for several robot tasks",
+      "script": "Liam: Over in robotics, Amazon FAR has introduced FAR-1, a base model designed to handle text, images, segmentation and depth as both inputs and outputs. Mara, what does that combination let a robot developer imagine?\nMara: A shared perception foundation beneath several action systems. Recognizing an object, locating its outline and understanding its geometry could draw on related representations. FAR-1 has sixty-two billion parameters, including a sixty-billion-parameter mixture-of-experts transformer and its vision components.\nJohn: And if the shared foundation gets confused, several systems inherit the confusion. Smaller specialists do have the courtesy of breaking separately.\nMara: That's the real experiment. For a robotics research team, compare a shared foundation with separate perception components on the same scenes. Does a better object boundary improve the downstream task, or just produce a nicer mask?\nLiam: Can listeners download FAR-1 and run that comparison tomorrow?\nMara: General availability is a future hope in Amazon's account. Today's resource is the technical explanation. A team can still use it to choose an evaluation: one scene where recognition succeeds but geometry fails, then follow that failure into the proposed action.\nJohn: That's worth studying. The robot needs the shape of the thing it intends to pick up. Its name alone won't keep it off the floor.",
+      "why_now": "Amazon FAR published its primary FAR-1 account December 4, 2026. A December 5 discovery post at 09:00:31-05:00 had 24 likes, 6 replies and 2310 views at 2026-12-07T08:00:06.313286+00:00.",
+      "why_early": "The meaningful change is a first technical introduction of FAR's robotics-native base model and its architecture. The primary account describes future general availability as an aspiration. Deployment counts and latency figures appear in secondary commentary and are not adopted as independently verified measurements.",
+      "watch_next": "Further technical reports and external availability showing how shared perception transfers to manipulation, navigation and locomotion.",
+      "id": "story-37037c1fef72",
+      "number": 4,
+      "category": "Robotics AI",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://far.amazon/blog/far-1-base",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/iliraliu_/status/2129214337612960102",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-05T09:00:31-05:00",
+          "observed_at": "2026-12-07T08:00:06.313286+00:00",
+          "url": "https://far.amazon/blog/far-1-base",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 24,
+            "comments": 6,
+            "views": 2310,
+            "url": "https://x.com/iliraliu_/status/2129214337612960102"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-07T08:00:06.313286+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Inspect post-quantum verification at embedded startup",
+      "script": "Liam: Back from the break, microtun boot brings post-quantum signatures to an embedded bootloader written in Rust. Its introduction targets ESP32 and Pico two. The repository describes using MCUboot's image headers, metadata and trailer formats.\nJohn: So an embedded developer gets something concrete to inspect. What does it promise when the device starts?\nMara: Authenticate the application before running it, carry out a pending upgrade, and refuse an image that fails verification. For someone planning a long-lived connected device, it's a route to exploring a different firmware-signing scheme without inventing the whole image layout.\nJohn: I'd begin with a valid image and a deliberately altered one. Then interrupt an upgrade. The exciting signature still has to fit inside a rather unexciting boot process.\nMara: And measure verification time and storage on the actual board. Working-board trials aren't documented here. Those measurements would make a useful contribution before anyone treats the design as a deployment recommendation.",
+      "why_now": "Show HN introduced microtun boot as post-quantum secure boot for ESP32 and Pico 2 on December 5, 2026 at 12:50:49+00:00. The discussion had 91 points and 31 comments at 2026-12-07T08:00:06.313286+00:00. The retrieved repository displayed 65 stars, 2 forks and 24 commits.",
+      "why_early": "A fresh public introduction provides a Rust bootloader using MCUboot on-flash formats and post-quantum signatures. The excerpt documents intended authentication and upgrade behavior, but does not establish independent security review, working-board trial results or verification overhead.",
+      "watch_next": "Documented board trials covering valid and invalid images, interrupted upgrades, verification time and flash requirements.",
+      "id": "story-9f8e15b1de48",
+      "number": 5,
+      "category": "Embedded security",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/microtun/microtun-boot",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50772972",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-05T12:50:49+00:00",
+          "observed_at": "2026-12-07T08:00:06.313286+00:00",
+          "url": "https://github.com/microtun/microtun-boot",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 91,
+            "comments": 31,
+            "url": "https://news.ycombinator.com/item?id=50772972"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-07T08:00:06.313286+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Build a small model checker you can change",
+      "script": "John: At the learning bench, Andrew Helwer's Create your own TLA tools tutorial offers a satisfying outcome: a small model checker whose internals you actually understand.\nLiam: It walks through lexing, parsing, interpretation and finite-state model checking. Who should put time into that rather than simply using the existing tools?\nMara: A systems developer who wants to understand why a specification is expensive to check, or someone considering a contribution to TLA tools. Helwer builds on Crafting Interpreters, showing successive program changes until you have a minimal checker.\nJohn: Successive changes help. A finished interpreter can look inevitable. The half-built version shows you which decision you actually have to make next.\nMara: And the small implementation gives you somewhere to experiment. I'd work through the supported examples, then change one part of how the checker explores states and compare its results. Keeping the example small makes the consequences visible.\nLiam: Helwer is asking for feedback on the learning experience too. Completing one section and explaining where you got stuck could help the next person reach that first working checker.",
+      "why_now": "Andrew Helwer published the completed tutorial introduction December 6, 2026. Its Lobsters posting at 17:25:42.369-06:00 had 7 points and 1 comment at 2026-12-07T08:00:06.313286+00:00.",
+      "why_early": "The fresh contribution is a newly completed implementation tutorial, developed since mid-2025, leading to a minimal TLA+ model checker. This is distinct from prior Warpspec coverage. Learner outcomes, supported language coverage and independent implementation reports remain open.",
+      "watch_next": "Learner implementations demonstrating the supported specification subset and small experimental extensions.",
+      "id": "story-d95bd48a63fc",
+      "number": 6,
+      "category": "Formal methods education",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/l0hqnc/create_your_own_tla_tools",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-06T17:25:42.369-06:00",
+          "observed_at": "2026-12-07T08:00:06.313286+00:00",
+          "url": "https://ahelwer.ca/post/2026-12-06-tla-tutorial",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 7,
+            "comments": 1,
+            "url": "https://lobste.rs/s/l0hqnc/create_your_own_tla_tools"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-07T08:00:06.313286+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Paint a polygon model inside Aseprite",
+      "script": "Mara: Now for a surprising place to find a polygon editor. Aseprite Model Maker three-D puts modeling inside Aseprite, with extrusion, loop cuts, object and edit modes, and painting through Aseprite's brushes.\nJohn: That's a substantial extra room to discover inside your pixel editor. Can the model leave?\nMara: It exports OBJ. There are adjustable UV layouts and automatic pixel-perfect unwrapping, according to the developer. A game artist could use Aseprite Model Maker to paint polygonal models while staying near familiar texture tools.\nLiam: What would you make first?\nMara: A tiny crate with one unmistakable mark across an edge. Model it, paint it, export it, and check whether that mark lands where you expect in another application. That's enough to test the whole path.\nJohn: Keep the crate tiny. The author acknowledges unstable performance, and Linux users report slowdowns and installation trouble. It's a paid tool in development, so those reports matter before someone budgets an afternoon around it.\nMara: Fair. The possibility is appealing: a small textured prop without repeatedly moving between editors. That first exported crate would tell you whether the convenience survives the journey.",
+      "why_now": "The primary page describes a new release, lists Aseprite-Model-Maker-3D-1.0.zip and displayed publication one day before retrieval. Its December 6, 2026 Lobsters posting at 00:13:39.075-06:00 had 34 points and 4 comments at 2026-12-07T08:00:06.313286+00:00.",
+      "why_early": "The newly released plugin is explicitly in development. Its author acknowledges performance instability, and user comments include Linux performance and packaging difficulties. Modeling, painting and OBJ export are documented features; independent compatibility and reliable performance across platforms remain unresolved.",
+      "watch_next": "Updates addressing installation and performance, plus small exported models checked in external 3D applications.",
+      "id": "story-ea364cbc44fb",
+      "number": 7,
+      "category": "Creative developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://puszke.itch.io/asepritemodelmaker",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/lzzjns/aseprite_model_maker_3d",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-06T00:13:39.075-06:00",
+          "observed_at": "2026-12-07T08:00:06.313286+00:00",
+          "url": "https://puszke.itch.io/asepritemodelmaker",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 34,
+            "comments": 4,
+            "url": "https://lobste.rs/s/lzzjns/aseprite_model_maker_3d"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-07T08:00:06.313286+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Watch a cipher change as its rotor turns",
+      "script": "Liam: And finally, How Enigma Works starts with a battery and a bulb, then builds toward rotors, pawls and cables. You can press keys and watch the electrical path through the diagrams.\nJohn: A computer explanation where following the wire is a reasonable debugging strategy. I'm comfortable already.\nMara: The first little machine has six letters and fixed scrambled wiring. Then the wiring rotates before each key press. Repeat the same letter and watch the output change. For a computing teacher, that makes the move from a fixed substitution to a changing one something students can examine directly.\nLiam: There's also a rotor you can rotate and look inside, plus a configurable Enigma simulation for sending coded messages. I'd ask a learner to predict the next lamp before pressing the key.\nJohn: And when the prediction fails, trace the highlighted route. It's a pleasingly specific question: which connection did you forget had moved?\nMara: Then change the starting position and repeat the message. You get a little experiment in how state changes a computation, with the machinery visible.\nJohn: Finally, a settings panel where turning the knob is the lesson.",
+      "why_now": "Show HN introduced the German Enigma Machine Walkthrough December 6, 2026 at 21:36:50+00:00. It had 121 points and 10 comments at 2026-12-07T08:00:06.313286+00:00.",
+      "why_early": "The fresh contribution is a publicly introduced interactive walkthrough and configurable machine simulation, rather than a new cryptographic technique. Historical and mechanical fidelity and educational effectiveness are not independently established.",
+      "watch_next": "Independent checks of the machine simulation and classroom examples connecting rotor movement with changing substitutions.",
+      "id": "story-c4428119929b",
+      "number": 8,
+      "category": "Offbeat computing education",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://raemond.com/enigma",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50788058",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-06T21:36:50+00:00",
+          "observed_at": "2026-12-07T08:00:06.313286+00:00",
+          "url": "https://raemond.com/enigma",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 121,
+            "comments": 10,
+            "url": "https://news.ycombinator.com/item?id=50788058"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-07T08:00:06.313286+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "Liam: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. While those experiments take shape, take a look at intelligrit dot com."
+  }
+}

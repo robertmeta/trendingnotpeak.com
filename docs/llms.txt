@@ -6,6 +6,10 @@
 - [All editions](https://trendingnotpeak.com/): Browse the full public archive.
 - [Podcast RSS](https://trendingnotpeak.com/feed.xml): Subscribe and find episode audio.
 - [Sitemap](https://trendingnotpeak.com/sitemap.xml): Canonical pages.
+- [December 7, 2026 edition](https://trendingnotpeak.com/2026/12/07/): Stories, selection reasons and source links.
+- [2026-12-07 transcript](https://trendingnotpeak.com/transcripts/2026-12-07.txt): Full spoken script.
+- [2026-12-07 story data](https://trendingnotpeak.com/data/2026-12-07.json): Structured public records and dated signal snapshots.
+- [2026-12-07 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-07/trending-not-peak-2026-12-07-panel-v2.mp3): Download the MP3.
 - [December 6, 2026 edition](https://trendingnotpeak.com/2026/12/06/): Stories, selection reasons and source links.
 - [2026-12-06 transcript](https://trendingnotpeak.com/transcripts/2026-12-06.txt): Full spoken script.
 - [2026-12-06 story data](https://trendingnotpeak.com/data/2026-12-06.json): Structured public records and dated signal snapshots.

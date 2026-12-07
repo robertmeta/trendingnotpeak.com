@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 19.484,
+      "title": "Catch the paper result that stopped matching its run"
+    },
+    {
+      "startTime": 100.445,
+      "title": "Divide difficult searches among communicating agents"
+    },
+    {
+      "startTime": 173.191,
+      "title": "Switch between projects instead of hunting through apps"
+    },
+    {
+      "startTime": 242.188,
+      "title": "Explore one perception foundation for several robot tasks"
+    },
+    {
+      "startTime": 325.458,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 334.906,
+      "title": "Inspect post-quantum verification at embedded startup"
+    },
+    {
+      "startTime": 397.806,
+      "title": "Build a small model checker you can change"
+    },
+    {
+      "startTime": 465.54,
+      "title": "Paint a polygon model inside Aseprite"
+    },
+    {
+      "startTime": 538.771,
+      "title": "Watch a cipher change as its rotor turns"
+    },
+    {
+      "startTime": 606.185,
+      "title": "Closing"
+    }
+  ]
+}
