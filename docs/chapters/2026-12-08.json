@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 24.899,
+      "title": "Explore weather detail between the forecast's grid squares"
+    },
+    {
+      "startTime": 101.578,
+      "title": "Put PostgreSQL inspection beside a configurable SQL assistant"
+    },
+    {
+      "startTime": 178.866,
+      "title": "Make sparse attention account for the hardware"
+    },
+    {
+      "startTime": 250.333,
+      "title": "Carry a program's proof through compilation"
+    },
+    {
+      "startTime": 327.324,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 336.845,
+      "title": "Observe an MCP tool from the server side"
+    },
+    {
+      "startTime": 407.291,
+      "title": "Learn from an agent that reached the real package service"
+    },
+    {
+      "startTime": 483.213,
+      "title": "Test who loses access when text is obscured"
+    },
+    {
+      "startTime": 560.678,
+      "title": "Keep the DVD menu when the disc becomes a smaller file"
+    },
+    {
+      "startTime": 643.745,
+      "title": "Closing"
+    }
+  ]
+}
