@@ -1,0 +1,86 @@
+TNP - 2026-12-10
+
+Mara: What happens after a robot gets the task right once? It's Thursday, December 10. I'm Mara, with our host Liam and John. This is Trending Not Peak. AI helped write this episode, and our voices are synthetic. Explore the stories at trending not peak dot com.
+
+Improve robot manipulation from physical attempts
+
+Mara: First up, FlowDPG gives a robot's unsuccessful attempts a job in training. Skild reports that two Franka arms handled twenty-five AirPods cases in an uninterrupted hour, fifty earbuds altogether, without human intervention. The policy had been trained using this reinforcement learning method.
+John: An uninterrupted hour is useful evidence. It doesn't tell me how many interrupted afternoons came before it.
+Mara: Right, and those afternoons are central to the method. Training starts with recorded demonstrations. The robot then collects physical attempts, which get mixed with the demonstrations. Updated policies return to the robot periodically. A reward model scores intermediate progress and successful completion.
+Liam: What changes technically? A robotics team already collecting attempts needs a reason to investigate.
+Mara: A flow-matching policy refines a proposed motion through several steps. FlowDPG estimates the final action from an intermediate step, then uses a learned critic to suggest an adjustment. Training teaches the policy that adjustment without backpropagating through the whole refinement sequence. Runtime action generation stays the same.
+John: My bet is that physical resets could still eat the savings. Earbuds don't politely return to their starting positions.
+Mara: Then count resets in the experiment. For a manipulation lab, I'd compare demonstration-only training with this update loop on one existing task, recording human minutes as well as success. The reported run used no human corrections recorded while the policy operated. I'd like to learn what that buys over an entire training session.
+
+Reconnect to editing sessions and simplify async plugins
+
+Liam: Closer to the keyboard, Neovim zero point thirteen makes its client-server design easier to use. The connect command discovers running Neovim instances and remote SSH hosts. A detach option lets the editor keep running if its interface closes unexpectedly.
+John: So I can lose the window without losing my place. That's a feature whose demonstration should involve closing the wrong window.
+Liam: Exactly. Developers can use Neovim to resume remote editing. Start a disposable session, change a buffer, detach and reconnect. Check which state survives before making it your everyday workflow.
+Mara: Plugin authors get another substantial addition: vim dot async. It provides coroutine-based structured concurrency in Lua, including errors and cancellation. Tasks can wait for processes, and a parent task waits for its children.
+John: Does cancel mean the children stop too, or does my editor just stop admitting they're there?
+Mara: The release example explicitly closes the parent and its children, then waits for cleanup. I'd adapt that example into a plugin that starts two harmless commands. Cancel halfway through and inspect both processes. That's a useful foundation for tools that fetch information without leaving work running behind the buffer.
+
+Build scientific retrieval with released paper embeddings
+
+Mara: Turning to scientific search, SPECTER3 is Ai2's new family of embedding models for papers and patents. Embeddings turn documents into representations a search system can compare. The release also introduces SPECTER-Bench for training and evaluating scientific retrieval.
+Liam: Who gets a useful experiment out of this immediately?
+Mara: A lab building a literature assistant could use SPECTER3 to retrieve scientific papers. The collection offers several variants, including a roughly three-hundred-million-parameter small model and a four-billion-parameter large model. I'd start with a narrow collection and questions whose relevant papers a researcher already knows.
+John: Include the paper with the inconvenient result. A search system that finds everything supporting my idea is wonderfully agreeable and potentially useless.
+Mara: Yes. Ask for evidence that distinguishes competing explanations, then inspect which papers rise to the top. Compare a smaller and larger variant on those same questions. We have released artifacts to explore; we don't have a field-specific quality result to promise.
+Liam: And keep retrieval separate from the answer writer. First find out whether the right evidence reached the desk.
+
+Train an orchestrator to keep exploring distinct approaches
+
+Liam: Inside the research lab, LOrE tackles a frustrating committee problem. Give several agents a hard question, and they can spend their extra computation revisiting the same approach. Can an orchestrator learn to send them somewhere different?
+Mara: The researchers found that longer chains of thought increasingly refine directions already attempted. They call it exploration contraction. Ordinary models also struggled as orchestrators: solving the problem themselves, proposing redundant directions or stopping early. Larger models didn't remove those behaviors.
+John: Delegation where the manager does the work anyway. At least the failure is recognizable.
+Mara: LOrE trains that management skill explicitly. Synthetic rollouts first teach orchestration behavior. Multi-turn reinforcement learning then combines task rewards with an exploration bonus. The authors report that their nine-billion- and twenty-seven-billion-parameter orchestrators keep improving beyond a million test-time tokens on research-level science, mathematics and computer science benchmarks.
+John: A million tokens makes my question very specific. Is the extra correct answer worth the bill?
+Mara: For an ordinary support question, probably a poor starting budget. For a difficult research problem, I'd compare success at equal compute with a long single-model attempt. Then inspect whether the workers actually tried different ideas.
+Liam: Would distinct ideas alone count as success?
+Mara: No. They have to improve the eventual solution. The useful possibility for agent researchers is a trained coordinator that spends additional compute productively. The benchmark curve makes that worth investigating; it doesn't settle the economics.
+
+Thanks to Intelligrit
+
+John: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. While we turn those research ideas into smaller experiments, explore intelligrit dot com.
+
+Explore Datasette analysis with local Qwen models
+
+Liam: Back from the break, Datasette Agent has a newly demonstrated route to local models. Simon Willison introduces the datasette-llama-server plugin, using Qwen three point five four-B and Qwen four thirty-five-B-A-three-B to work with data.
+Mara: He reports that both handle SQL well, and that the larger model can build custom JavaScript dashboards. A developer with a small database could use Datasette Agent to query data with local models, then compare the generated query with an answer they can calculate themselves.
+John: Give it a join that duplicates rows. Beautiful dashboards have been built on that mistake since well before language models.
+Mara: Good test. Use two tiny tables where one record has several matches. Ask for a total, inspect the SQL, and check whether the dashboard preserves the same calculation.
+Liam: This is a practitioner's demonstration, so we shouldn't promise either model's accuracy or speed on somebody else's machine.
+John: But the plugin gives a data-tool builder a concrete connection to investigate. Start with the correct total. The chart can earn its colors afterward.
+
+Study image generation and editing on a phone
+
+Mara: Turning to images, DreamLite2 studies generation and instruction-guided editing on mobile devices. Its diffusion transformer backbone has three hundred ninety million parameters. The authors report generating a thousand-twenty-four-square image in one point nine three seconds on an iPhone seventeen Pro, using four sampling steps.
+John: And editing? Drawing a new picture and keeping the part I liked are different requests.
+Mara: They report single-image editing in two point seven eight seconds on that phone. The model combines linear and full attention, reduces the spatial size of its latent representation, and distills generation and editing capabilities into one compact model.
+Liam: What could an application developer imagine building around that?
+Mara: A photo tool where someone makes a small visual change and sees the result quickly enough to revise it again. This is research, rather than an available app we can hand listeners. If an implementation becomes available, I'd test changing one object while checking that nearby lettering and faces remain intact.
+John: Then do it twenty times. A phone has opinions about sustained work, usually expressed as heat.
+Mara: Yes. Repeated edits would test both the interaction and the device budget. The reported timings make that kind of immediate editing worth exploring.
+
+Ship desktop configuration through ordinary Ubuntu packages
+
+John: Over in desktop maintenance, Bivouac addresses computers that commit the administrative offense of being switched off. Solène Rapenne wanted to manage a small Ubuntu fleet whose machines can spend days asleep or offline.
+Liam: How does a configuration change reach the machine when it comes back?
+John: Through ordinary deb packages in a private apt repository. Unattended upgrades install the updates, or you trigger them manually. Packages supply configuration drop-ins rather than rewriting the original files. A Prometheus metric reports each computer's state for monitoring in Grafana.
+Mara: That's useful for someone maintaining a few development desktops without wanting another always-connected management workflow. Bivouac starts as a template you fork privately and fill with your machines.
+Liam: What would you put through it first?
+Mara: One harmless desktop preference on a spare machine. Leave it offline while publishing another package version, then reconnect and inspect the applied setting and reported state.
+John: I'd enjoy a configuration system meeting the computer where it already gets updates. The experiment is whether that convenience survives the laptop spending a week in a drawer.
+
+Give a vintage palmtop a documented NetBSD route
+
+John: And finally, an HP Jornada six-eighty has received a fresh NetBSD eleven point one installation guide. A Windows CE-era palmtop has apparently declined to retire.
+Liam: The BSD Cafe Journal author reports succeeding after finding old documentation unreliable. What's useful here beyond the pleasure of making an old machine boot?
+Mara: For retrocomputing enthusiasts, it's a concrete path through disk layout and manual installation. For someone learning operating systems, the constraints make normally hidden installation decisions visible. The author also published corrections for swap partitioning and entropy information.
+John: The manual part matters. The author says the standard installer became confused by disk labels, and limited memory could cause trouble unpacking the installation sets. This is a spare-hardware project with some patience attached.
+Liam: Follow the guide's preparation steps first and compare them with the actual machine. A successful second installation would be useful feedback for the next person.
+John: A computer small enough to fit in a pocket, with installation notes large enough to occupy the afternoon. I can see the appeal.
+
+Liam: SPECTER3 to retrieve scientific papers, Neovim to resume remote editing, and Datasette Agent to query data with local models. Which one fits a problem you've been putting off? Explore the projects and sources at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. Leave a little desk space for the palmtop.

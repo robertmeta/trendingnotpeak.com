@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 19.483,
+      "title": "Improve robot manipulation from physical attempts"
+    },
+    {
+      "startTime": 112.786,
+      "title": "Reconnect to editing sessions and simplify async plugins"
+    },
+    {
+      "startTime": 185.746,
+      "title": "Build scientific retrieval with released paper embeddings"
+    },
+    {
+      "startTime": 256.479,
+      "title": "Train an orchestrator to keep exploring distinct approaches"
+    },
+    {
+      "startTime": 353.976,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 366.622,
+      "title": "Explore Datasette analysis with local Qwen models"
+    },
+    {
+      "startTime": 434.05,
+      "title": "Study image generation and editing on a phone"
+    },
+    {
+      "startTime": 510.379,
+      "title": "Ship desktop configuration through ordinary Ubuntu packages"
+    },
+    {
+      "startTime": 582.164,
+      "title": "Give a vintage palmtop a documented NetBSD route"
+    },
+    {
+      "startTime": 654.537,
+      "title": "Closing"
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-10",
+  "title": "TNP - 2026-12-10",
+  "intro": "Mara: What happens after a robot gets the task right once? It's Thursday, December 10. I'm Mara, with our host Liam and John. This is Trending Not Peak. AI helped write this episode, and our voices are synthetic. Explore the stories at trending not peak dot com.",
+  "outro": "Liam: SPECTER3 to retrieve scientific papers, Neovim to resume remote editing, and Datasette Agent to query data with local models. Which one fits a problem you've been putting off? Explore the projects and sources at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. Leave a little desk space for the palmtop.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-10/trending-not-peak-2026-12-10-panel-v2.mp3",
+    "duration_seconds": 676.947959,
+    "bytes": 10833359,
+    "embedded_chapters": 11,
+    "sha256": "1a8a25c6f432a89bd7ae1280db5cd14a4809fc0c058a40d3f26b0baf580315b1"
+  },
+  "stories": [
+    {
+      "title": "Improve robot manipulation from physical attempts",
+      "script": "Mara: First up, FlowDPG gives a robot's unsuccessful attempts a job in training. Skild reports that two Franka arms handled twenty-five AirPods cases in an uninterrupted hour, fifty earbuds altogether, without human intervention. The policy had been trained using this reinforcement learning method.\nJohn: An uninterrupted hour is useful evidence. It doesn't tell me how many interrupted afternoons came before it.\nMara: Right, and those afternoons are central to the method. Training starts with recorded demonstrations. The robot then collects physical attempts, which get mixed with the demonstrations. Updated policies return to the robot periodically. A reward model scores intermediate progress and successful completion.\nLiam: What changes technically? A robotics team already collecting attempts needs a reason to investigate.\nMara: A flow-matching policy refines a proposed motion through several steps. FlowDPG estimates the final action from an intermediate step, then uses a learned critic to suggest an adjustment. Training teaches the policy that adjustment without backpropagating through the whole refinement sequence. Runtime action generation stays the same.\nJohn: My bet is that physical resets could still eat the savings. Earbuds don't politely return to their starting positions.\nMara: Then count resets in the experiment. For a manipulation lab, I'd compare demonstration-only training with this update loop on one existing task, recording human minutes as well as success. The reported run used no human corrections recorded while the policy operated. I'd like to learn what that buys over an entire training session.",
+      "why_now": "Skild highlighted FlowDPG December 9, 2026 at 14:08:39-05:00. At 2026-12-10T08:00:03.267390+00:00, the announcement had 155 likes, 5 replies and 15017 views. The primary account documents training and a one-hour manipulation demonstration. This is one interest observation, not measured acceleration.",
+      "why_early": "The emerging contribution is reinforcement learning for flow-matching policies using physical attempts alongside original demonstrations. Skild reports an uninterrupted run involving 25 AirPods cases and 50 earbuds without human intervention. That bounded demonstration does not establish general manipulation reliability, independent reproduction or learning continuously during the demonstration. Global saturation is unknown within the configured sources.",
+      "watch_next": "Independent reproductions reporting physical training attempts, human resets, held-out task success and retention of previously learned skills.",
+      "id": "story-d443778658bc",
+      "number": 1,
+      "category": "Robotics research",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://www.skild.ai/blogs/flowdpg",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/skildai/status/2130741433027969335",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-09T14:08:39-05:00",
+          "observed_at": "2026-12-10T08:00:03.267390+00:00",
+          "url": "https://www.skild.ai/blogs/flowdpg",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 155,
+            "comments": 5,
+            "views": 15017,
+            "url": "https://x.com/skildai/status/2130741433027969335"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-10T08:00:03.267390+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Reconnect to editing sessions and simplify async plugins",
+      "script": "Liam: Closer to the keyboard, Neovim zero point thirteen makes its client-server design easier to use. The connect command discovers running Neovim instances and remote SSH hosts. A detach option lets the editor keep running if its interface closes unexpectedly.\nJohn: So I can lose the window without losing my place. That's a feature whose demonstration should involve closing the wrong window.\nLiam: Exactly. Developers can use Neovim to resume remote editing. Start a disposable session, change a buffer, detach and reconnect. Check which state survives before making it your everyday workflow.\nMara: Plugin authors get another substantial addition: vim dot async. It provides coroutine-based structured concurrency in Lua, including errors and cancellation. Tasks can wait for processes, and a parent task waits for its children.\nJohn: Does cancel mean the children stop too, or does my editor just stop admitting they're there?\nMara: The release example explicitly closes the parent and its children, then waits for cleanup. I'd adapt that example into a plugin that starts two harmless commands. Cancel halfway through and inspect both processes. That's a useful foundation for tools that fetch information without leaving work running behind the buffer.",
+      "why_now": "Neovim's primary announcement introduces version 0.13 in December 2026. Its Lobsters submission appeared December 9 at 12:36:16.507-06:00 and had 42 points and 9 comments at 2026-12-10T08:00:03.267390+00:00.",
+      "why_early": "The material change is the 0.13 release, including ergonomic instance discovery, remote-SSH connections, detachment behavior and vim.async. Neovim itself is established; independent experience with these new workflows and plugin cancellation behavior remains to develop.",
+      "watch_next": "Plugin examples and remote-session trials checking reconnection, child-task cancellation and cleanup after interrupted processes.",
+      "id": "story-d2f3c4e42b07",
+      "number": 2,
+      "category": "Developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://neovim.io/news/release-0.13",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-09T12:36:16.507-06:00",
+          "observed_at": "2026-12-10T08:00:03.267390+00:00",
+          "url": "https://neovim.io/news/release-0.13",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 42,
+            "comments": 9,
+            "url": "https://lobste.rs/s/caqnj4/neovim_0_13_multicursor_remote_ssh_vim"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-10T08:00:03.267390+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Build scientific retrieval with released paper embeddings",
+      "script": "Mara: Turning to scientific search, SPECTER3 is Ai2's new family of embedding models for papers and patents. Embeddings turn documents into representations a search system can compare. The release also introduces SPECTER-Bench for training and evaluating scientific retrieval.\nLiam: Who gets a useful experiment out of this immediately?\nMara: A lab building a literature assistant could use SPECTER3 to retrieve scientific papers. The collection offers several variants, including a roughly three-hundred-million-parameter small model and a four-billion-parameter large model. I'd start with a narrow collection and questions whose relevant papers a researcher already knows.\nJohn: Include the paper with the inconvenient result. A search system that finds everything supporting my idea is wonderfully agreeable and potentially useless.\nMara: Yes. Ask for evidence that distinguishes competing explanations, then inspect which papers rise to the top. Compare a smaller and larger variant on those same questions. We have released artifacts to explore; we don't have a field-specific quality result to promise.\nLiam: And keep retrieval separate from the answer writer. First find out whether the right evidence reached the desk.",
+      "why_now": "Ai2 introduced SPECTER3 and SPECTER-Bench December 8, 2026 at 15:19:28-05:00. The announcement had 182 likes, 9 replies and 15337 views at 2026-12-10T08:00:03.267390+00:00. The retrieved collection lists small, base, large and late variants alongside the benchmark and results resources.",
+      "why_early": "The concrete change is a newly introduced family of scientific paper and patent embedding models with a retrieval training and evaluation benchmark. The supplied collection establishes available artifacts, not comparative retrieval quality, deployment memory or effectiveness on a particular scientific field.",
+      "watch_next": "Independent field-specific retrieval comparisons measuring relevant-paper ranking, memory requirements and performance across model variants.",
+      "id": "story-719ba0cfcf1b",
+      "number": 3,
+      "category": "Open research tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://huggingface.co/collections/allenai/specter3",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/allen_ai/status/2130396866932003222",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-08T15:19:28-05:00",
+          "observed_at": "2026-12-10T08:00:03.267390+00:00",
+          "url": "https://huggingface.co/collections/allenai/specter3",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 182,
+            "comments": 9,
+            "views": 15337,
+            "url": "https://x.com/allen_ai/status/2130396866932003222"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-10T08:00:03.267390+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Train an orchestrator to keep exploring distinct approaches",
+      "script": "Liam: Inside the research lab, LOrE tackles a frustrating committee problem. Give several agents a hard question, and they can spend their extra computation revisiting the same approach. Can an orchestrator learn to send them somewhere different?\nMara: The researchers found that longer chains of thought increasingly refine directions already attempted. They call it exploration contraction. Ordinary models also struggled as orchestrators: solving the problem themselves, proposing redundant directions or stopping early. Larger models didn't remove those behaviors.\nJohn: Delegation where the manager does the work anyway. At least the failure is recognizable.\nMara: LOrE trains that management skill explicitly. Synthetic rollouts first teach orchestration behavior. Multi-turn reinforcement learning then combines task rewards with an exploration bonus. The authors report that their nine-billion- and twenty-seven-billion-parameter orchestrators keep improving beyond a million test-time tokens on research-level science, mathematics and computer science benchmarks.\nJohn: A million tokens makes my question very specific. Is the extra correct answer worth the bill?\nMara: For an ordinary support question, probably a poor starting budget. For a difficult research problem, I'd compare success at equal compute with a long single-model attempt. Then inspect whether the workers actually tried different ideas.\nLiam: Would distinct ideas alone count as success?\nMara: No. They have to improve the eventual solution. The useful possibility for agent researchers is a trained coordinator that spends additional compute productively. The benchmark curve makes that worth investigating; it doesn't settle the economics.",
+      "why_now": "The LOrE preprint was submitted December 8, 2026 at 17:24:48 UTC. A December 9 discovery post at 09:22:01-05:00 had 202 likes, 48 replies and 14123 views at 2026-12-10T08:00:03.267390+00:00.",
+      "why_early": "Recent primary research introduces a two-stage procedure specifically training orchestration behavior. The authors report continued benchmark improvement beyond one million test-time tokens with 9B and 27B orchestrators. These are author-reported research results; public implementation availability, independent reproduction and practical cost effectiveness remain unestablished.",
+      "watch_next": "Compute-matched reproductions comparing trained orchestration with ordinary chains of thought, including distinct approaches, complete latency and successful solutions.",
+      "id": "story-58ec7d34df25",
+      "number": 4,
+      "category": "AI research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.13552",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/omarsar0/status/2130669300935790985",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-09T09:22:01-05:00",
+          "observed_at": "2026-12-10T08:00:03.267390+00:00",
+          "url": "https://arxiv.org/abs/2612.13552",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 202,
+            "comments": 48,
+            "views": 14123,
+            "url": "https://x.com/omarsar0/status/2130669300935790985"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-10T08:00:03.267390+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Explore Datasette analysis with local Qwen models",
+      "script": "Liam: Back from the break, Datasette Agent has a newly demonstrated route to local models. Simon Willison introduces the datasette-llama-server plugin, using Qwen three point five four-B and Qwen four thirty-five-B-A-three-B to work with data.\nMara: He reports that both handle SQL well, and that the larger model can build custom JavaScript dashboards. A developer with a small database could use Datasette Agent to query data with local models, then compare the generated query with an answer they can calculate themselves.\nJohn: Give it a join that duplicates rows. Beautiful dashboards have been built on that mistake since well before language models.\nMara: Good test. Use two tiny tables where one record has several matches. Ask for a total, inspect the SQL, and check whether the dashboard preserves the same calculation.\nLiam: This is a practitioner's demonstration, so we shouldn't promise either model's accuracy or speed on somebody else's machine.\nJohn: But the plugin gives a data-tool builder a concrete connection to investigate. Start with the correct total. The chart can earn its colors afterward.",
+      "why_now": "Simon Willison introduced a local-model Datasette demonstration and the new datasette-llama-server plugin December 9, 2026 at 20:05:03-05:00. The post had 131 likes, 98 replies and 14226 views at 2026-12-10T08:00:03.267390+00:00.",
+      "why_early": "The meaningful change is the introduced local-model plugin and a first-person demonstration using Qwen 3.5 4B and Qwen 4 35B-A3B with Datasette Agent. SQL handling and dashboard generation are demonstrator claims, not systematic accuracy measurements. Hardware requirements, quantization and complete data-flow behavior are unestablished.",
+      "watch_next": "Reproducible plugin examples reporting hardware, model configuration, SQL correctness and generated-dashboard behavior on known datasets.",
+      "id": "story-e9f3b509c0e8",
+      "number": 5,
+      "category": "Local AI tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=_cUd4W6HMXI",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/simonw/status/2130831125681693005",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-09T20:05:03-05:00",
+          "observed_at": "2026-12-10T08:00:03.267390+00:00",
+          "url": "https://www.youtube.com/watch?v=_cUd4W6HMXI",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 131,
+            "comments": 98,
+            "views": 14226,
+            "url": "https://x.com/simonw/status/2130831125681693005"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-10T08:00:03.267390+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Study image generation and editing on a phone",
+      "script": "Mara: Turning to images, DreamLite2 studies generation and instruction-guided editing on mobile devices. Its diffusion transformer backbone has three hundred ninety million parameters. The authors report generating a thousand-twenty-four-square image in one point nine three seconds on an iPhone seventeen Pro, using four sampling steps.\nJohn: And editing? Drawing a new picture and keeping the part I liked are different requests.\nMara: They report single-image editing in two point seven eight seconds on that phone. The model combines linear and full attention, reduces the spatial size of its latent representation, and distills generation and editing capabilities into one compact model.\nLiam: What could an application developer imagine building around that?\nMara: A photo tool where someone makes a small visual change and sees the result quickly enough to revise it again. This is research, rather than an available app we can hand listeners. If an implementation becomes available, I'd test changing one object while checking that nearby lettering and faces remain intact.\nJohn: Then do it twenty times. A phone has opinions about sustained work, usually expressed as heat.\nMara: Yes. Repeated edits would test both the interaction and the device budget. The reported timings make that kind of immediate editing worth exploring.",
+      "why_now": "The DreamLite2 paper page dates publication December 8, 2026 and author submission December 9. Its December 9 discovery post at 02:16:13-05:00 had 116 likes, 8 replies and 16267 views at 2026-12-10T08:00:03.267390+00:00. The retrieved page displayed 22 upvotes and a +14 indicator without an established comparison interval.",
+      "why_early": "Recent primary research describes a compact unified generation and editing model with author-reported iPhone 17 Pro timings. The paper establishes an experimental architecture and reported measurements, not a generally available phone application. Downloadable implementation availability, sustained thermal behavior and independent quality comparisons remain unestablished.",
+      "watch_next": "Independent device trials measuring repeated generation and editing, peak memory, thermal behavior and preservation of requested image details.",
+      "id": "story-571aff73eb25",
+      "number": 6,
+      "category": "On-device AI research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://huggingface.co/papers/2612.12225",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/_akhaliq/status/2130562144529949182",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-09T02:16:13-05:00",
+          "observed_at": "2026-12-10T08:00:03.267390+00:00",
+          "url": "https://huggingface.co/papers/2612.12225",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 116,
+            "comments": 8,
+            "views": 16267,
+            "url": "https://x.com/_akhaliq/status/2130562144529949182"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-10T08:00:03.267390+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Ship desktop configuration through ordinary Ubuntu packages",
+      "script": "John: Over in desktop maintenance, Bivouac addresses computers that commit the administrative offense of being switched off. Solène Rapenne wanted to manage a small Ubuntu fleet whose machines can spend days asleep or offline.\nLiam: How does a configuration change reach the machine when it comes back?\nJohn: Through ordinary deb packages in a private apt repository. Unattended upgrades install the updates, or you trigger them manually. Packages supply configuration drop-ins rather than rewriting the original files. A Prometheus metric reports each computer's state for monitoring in Grafana.\nMara: That's useful for someone maintaining a few development desktops without wanting another always-connected management workflow. Bivouac starts as a template you fork privately and fill with your machines.\nLiam: What would you put through it first?\nMara: One harmless desktop preference on a spare machine. Leave it offline while publishing another package version, then reconnect and inspect the applied setting and reported state.\nJohn: I'd enjoy a configuration system meeting the computer where it already gets updates. The experiment is whether that convenience survives the laptop spending a week in a drawer.",
+      "why_now": "Solène Rapenne published the first-person Bivouac account December 9, 2026. Its Lobsters posting at 10:40:28.388-06:00 had 12 points and 8 comments at 2026-12-10T08:00:03.267390+00:00.",
+      "why_early": "The fresh contribution is a documented configuration template and practitioner workflow for intermittently connected Ubuntu desktops. It distributes settings as deb packages through a private apt repository. Broader fleet experience, rollback behavior and independent operational validation are not established by the excerpt.",
+      "watch_next": "Independent small-fleet trials checking configuration updates after long offline periods, package failures and monitoring accuracy.",
+      "id": "story-00fbf1edfc06",
+      "number": 7,
+      "category": "Developer infrastructure",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-09T10:40:28.388-06:00",
+          "observed_at": "2026-12-10T08:00:03.267390+00:00",
+          "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 12,
+            "comments": 8,
+            "url": "https://lobste.rs/s/pwlb3c/managing_ubuntu_desktops"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-10T08:00:03.267390+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give a vintage palmtop a documented NetBSD route",
+      "script": "John: And finally, an HP Jornada six-eighty has received a fresh NetBSD eleven point one installation guide. A Windows CE-era palmtop has apparently declined to retire.\nLiam: The BSD Cafe Journal author reports succeeding after finding old documentation unreliable. What's useful here beyond the pleasure of making an old machine boot?\nMara: For retrocomputing enthusiasts, it's a concrete path through disk layout and manual installation. For someone learning operating systems, the constraints make normally hidden installation decisions visible. The author also published corrections for swap partitioning and entropy information.\nJohn: The manual part matters. The author says the standard installer became confused by disk labels, and limited memory could cause trouble unpacking the installation sets. This is a spare-hardware project with some patience attached.\nLiam: Follow the guide's preparation steps first and compare them with the actual machine. A successful second installation would be useful feedback for the next person.\nJohn: A computer small enough to fit in a pocket, with installation notes large enough to occupy the afternoon. I can see the appeal.",
+      "why_now": "The BSD Cafe Journal published the first-person HP Jornada 680 installation account December 9, 2026, with same-day corrections covering swap partitioning and entropy information. Its Lobsters posting at 05:44:20.844-06:00 had 23 points and 10 comments at 2026-12-10T08:00:03.267390+00:00.",
+      "why_early": "The fresh contribution is a successful, newly documented NetBSD 11.1 installation procedure for a vintage platform whose existing documentation the author found outdated. This is one practitioner's account; universal hardware compatibility and reliability are not established. The author reports that the normal installer failed and documents a manual route.",
+      "watch_next": "Independent Jornada 680 installations confirming disk layout, swap configuration, boot behavior and corrections to the guide.",
+      "id": "story-2dbda5416f32",
+      "number": 8,
+      "category": "Offbeat computing",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-09T05:44:20.844-06:00",
+          "observed_at": "2026-12-10T08:00:03.267390+00:00",
+          "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 23,
+            "comments": 10,
+            "url": "https://lobste.rs/s/vsm96n/installing_netbsd_11_1_on_hp_jornada_680"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-10T08:00:03.267390+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "John: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. While we turn those research ideas into smaller experiments, explore intelligrit dot com."
+  }
+}
