@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 19.782,
+      "title": "Let an issue bot earn its closing permissions"
+    },
+    {
+      "startTime": 92.373,
+      "title": "Generate video with fewer transformer calls"
+    },
+    {
+      "startTime": 161.412,
+      "title": "Give Linux the screen without leaving macOS"
+    },
+    {
+      "startTime": 232.981,
+      "title": "Find where a web agent gets stuck"
+    },
+    {
+      "startTime": 296.791,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 306.549,
+      "title": "Audit JSON dependencies after an orjson disclosure"
+    },
+    {
+      "startTime": 392.226,
+      "title": "Browse AI projects by measured outcomes"
+    },
+    {
+      "startTime": 456.975,
+      "title": "Give a game agent an actual pixel grid"
+    },
+    {
+      "startTime": 526.523,
+      "title": "Print two photographs into one changing relief"
+    },
+    {
+      "startTime": 605.21,
+      "title": "Closing"
+    }
+  ]
+}

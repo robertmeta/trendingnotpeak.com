@@ -1,0 +1,90 @@
+TNP - 2026-12-11
+
+Mara: When should an agent earn the right to close your issue? It's Friday, December 11. I'm Mara, with our host Liam and John. This is Trending Not Peak. We use AI-assisted writing and synthetic voices. Explore today's projects and sources at trending not peak dot com.
+
+Let an issue bot earn its closing permissions
+
+Liam: First up, VS Code Sweeper reads an old bug report and checks whether the code still has the problem. That's useful work. When should it get permission to close the report?
+Mara: The VS Code team spent four months working toward that. Its new account says Sweeper reviewed more than twenty-five thousand issues and proposed closing about thirty-three hundred. Engineers closed most of the accepted proposals. A bot closed about six hundred seventy.
+John: And the person whose perfectly good report disappears gets to become the unpaid quality department.
+Mara: That's the team's concern too. They report six known incorrect closures overall, including one by the bot. They began with proposals only, then added a second review by a different model before allowing automatic closures.
+John: Known is carrying some weight. Someone who gives up filing reports doesn't appear in the correction count.
+Liam: So how would a smaller project's maintainer use this?
+Mara: Start with a fixed batch of old issues and require a proposed explanation with the code evidence. Review the ones it wants to keep open too. I'd want to learn whether it distinguishes a shipped fix from a similar-looking change.
+John: I'd run that. Finding the right explanation could save time even if the maintainer keeps the closing button.
+
+Generate video with fewer transformer calls
+
+Mara: Turning to video, FastPAN2 reduces a PAN2 generation from a hundred transformer calls to eight. Its released weights support text-to-video and image-to-video, producing five to twenty seconds at twenty-four frames per second.
+John: Eight calls sounds manageable. What am I calling them on?
+Mara: The team's twenty-second demonstration took nine point zero three seconds on eight NVIDIA B-three-hundred GPUs, at twelve-forty-eight by seven-oh-four resolution. The student transformer alone is listed as sixty gigabytes in its released format.
+John: There goes my casual laptop afternoon.
+Liam: Who gets a practical option here?
+Mara: A video research team with suitable compute can use FastPAN2 to generate short videos and compare motion against the teacher. The model combines distillation with attention that skips most blocks. I'd use the same starting image and ask for one object to pass behind another.
+John: Check the object when it comes back. Faster disappearing bicycles are still disappearing bicycles.
+Mara: Exactly. And there's a changed control to account for: guidance is distilled into the student, so it has no negative prompt. That matters if your existing workflow relies on one.
+
+Give Linux the screen without leaving macOS
+
+John: Closer to the desktop, Underlay gives Arch Linux the whole screen on a Mac. Including the keyboard shortcuts that normally drag you straight back to macOS. Someone has thought about the argument over Command-Tab.
+Liam: It's a version-zero-point-one application for Apple silicon and macOS twenty-six. It downloads and installs Arch Linux ARM, lets you choose shared folders, and keeps macOS available through a switching shortcut.
+Mara: A developer could use Underlay to run Linux desktop tools while keeping Mac applications nearby. Shared folders appear inside Linux, a Linux web server can be opened from the Mac, and clipboard copying works across the two systems.
+John: That's the experiment I'd care about. Edit a little project, build it in Linux, open its page on the Mac. Count the awkward crossings.
+Mara: The project reports accelerated Vulkan and OpenGL graphics, plus a zero-point-seven-five-second cold boot on an M-four Pro MacBook Pro. I'd check the particular desktop application I need before getting attached to that number.
+Liam: Underlay offers a compact way to explore that mixed workflow. Use a disposable project first and see whether the shared files behave as you expect.
+
+Find where a web agent gets stuck
+
+Liam: Over on the web, Adapting Web Applications for AI Agents starts with an agent failing a task. The new DeepLearning dot AI course, built with Ora, follows changes intended to help it finish. Mara, what makes that useful beyond improving a score?
+Mara: You can follow a specific obstruction into a specific design change. The course covers helping agents discover an application, guiding tasks with skills, and exposing website actions through WebMCP instead of relying entirely on clicks and forms.
+John: I'd worry about teaching the website to pass one very familiar examination.
+Mara: Then save a second task before making changes. For a web developer, the exercise could be a failed form workflow. Fix the obstruction, rerun it, then see whether another agent can complete the held-out task.
+Liam: Does easier automation include letting it approve everything?
+Mara: The course also examines authorization and MCP Apps, which can bring a person into the workflow when a choice or approval is needed. I'd include that handoff in the test. A completed task should still belong to the person who requested it.
+
+Thanks to Intelligrit
+
+Liam: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. We'll return to the experiments in a moment. Explore intelligrit dot com.
+
+Audit JSON dependencies after an orjson disclosure
+
+John: Back from the break, orjson needs attention from Python maintainers. Trail of Bits and OpenAI report independently finding vulnerabilities and demonstrating code execution. At publication, there was no patched upstream release.
+Liam: Which operations are involved?
+John: Serializing untrusted data can allow arbitrary code execution. Parsing untrusted JSON has a separate problem that can change what the application reads. The report demonstrates a signed token whose decoded permissions come out wrong.
+Mara: That gives application teams two paths to inspect: where outside data gets encoded and where it gets decoded. Include indirect dependencies. You might be using the library through another package.
+Liam: What alternatives does the disclosure offer?
+Mara: The authors recommend the standard-library json module or pydantic core when they meet your API and performance needs. They also provide meteorjson as a temporary fork while teams plan a longer migration.
+John: And downgrading isn't their workaround. They identify affected releases going back at least to three point ten point six, including three point thirteen point zero.
+Mara: For a service maintainer, compare a replacement using representative payloads and check the resulting values and types. This is a concrete reason to give the serialization boundary its own compatibility test.
+
+Browse AI projects by measured outcomes
+
+Mara: For a different kind of discovery, AI for Progress is OpenRouter's new public library of AI work with measured outcomes. You can browse areas such as accessibility, education and energy, and switch between plain-language summaries and descriptions as published.
+John: Measured outcomes is a promising shelf label. Who decides what gets shelved?
+Mara: OpenRouter says every entry is reviewed against a public rubric, with no paid placement. That gives you a process to inspect. It doesn't make the library an independent replication of each result.
+Liam: Who might find an idea here that they wouldn't get from another model leaderboard?
+Mara: Someone choosing an applied project. The entries include agricultural advice and skill-training studies. I'd pick a task close to my own work, then follow its source and ask what changed for the people using the system.
+John: And what they compared it with. An immediate test score and a lasting improvement deserve different plans.
+Liam: That makes the library useful as a route into a study. Find a concrete outcome, examine its conditions, and decide whether there's a smaller experiment you could reproduce.
+
+Give a game agent an actual pixel grid
+
+Liam: At the game workbench, Mopan's new pixel-art guide identifies a very fixable problem. An image can look pixelated while having no consistent pixel grid. Then a coding agent stretches it to fit the window and adds smoothing.
+John: The pixels have acquired individual career ambitions.
+Mara: The guide gives game creators concrete constraints to communicate: draw at a deliberately small resolution, enlarge by whole numbers without blending, and keep the palette controlled. It also points out how sprite scaling and transparency can introduce details that break the intended grid.
+Liam: What would you change tomorrow in a small game?
+Mara: Take one room and one moving character. Specify the logical canvas and scaling rule, then resize the window while the character moves. Inspect whether every art pixel stays the same size. That's a task you can give a coding agent with a visible acceptance condition.
+John: I like that better than asking it to make the game more retro. Though a technically perfect grid can still contain an ugly chair.
+Mara: Absolutely. The guide leaves room for composition and taste. This experiment removes one source of visual muddle so the artist can judge the chair.
+
+Print two photographs into one changing relief
+
+John: And finally, pistograph turns two photographs into a single printed relief. Look from the left and you get one picture. Look from the right and you get the other. A photograph with a small disagreement built in.
+Mara: The studio converts the images to grayscale and puts their tones into black and white areas on pyramid faces. You can adjust framing and surface style, move the preview, and download separate STL files or a multi-material three-M-F.
+Liam: So a maker can use pistograph to combine photographs in relief. How small should the first experiment be?
+John: Small enough to finish before you lose interest in both photographs. The site's example puts four five-centimeter tiles at nine hours twenty-five minutes on a Bambu Lab A-one with AMS lite.
+Mara: I'd choose two simple, high-contrast subjects and compare the physical result with the preview. The pyramid-wedge method requires black and white materials. You can explore the studio without an account or a printer, so a classroom could begin by predicting which faces show each image.
+Liam: Then move around the result and see where one picture gives way to the other.
+John: An interface whose viewing instructions include walking slightly sideways. Good. We've been sitting here long enough.
+
+John: FastPAN2 to generate short videos, Underlay to run Linux desktop tools, and pistograph to combine photographs in relief. Three very different experiments for the weekend. Find their sources at trending not peak dot com. I'm John, with Liam and Mara. Thanks for listening to Trending Not Peak. Start with the small print; the wall can wait.
