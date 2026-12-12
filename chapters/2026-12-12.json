@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 22.655,
+      "title": "Render robot simulations using reference photographs"
+    },
+    {
+      "startTime": 101.089,
+      "title": "Build mail workflows around a programmable suite"
+    },
+    {
+      "startTime": 180.231,
+      "title": "Give image diffusion a programmable editing step"
+    },
+    {
+      "startTime": 258.262,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 268.104,
+      "title": "Inspect the assumptions an agent puts into search"
+    },
+    {
+      "startTime": 351.789,
+      "title": "Explore sandboxing in a concurrent language release"
+    },
+    {
+      "startTime": 419.614,
+      "title": "Keep editable text and page layout in one file"
+    },
+    {
+      "startTime": 498.23,
+      "title": "Meet the mechanical duck in an AI timeline"
+    },
+    {
+      "startTime": 584.132,
+      "title": "Closing"
+    }
+  ]
+}

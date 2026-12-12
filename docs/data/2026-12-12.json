@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-12",
+  "title": "TNP - 2026-12-12",
+  "intro": "John: Can a better-looking simulation teach a robot something useful? It's Saturday, December 12. I'm John, with our host Liam and Mara. This is Trending Not Peak. AI helped write this episode, and our voices are synthetic. Explore today's stories at trending not peak dot com.",
+  "outro": "Mara: RobotDLSS to render simulated robot videos. Haraka to host programmable mail. Portable Markdown to package paginated documents. Pick one small experiment and see what survives contact with your own task. Sources are at trending not peak dot com. I'm Mara, with Liam and John. Thanks for listening to Trending Not Peak. The mechanical duck can explain itself.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-12/trending-not-peak-2026-12-12-panel-v2.mp3",
+    "duration_seconds": 609.215125,
+    "bytes": 9749457,
+    "embedded_chapters": 10,
+    "sha256": "c6bd80292a64b6d2bcb5fde442ee440fdadddc033ce2d9310badc83937ba0556"
+  },
+  "stories": [
+    {
+      "title": "Render robot simulations using reference photographs",
+      "script": "Mara: First up, RobotDLSS takes a simulated robot video and reference photographs, then renders frames intended to look like the real scene while staying aligned with the simulation. Ai2 has published inference code. A robotics lab could use RobotDLSS to render simulated robot videos for policy training.\nJohn: I'd like the gripper to remain exactly where the simulator put it. A prettier table won't compensate for an invented fingertip.\nMara: That's the right test. The project describes pixel-aligned output, using the simulator's RGB images and one to eight reference photos. Depth, instance identifiers and camera poses are optional inputs. It also uses long-term memory to keep extended videos consistent.\nLiam: What would make this more than an attractive rendering demonstration?\nMara: Train two policies on the same simulated task, changing only the rendered images. Then compare their performance on the physical setup. I'd first inspect object boundaries and contact frames, where a visual alteration could change what the policy learns.\nJohn: And budget for the renderer. What does its speed figure require?\nMara: The project reports about twelve frames per second for one streamed camera at four-forty-eight by two-fifty-six on one H-one-hundred GPU. That's a rendering measurement. The experiment still has to establish whether those frames teach the robot something useful.",
+      "why_now": "Ai2 introduced RobotDLSS December 11, 2026 at 12:24:02-05:00. At 2026-12-12T08:00:05.229655+00:00, the announcement had 48 likes, 8 replies and 3275 views. The retrieved repository displayed 46 stars, 1 fork and 17 commits. These are interest observations, not adoption or measured acceleration.",
+      "why_early": "The newly introduced model has a public inference-code repository and a concrete reference-image rendering interface. Pixel alignment, temporal consistency and throughput are project-reported. The excerpt does not establish independent improvements in physical robot task success or public training-code availability. Global saturation is unknown within the configured sources.",
+      "watch_next": "Independent comparisons measuring geometric preservation and physical task success when policies train on original versus rerendered demonstrations.",
+      "id": "story-e8bbd2ba3228",
+      "number": 1,
+      "category": "Open robotics AI",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://github.com/allenai/RobotDLSS",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/allen_ai/status/2131439881574322401",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-11T12:24:02-05:00",
+          "observed_at": "2026-12-12T08:00:05.229655+00:00",
+          "url": "https://github.com/allenai/RobotDLSS",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 48,
+            "comments": 8,
+            "views": 3275,
+            "url": "https://x.com/allen_ai/status/2131439881574322401"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-12T08:00:05.229655+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Build mail workflows around a programmable suite",
+      "script": "Liam: Closer to application plumbing, Haraka version four expands a programmable mail server into a complete mail suite. You can still run just the mail transfer agent. The larger package adds mailboxes, webmail, calendars and contacts.\nJohn: Mail is where a successful demo can conceal a magnificent amount of unfinished work. What happens after the server says it accepted the message?\nMara: Haraka says queued and delivered mail is synced to disk before that acknowledgment by default. It also says existing version-three plugins run through a compatibility layer. A plugin that throws produces a temporary failure so the sender can retry.\nLiam: Who gets a useful new option?\nMara: An application team that needs custom mail handling could use Haraka to host programmable mail. The core is TypeScript on Node twenty-four, with typed hooks for native plugins. I'd port one existing routing rule and send messages through a disposable setup.\nJohn: Then restart it with messages waiting. Check the queue afterward. The project's benchmarks are unusually candid about memory: its IMAP comparison reports two gigabytes for Haraka against a hundred eleven megabytes for Dovecot.\nMara: Yes. I'd choose it for a workflow I can program and inspect, then measure the resources that workflow actually consumes.",
+      "why_now": "Show HN introduced the Haraka rebuild December 11, 2026 at 13:41:53+00:00. It had 15 points and 2 comments at 2026-12-12T08:00:05.229655+00:00. The primary page documents Haraka v4 and separate MTA and complete-suite packages.",
+      "why_early": "The material change is a TypeScript v4 rebuild extending the programmable MTA into a complete mail suite while documenting v3 plugin compatibility. Durability, compatibility and comparative performance are project claims. Independent migration and operational experience with the expanded suite remain unestablished.",
+      "watch_next": "Independent v3 plugin migrations and restart tests checking accepted-message durability, retry schedules and mailbox protocol compatibility.",
+      "id": "story-bce6dd6c99d3",
+      "number": 2,
+      "category": "Developer infrastructure",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://harakamail.com",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50852850",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-11T13:41:53+00:00",
+          "observed_at": "2026-12-12T08:00:05.229655+00:00",
+          "url": "https://harakamail.com",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 15,
+            "comments": 2,
+            "url": "https://news.ycombinator.com/item?id=50852850"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-12T08:00:05.229655+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give image diffusion a programmable editing step",
+      "script": "Mara: Turning to images, Code as Pixels gives a coding agent a moment inside the generation process. At an intermediate diffusion step, it decodes an estimate of the clean image, lets the agent inspect and edit pixels, then re-encodes and denoises the modified region.\nJohn: So if I need a sign with the right letters, code can put them where they belong?\nMara: That's the kind of precision the framework targets: glyphs, counts and coordinates. A graphics-tool researcher could investigate combining explicit layout operations with a diffusion model's rendering. The method doesn't require fine-tuning the image model.\nLiam: Does the rendering preserve the precise change, or politely paint over it?\nMara: That's what I'd measure tomorrow. Give it a simple poster with known wording, change one line, and compare every other region across several rounds. The authors report strong results across generation and editing benchmarks, including multi-turn editing they describe as drift-free.\nJohn: I'd keep the unchanged wording in the test. Getting the new line right while quietly revising the address is an expensive sort of success.\nMara: Agreed. The exciting possibility is an image tool where precise instructions become operations we can examine. Each preserved letter gives us something firmer to judge than whether the poster feels improved.",
+      "why_now": "Code as Pixels was published December 10, 2026 and submitted to Hugging Face December 11. Its December 11 discovery post at 09:24:59-05:00 had 135 likes, 9 replies and 14884 views at 2026-12-12T08:00:05.229655+00:00. The paper page displayed 31 upvotes and a +23 indicator without an established comparison interval.",
+      "why_early": "Recent primary research introduces a training-free framework combining coding-agent pixel edits with intermediate diffusion states. Benchmark leadership and drift-free editing are author claims, not independently verified guarantees. Implementation requirements, complete latency and reliability on unfamiliar layouts remain unestablished by the excerpt.",
+      "watch_next": "Independent reproductions testing exact lettering, object counts and preservation of unchanged regions across repeated edits, with complete compute costs.",
+      "id": "story-bb9645338af0",
+      "number": 3,
+      "category": "AI image research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://huggingface.co/papers/2612.17346",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/_akhaliq/status/2131394822049337749",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-11T09:24:59-05:00",
+          "observed_at": "2026-12-12T08:00:05.229655+00:00",
+          "url": "https://huggingface.co/papers/2612.17346",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 135,
+            "comments": 9,
+            "views": 14884,
+            "url": "https://x.com/_akhaliq/status/2131394822049337749"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-12T08:00:05.229655+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Inspect the assumptions an agent puts into search",
+      "script": "John: Back from the break, Search Smuggling names a research habit worth catching. Ask an agent for a market percentile, and it may put its guessed price into the search query. The search engine then finds examples agreeing with the guess.\nLiam: How much evidence is behind that observation?\nJohn: Dan Shapiro reports a thousand seventy-five completed runs across eleven models, producing thirteen thousand two hundred forty-eight searches. The main question concerned the ninety-fifth percentile of therapist hourly rates around Seattle. He reports price-smuggling queries in more than half the runs.\nMara: That gives research-assistant builders a concrete evaluation. Inspect the raw queries before grading the answer. Does the agent seek a distribution of rates, or search for providers charging the number it already expects?\nLiam: Would more reasoning help?\nMara: In this experiment, higher thinking settings had more affected runs. But they also made more searches. The share of individual searches containing a price stayed broadly similar, so we shouldn't turn that into a claim that each additional thought makes a query worse.\nJohn: I'd build a review screen that shows the question beside the actual searches. A plausible answer with citations can conceal a sampling problem. Seeing the guessed number enter the search box gives the reviewer somewhere specific to intervene.",
+      "why_now": "Dan Shapiro published the experiment December 8, 2026. Its Hacker News submission appeared December 12 at 06:09:21+00:00 and had 28 points and 2 comments at 2026-12-12T08:00:05.229655+00:00. The fresh discovery concerns a recent first-person experimental account.",
+      "why_early": "The account reports 1075 completed runs across 11 models and 13248 searches for one primary percentile question, with additional questions explored less systematically. Query-bias findings are author-reported and do not establish general final-answer error rates. Higher run-level incidence at higher thinking settings is partly associated with more searches per run.",
+      "watch_next": "Independent replications separating biased query construction, search volume, sampling quality and final numerical accuracy.",
+      "id": "story-bfdcafdc453d",
+      "number": 4,
+      "category": "Agent evaluation",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50863065",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-12T06:09:21+00:00",
+          "observed_at": "2026-12-12T08:00:05.229655+00:00",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 28,
+            "comments": 2,
+            "url": "https://news.ycombinator.com/item?id=50863065"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-12T08:00:05.229655+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Explore sandboxing in a concurrent language release",
+      "script": "Liam: Over in languages, Inko zero point twenty-two adds application sandboxing and fixed-size arrays without heap allocations. Inko targets concurrent software, uses deterministic automatic memory management and compiles to machine code through LLVM.\nMara: Someone exploring a concurrent service could investigate whether small, fixed collections fit naturally into its inline values. The release also improves updating those values in place. I'd compare a bounded work queue's data representation before and after using the new arrays.\nJohn: And sandboxing deserves an experiment of its own. The feature name doesn't tell me which operations a program can still perform.\nLiam: So start with one permitted operation and one deliberately denied operation, following the release documentation. There's a platform change to check too: the project says it dropped macOS Intel testing and runtime builds during its move to Codeberg.\nMara: That matters if you're choosing where to run the experiment. For a language implementer, this release offers two useful things to examine separately: how resource restrictions enter the application model, and how inline storage changes an ordinary concurrent program.",
+      "why_now": "Inko published version 0.22.0 December 11, 2026. Its Lobsters posting at 08:35:35.825-06:00 had 21 points and 7 comments at 2026-12-12T08:00:05.229655+00:00.",
+      "why_early": "The concrete release adds application sandboxing, fixed-size arrays without heap allocations and improved mutation of inline values. The excerpt does not detail sandbox policy semantics or independent security validation. The language is established enough to have prior releases; the early angle is these new capabilities and their integration.",
+      "watch_next": "Small release examples documenting sandbox permissions and measuring allocation behavior for inline arrays in representative concurrent programs.",
+      "id": "story-2490fe3e56b0",
+      "number": 5,
+      "category": "Programming languages",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://inko-lang.org/news/inko-0-22-0-released",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/b6ajw0/inko_0_22_0_released",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-11T08:35:35.825-06:00",
+          "observed_at": "2026-12-12T08:00:05.229655+00:00",
+          "url": "https://inko-lang.org/news/inko-0-22-0-released",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 21,
+            "comments": 7,
+            "url": "https://lobste.rs/s/b6ajw0/inko_0_22_0_released"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-12T08:00:05.229655+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Keep editable text and page layout in one file",
+      "script": "Mara: On the document desk, Portable Markdown puts text, styling, fonts and pictures in one editable file. Its draft format specifies pagination down to integer rounding. The ambition is a document you can read as text and reproduce as pages.\nJohn: My invoice has become a specification problem. Can I at least send it without discovering the recipient lacks my font?\nMara: Fonts and images are embedded. A developer building reports could use Portable Markdown to package paginated documents, then explore the browser reference implementation. Its samples let you edit the source and see the pages change.\nLiam: What happens to form answers and comments?\nMara: They occupy separate sections. The format is designed so filling a field or adding a comment doesn't move the page layout. It also describes PDF export with screen-reader tags, links and form fields.\nJohn: I'd fill the longest allowed answer and check both the source and exported PDF. Then open it on another machine. Reproducible pages become interesting when somebody else can reproduce them.\nLiam: It's version zero point one, and signatures aren't specified yet. Start with the sample invoice and a changed font or paragraph. Portable Markdown gives document-tool builders a small format they can inspect while testing that promise of stable pages.",
+      "why_now": "Portable Markdown's Lobsters introduction appeared December 11, 2026 at 15:33:11.209-06:00. It had 7 points and 7 comments at 2026-12-12T08:00:05.229655+00:00. The primary site identifies the format as draft version 0.1 and provides an MIT-licensed specification and reference implementation.",
+      "why_early": "A concrete draft combines Markdown, embedded assets and specified pagination with a browser reference renderer. Cross-implementation layout agreement, accessibility and export fidelity need independent testing. Signature storage is reserved, but signature behavior is explicitly unspecified.",
+      "watch_next": "Independent renderers comparing page layout byte for byte, alongside accessibility and form-preservation tests of PDF exports.",
+      "id": "story-2ae4826d0059",
+      "number": 6,
+      "category": "Document developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://portablemarkdown.com",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/jqbcwk/portable_markdown_pdf_alternative",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-11T15:33:11.209-06:00",
+          "observed_at": "2026-12-12T08:00:05.229655+00:00",
+          "url": "https://portablemarkdown.com",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 7,
+            "comments": 7,
+            "url": "https://lobste.rs/s/jqbcwk/portable_markdown_pdf_alternative"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-12T08:00:05.229655+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Meet the mechanical duck in an AI timeline",
+      "script": "John: And finally, AI Era is a new timeline starting in seventeen hundred. Which means today's AI discovery includes a copper duck that appeared to digest grain. We've finally found a product demonstration with a suitably long history.\nLiam: The timeline identifies Vaucanson's seventeen-thirty-nine Digesting Duck as a real mechanical automaton with a trick standing in for digestion. It places that alongside mathematics, hardware and later machine learning, with sources attached to events.\nMara: A computing teacher could use it to compare what a machine visibly does with what an audience infers. Nearby is the Mechanical Turk, whose chess performance concealed a human player. Different machinery, different explanation for the impressive behavior.\nJohn: And the Jaquet-Droz Writer offers another kind of surprise: rearranging cams lets the clockwork figure write text of up to forty characters. I'd happily spend a lesson comparing those three mechanisms.\nLiam: The site accepts event proposals from people and agents, with a person reviewing each before publication. Choose one entry, follow its citation and explain the mechanism in your own words.\nMara: That could become a lovely small classroom exhibit: the advertised capability, the actual mechanism and something visitors can predict before watching it work.\nJohn: Put the duck at the entrance. It has several centuries of unanswered customer questions.",
+      "why_now": "Show HN introduced AI Era December 12, 2026 at 01:34:36+00:00. It had 54 points and 20 comments at 2026-12-12T08:00:05.229655+00:00. The retrieved timeline displayed 226 events, including 6 before 1800 and 127 since 2000.",
+      "why_early": "The fresh contribution is a newly introduced, source-linked timeline with category filters and human review of proposed events. The historical events themselves are not new discoveries. Coverage balance, citation accuracy and the effectiveness of its review process remain open to independent scrutiny.",
+      "watch_next": "Source corrections and contributed events showing how human review handles disputed dates, exaggerated capabilities and gaps in the timeline.",
+      "id": "story-c1d738d73939",
+      "number": 7,
+      "category": "Offbeat computing history",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://eraofai.org",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50861666",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-12T01:34:36+00:00",
+          "observed_at": "2026-12-12T08:00:05.229655+00:00",
+          "url": "https://eraofai.org",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 54,
+            "comments": 20,
+            "url": "https://news.ycombinator.com/item?id=50861666"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-12T08:00:05.229655+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 3,
+    "title": "Thanks to Intelligrit",
+    "script": "Liam: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. More experiments after the break. Explore intelligrit dot com when you're ready."
+  }
+}
