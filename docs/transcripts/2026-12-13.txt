@@ -1,0 +1,88 @@
+TNP - 2026-12-13
+
+John: An agent can finish one job and leave the next one stranded. That's where we begin on Trending Not Peak, Sunday, December 13. I'm John, with our host Liam and Mara. AI assisted the writing; our voices are synthetic. Explore today's stories at trending not peak dot com.
+
+Test whether research work survives the handoff
+
+Liam: First up, Mini-Frontier-Lab asks whether an agent's research output is good enough to become the next task's input. Can it leave behind something another stage can actually use?
+Mara: The benchmark has twenty-nine open-ended AI research tasks, using realistic training stacks and an eight-GPU node. Its particularly useful idea is chaining environments. A checkpoint or implementation has to survive the handoff. One chain joins pretraining, mid-training, supervised fine-tuning, reinforcement learning and reinforcement learning from human feedback.
+John: And the results suggest we should keep a researcher within shouting distance.
+Mara: The authors evaluated eight frontier models. The best reached the expert-set performance bar on three point four percent of tasks on a first attempt. That's a demanding bar, rather than a count of whether the agent did anything helpful.
+John: Then why would you hand it the whole chain tomorrow?
+Mara: I wouldn't begin there. A research-tool team could borrow the evaluation design: give an agent one bounded training job, then make a second stage consume its actual deliverable. A persuasive report isn't enough if the checkpoint won't load.
+Liam: Would passing the handoff count as success?
+Mara: Only part of it. The next stage still needs to perform. But separating a usable artifact from a successful experiment tells the team where to improve its assistant. That's a much more actionable question than whether AI can replace the laboratory.
+
+Put an editor's coding agent inside its own microVM
+
+John: Closer to the editor, Docker Sandboxes addresses a very specific discomfort: a coding agent running Docker commands beside your own containers and credentials.
+Mara: Pradumna Saraf documents connecting Claude Code in Zed to a sandbox through the Agent Client Protocol. The agent gets a microVM with its own Docker daemon. Zed remains the interface, while builds and containers run inside that environment.
+Liam: So a developer can use Docker Sandboxes to isolate coding sessions. What would you verify before giving it a real project?
+John: Whether the isolation matches the access I intended. A mounted project folder is still a folder I've handed over.
+Mara: Yes. I'd mount a disposable project, have the agent build a tiny container, and compare the container lists inside and outside. Network access is blocked by default; the guide adds allowed hosts for authentication and image downloads. I'd also request a harmless destination I hadn't allowed.
+Liam: The author used macOS and sandbox CLI version zero point fifty-one. Docker Desktop isn't required for this setup. The walkthrough includes the blockers encountered along the way, which gives someone reproducing it a better starting point than a settings screenshot.
+
+Give robot action prediction a simpler baseline
+
+Mara: Turning to robot policies, A Simple World Action Model offers a wonderfully direct experiment. Keep a pretrained visual encoder frozen, and train a predictor to turn its features into a chunk of actions.
+John: The robot doesn't have to imagine a little film of its future first?
+Mara: This recipe doesn't. It's called feature-to-action regression, or FAR, and produces the action chunk in one forward pass. The authors test seven visual encoders. Their best configurations report ninety-eight point five percent success on LIBERO and ninety-three percent on RoboTwin two point zero.
+Liam: What's the boundary on that result?
+Mara: These are tasks seen during training. It doesn't establish that the policy can handle an unfamiliar task. For a manipulation researcher, it supplies a simpler baseline to compare with a policy that fine-tunes vision or repeatedly denoises actions.
+John: And the speed?
+Mara: The fastest configurations report median H-one-hundred latency around five point seven milliseconds, excluding input and output. I'd compare complete camera-to-action time on the lab's existing task. If the simpler predictor keeps the success rate, the team has fewer moving parts to train and inspect.
+John: A baseline that makes the complicated version explain itself. I approve of that paperwork.
+
+Send the notebook with its editor attached
+
+Liam: On the notebook desk, Offidia puts your notes and the application that edits them in one HTML file. Open it in a browser and start writing, without a server or an account.
+John: That solves a small archival irritation. I've kept the document. Have I also kept anything that can open it?
+Mara: Here the viewer and editor travel with the document. Someone handing over project notes could use Offidia to carry editable notes on a USB stick or in Git. In Chrome or Edge, you choose the same file once, and the application says it writes changes back as you type.
+John: I'd test the second machine before celebrating the handover. File permissions and browsers enjoy having opinions.
+Mara: That's the experiment: write a tiny notebook, copy it, edit the copy on another machine, then reopen both. Check which file contains which changes. There's no synchronization promise in that exercise; you're learning whether a self-contained notebook fits your workflow.
+Liam: The useful design idea reaches beyond notes. If you're building a small report or field worksheet, could its reader receive the editing interface alongside the content? Offidia gives you a concrete implementation to inspect.
+
+Thanks to Intelligrit
+
+Mara: Thanks to Intelligrit, this episode's sponsor. We'll leave the notebook open while we look inside the engine. Find out more at intelligrit dot com.
+
+Study inference speed under a crowded agent workload
+
+Mara: Back inside the engine, Zyphra has published a detailed account of speeding up DeepSeek V-four point one Flash on AMD MI-three-hundred-X GPUs. The interesting setting is a crowded server running multi-turn coding-agent traffic.
+Liam: How crowded, and compared with what?
+Mara: One node with eight GPUs and a hundred twenty-eight concurrent sessions, using the SemiAnalysis AgentX benchmark. Against stock vLLM, Zyphra reports four point one times higher p-ninety per-user generation speed: fifty-six point seven versus thirteen point eight tokens per second. Its p-ninety time to first token falls from one point eight seconds to zero point seven.
+John: Those conditions belong beside the number. A server with one person asking a question is a different afternoon.
+Mara: Agreed. An inference team could use the account to investigate its own bottlenecks. It covers mixture-of-experts kernels, sparse attention, speculative decoding and communication between GPUs. There's also a section on approaches that didn't improve performance.
+John: That section may save me the most time.
+Liam: For someone serving open models, the possibility is more responsive agent sessions on existing hardware. Start by matching the workload and checking output quality. Then choose one optimization whose effect you can measure separately.
+
+Make small command-line programs in Common Lisp
+
+John: Over in languages, Miser has a name that understands my relationship with memory. Robert Smith's new Common Lisp implementation aims to make little applications practical without carrying an enormous executable.
+Mara: Smith reports shrinking Hello World to one mebibyte. Miser compiles to portable bytecode and grows its heap dynamically, rather than requiring a fixed heap limit. He also reports that it can cross-compile SBCL and load Coalton, so the ambition extends beyond tiny demonstrations.
+Liam: Who gets a new option from that?
+Mara: A Lisp developer who wants a standalone command-line tool. You could use Miser to build small Lisp utilities instead of combining several commands inside one large executable. I'd port a modest text-processing command with one familiar dependency.
+John: Then time startup as well as the work. A utility that spends longer waking up than processing the file has chosen an unfortunate career.
+Mara: Yes. Measure the binary, memory and startup, then compare the actual output. Compactness is useful if the program still does the job. The portable bytecode is another avenue to explore: Smith describes object-code chunks and software images that can move between platforms.
+
+Compare real video bitstreams inside the browser
+
+Liam: At the video workbench, nanocodec lets you compare compressed pictures with their source, zoom into the differences and download the actual bitstream. Its creator introduced it after fifteen days of agent-assisted codec work.
+John: Fifteen days tells me how long the experiment ran. What can I inspect?
+Mara: A browser playground running Rust compiled to WebAssembly. You can use a sample, a test scene or your own video. The page identifies whether each comparison uses live nanocodec encoding or a reference-encoder stream prepared offline, and shows its command.
+Liam: That sounds useful for a developer learning compression. What should they compare first?
+Mara: A short scene with a moving edge and some fine texture. Step through frames and compare the visible damage with the reported PSNR-YUV score. That score measures pixel differences; it doesn't decide which version looks better.
+John: And speed is browser wall time. The page reports a slower scalar build when WebAssembly SIMD isn't available. Check which build you're timing.
+Mara: The useful opportunity is learning from inspectable outputs. Take a compressed stream out of the page and check it independently. That gives a codec experiment something firmer than a flattering side-by-side screenshot.
+
+Let the room choose the next song
+
+John: And finally, OiaPeda turns one computer and a speaker into a household jukebox. Everyone else gets to request songs from a phone. Democracy has reached the kitchen, with predictable consequences.
+Mara: It's one Python file and a plain webpage, with no package installation, database or API key. Start it on the computer connected to the speaker, click the playback button, and guests on the same Wi-Fi scan its QR code. They search YouTube, add songs and vote on what plays next.
+Liam: So the local part is the shared queue and interface. The music still comes from YouTube. Who should explore it?
+Mara: A home-software tinkerer who wants a small shared application they can understand. Or someone learning how a browser interface and a Python server cooperate. Two phones and three songs would be enough to test adding and voting.
+John: Have both phones request something at once. That's when a personal music player discovers it has become a social system.
+Liam: And watch what happens when the next video won't play. A little shared jukebox gives you a surprisingly concrete exercise in queues, failure and people.
+John: I'll debug the queue. Someone else can explain why we've heard that song four times.
+
+Liam: Docker Sandboxes to isolate coding sessions. Offidia to carry editable notes. Miser to build small Lisp utilities. Three different ways to make a project easier to take somewhere useful. Explore the sources at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. Let someone else choose the next song.

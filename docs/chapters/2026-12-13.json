@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 22.416,
+      "title": "Test whether research work survives the handoff"
+    },
+    {
+      "startTime": 106.183,
+      "title": "Put an editor's coding agent inside its own microVM"
+    },
+    {
+      "startTime": 178.527,
+      "title": "Give robot action prediction a simpler baseline"
+    },
+    {
+      "startTime": 253.894,
+      "title": "Send the notebook with its editor attached"
+    },
+    {
+      "startTime": 324.306,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 333.362,
+      "title": "Study inference speed under a crowded agent workload"
+    },
+    {
+      "startTime": 410.961,
+      "title": "Make small command-line programs in Common Lisp"
+    },
+    {
+      "startTime": 484.532,
+      "title": "Compare real video bitstreams inside the browser"
+    },
+    {
+      "startTime": 559.492,
+      "title": "Let the room choose the next song"
+    },
+    {
+      "startTime": 633.702,
+      "title": "Closing"
+    }
+  ]
+}
