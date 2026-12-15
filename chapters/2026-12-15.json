@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 22.578,
+      "title": "Change the harness before replacing the model"
+    },
+    {
+      "startTime": 119.94,
+      "title": "Make resource handoffs visible at the call site"
+    },
+    {
+      "startTime": 196.65,
+      "title": "Give an analysis assistant a continuing assignment"
+    },
+    {
+      "startTime": 268.251,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 278.7,
+      "title": "Check P-521 prehash signing after a nonce-reuse fix"
+    },
+    {
+      "startTime": 360.798,
+      "title": "Keep only the rows a grouped ranking needs"
+    },
+    {
+      "startTime": 423.496,
+      "title": "Explore a composable graphics surface inside Emacs"
+    },
+    {
+      "startTime": 487.726,
+      "title": "Give a web keyboard a different voice"
+    },
+    {
+      "startTime": 556.286,
+      "title": "Closing"
+    }
+  ]
+}

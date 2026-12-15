@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-15",
+  "title": "TNP - 2026-12-15",
+  "intro": "John: Same model, different bill. Where did the tokens go? I'm John, with our host Liam and Mara. This is Trending Not Peak for Tuesday, December 15. AI helped write this episode; all three voices are synthetic. Explore the stories at trending not peak dot com.",
+  "outro": "Liam: Pick one small experiment to try from today's projects. MiniMax Code to inspect harness costs. DataFusion to rank rows per group. Clackety to add keyboard sounds. You can explore the projects and sources at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. Keep the keyboard volume negotiable.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-15/trending-not-peak-2026-12-15-panel-v2.mp3",
+    "duration_seconds": 579.555941,
+    "bytes": 9275059,
+    "embedded_chapters": 10,
+    "sha256": "17617e14f89a708a19f56e7676e8ecb9735d416360cd941f254ed0808cf23d44"
+  },
+  "stories": [
+    {
+      "title": "Change the harness before replacing the model",
+      "script": "Liam: First up, MiniMax Code asks what happens when you keep the coding model and change the machinery around it. The researchers ran one M4 checkpoint across eight harnesses on two hundred thirty tasks. Top scores clustered together; token consumption varied nearly threefold. Mara, where would you look for the waste?\nMara: Repeated context. The harness decides which instructions, files and tool results accompany each model turn. MiniMax Code targets that rereading through context caching and tool management. The authors report matching Claude Code's quality in their comparison while using fifty-seven percent fewer tokens per task.\nJohn: Does fewer tokens mean less money, or have we quietly exchanged tokens for somebody watching six windows?\nMara: That's exactly the distinction the report makes. It discusses human attention and reusable workflows alongside tokens. The strongest measurement here is token consumption. I wouldn't claim they've established the same reduction in someone's invoice or supervision time.\nLiam: Then what's tomorrow's useful experiment?\nMara: An agent-tool developer could use MiniMax Code to inspect harness costs. Keep the model fixed, run a small batch of familiar maintenance tasks, and require equally acceptable changes. Record tokens, elapsed time and every human intervention. The harness is open source under MIT, so there's an implementation to examine.\nJohn: Include the rejected changes. A cheap patch that needs rewriting has merely sent the bill to a different department.\nMara: Agreed. I'd count accepted work first. Then follow one expensive session turn by turn and find which old material keeps getting invited back.",
+      "why_now": "MiniMax submitted the report December 8, 2026. Its December 14 discovery post at 09:15:41-05:00 had 221 likes, 32 replies and 8869 views at 2026-12-15T08:00:06.287307+00:00. This is a single observation of interest, not measured acceleration.",
+      "why_early": "The recent report introduces an MIT-licensed coding harness and a comparison using the same M4 checkpoint across eight harnesses on 230 tasks. The authors report similar top-tier scores with nearly threefold token variation. The comparison is a single run; statistical robustness, independent reproduction and measured human-attention savings remain open. Global saturation is unknown within the configured sources.",
+      "watch_next": "Repeated, compute-accounted comparisons reporting accepted changes, cached and uncached tokens, complete latency and human review time.",
+      "id": "story-6badbeecfdb1",
+      "number": 1,
+      "category": "AI systems research",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://www.alphaxiv.org/abs/2612.13801",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/askalphaxiv/status/2132479643408322990",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-14T09:15:41-05:00",
+          "observed_at": "2026-12-15T08:00:06.287307+00:00",
+          "url": "https://www.alphaxiv.org/abs/2612.13801",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 221,
+            "comments": 32,
+            "views": 8869,
+            "url": "https://x.com/askalphaxiv/status/2132479643408322990"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-15T08:00:06.287307+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Make resource handoffs visible at the call site",
+      "script": "John: Over in languages, Pomar wants you to see where a function mutates something, allocates memory or hands over a resource without opening another file. Those events get explicit marks. Finally, punctuation with an administrative purpose.\nMara: It's a version-zero-point-one systems language targeting native code and Wasm thirty-two. Its own marker identifies linear resource handoffs. The project says the compiler checks that every branch closes resources such as files and connections.\nLiam: Who should investigate that design?\nMara: A language implementer, or a systems developer curious about making effects searchable. I'd write a tiny file-copy utility with an error halfway through. Follow the allocation and ownership marks, then deliberately omit cleanup on one branch and inspect the diagnostic.\nJohn: The page also advertises compiling fifty thousand lines in about forty-eight milliseconds. I'd reproduce that before planning a new development workflow around it.\nMara: Yes. There's a tradeoff to study independently of speed: Pomar has no borrow checker, and release builds remove its runtime pointer checks while retaining bounds and overflow checks. That little utility gives you a manageable place to understand what the language checks and what remains your responsibility.",
+      "why_now": "Show HN introduced Pomar December 14, 2026 at 15:18:16+00:00. It had 57 points and 68 comments at 2026-12-15T08:00:06.287307+00:00. The primary page identifies version 0.1.0.",
+      "why_early": "The fresh introduction provides a small native and Wasm32 systems language with explicit effect markers and linear resource handoffs. Compilation speed, memory use and safety properties are project claims. The version is 0.1.0; independent language-conformance and resource-safety evaluations remain unestablished.",
+      "watch_next": "Small external programs testing resource closure on every branch, release-build behavior and reproducible compile-time measurements.",
+      "id": "story-448633e6d390",
+      "number": 2,
+      "category": "Programming languages",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://bbodi.github.io/pomarlang",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50891170",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-14T15:18:16+00:00",
+          "observed_at": "2026-12-15T08:00:06.287307+00:00",
+          "url": "https://bbodi.github.io/pomarlang",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 57,
+            "comments": 68,
+            "url": "https://news.ycombinator.com/item?id=50891170"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-15T08:00:06.287307+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give an analysis assistant a continuing assignment",
+      "script": "Liam: Turning to ongoing work, LangSmith Chat has been joined with LangSmith Engine. Instead of answering one question about a trace, the assistant can work toward a continuing goal, scan production traces and recommend changes. What assignment would justify keeping it around?\nMara: For a team maintaining a support agent, follow one recurring escalation. Engine can build evaluators and datasets, set up evaluation and alerts, and provide regular follow-ups. The new account also describes bringing that collaboration into Slack.\nJohn: A recurring message can become wallpaper remarkably quickly. What would it have to notice to earn another interruption?\nMara: A changed failure pattern with examples the team can inspect. I'd begin with a narrow daily analysis and ask whether its proposed change addresses the actual escalations. The product supports ongoing work; whether the recommendations save this particular team time needs measuring.\nLiam: And if the stated goal is fewer escalations, a lower count alone could conceal worse answers.\nMara: Exactly. Keep an evaluator for answer quality beside that goal. A persistent assistant becomes useful when it carries a question across days and brings back evidence that changes the team's next decision.",
+      "why_now": "LangChain published its primary engineering account December 14, 2026. The announcement at 12:58:03-05:00 had 116 likes, 8 replies and 19181 views at 2026-12-15T08:00:06.287307+00:00.",
+      "why_early": "The material change unifies LangSmith Chat with Engine, adding goal-oriented analysis, ongoing follow-ups and team interaction in Slack. This differs from prior coverage of server-side MCP tracing. These are documented product capabilities and an engineering account, without independent measurements of recommendation quality or sustained operational usefulness.",
+      "watch_next": "Operational examples showing how recurring goals are scoped, reviewed, stopped and evaluated against changing production traces.",
+      "id": "story-58926af85402",
+      "number": 3,
+      "category": "Agent architecture",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/langchain/status/2132535604470841673",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-14T12:58:03-05:00",
+          "observed_at": "2026-12-15T08:00:06.287307+00:00",
+          "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 116,
+            "comments": 8,
+            "views": 19181,
+            "url": "https://x.com/langchain/status/2132535604470841673"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-15T08:00:06.287307+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Check P-521 prehash signing after a nonce-reuse fix",
+      "script": "John: Back from the break, RustSec has a precise signing-library problem to investigate. The ecdsa crate can reuse a deterministic nonce when signing certain long prehashes with P-five-twenty-one. Two signatures can then disclose the private key.\nLiam: Which versions and which data path?\nJohn: The advisory covers zero point seventeen point zero release candidate twenty-three through zero point seventeen point zero, with prehashes at least sixty-six bytes long. Version zero point seventeen point one is patched. Versions before that release candidate are listed as unaffected.\nMara: The conversion used the wrong window of bits. Nonce generation and the signed message scalar therefore disagreed about the input. Under the advisory's chosen-prehash conditions, an attacker can obtain a second signature that repeats the nonce while signing a different scalar.\nLiam: For a Rust service maintainer, the useful task is tracing whether that exact signing operation exists in the application, including through dependencies.\nMara: And a signing-tool developer gets a concrete interoperability test. The defect also makes affected signatures disagree with conforming implementations. After updating, compare the long-prehash path with another implementation. That checks a boundary an ordinary short-message example could miss.",
+      "why_now": "RustSec issued RUSTSEC-2026-0675 December 14, 2026, following a December 9 report. Its December 14 Lobsters posting at 17:01:42.595-06:00 had 7 points and 2 comments at 2026-12-15T08:00:06.287307+00:00.",
+      "why_early": "The newly issued advisory identifies a specific prehash-conversion flaw, its affected versions and a patched release. Affected use requires a curve with a non-byte-aligned order, in practice P-521, and prehashes of at least 66 bytes. The finding is an implementation vulnerability, not evidence of a general break of elliptic-curve cryptography.",
+      "watch_next": "Downstream upgrades to ecdsa 0.17.1 or later and interoperability tests covering the affected long-prehash signing path.",
+      "id": "story-229c17f7f9f3",
+      "number": 4,
+      "category": "Software security",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-14T17:01:42.595-06:00",
+          "observed_at": "2026-12-15T08:00:06.287307+00:00",
+          "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 7,
+            "comments": 2,
+            "url": "https://lobste.rs/s/noud6m/rustsec_2026_0675_ecdsa_p_521_prehash"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-15T08:00:06.287307+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Keep only the rows a grouped ranking needs",
+      "script": "Mara: At the query desk, DataFusion has a specialized way to find a few winning rows inside each group. Think of the three highest-revenue products in every category. Sorting everything does work on rows the query will immediately discard.\nJohn: The database equivalent of alphabetizing the recycling.\nMara: The new technical account explains a partitioned Top-K operator. On its ten-million-row benchmark, selecting the top two rows per group ran three point zero eight to five point three two times faster than the sort-based plan. Those are project-reported results as the number of groups changes.\nLiam: Someone building analytics with DataFusion could use it to rank rows per group. What should they inspect before expecting that improvement?\nMara: The execution plan. Start with the documented row-number window query and its filter, then check whether the specialized operator applies. Compare results and memory on your own data, especially when the number of groups changes.\nJohn: I'd bring one real report. An optimization becomes interesting when the plan explains why that report stops doing unnecessary work.",
+      "why_now": "Apache DataFusion published its partitioned Top-K account December 11, 2026. Its December 14 Lobsters posting at 06:57:52.136-06:00 had 7 points and no comments at 2026-12-15T08:00:06.287307+00:00.",
+      "why_early": "The fresh technical account documents a specialized partitioned Top-K operator and its comparison with a sort-based window plan. The reported 3.08–5.32 times speedup concerns selecting two rows per group from a 10-million-row benchmark with varying partition counts. Independent workload results and exact release availability are not established by the excerpt.",
+      "watch_next": "Workload-specific plan comparisons checking eligible query shapes, result equivalence, memory use and behavior with many groups.",
+      "id": "story-46f9a3e761ce",
+      "number": 5,
+      "category": "Data developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://datafusion.apache.org/blog/2026/12/11/topk-per-partition",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/y2qd5m/optimizing_top_k_per_group_queries_apache",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-14T06:57:52.136-06:00",
+          "observed_at": "2026-12-15T08:00:06.287307+00:00",
+          "url": "https://datafusion.apache.org/blog/2026/12/11/topk-per-partition",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 7,
+            "comments": 0,
+            "url": "https://lobste.rs/s/y2qd5m/optimizing_top_k_per_group_queries_apache"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-15T08:00:06.287307+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Explore a composable graphics surface inside Emacs",
+      "script": "Liam: Inside the editor, Canvas offers a new graphics foundation for Emacs. Divyá Ranjan Pattanaik's EmacsConf talk introduces the canvas image type merged for Emacs thirty-two earlier this year, with demonstrations and an explanation of its internals.\nMara: For an Emacs package author, the possibility is a graphical component that lives alongside the editing workflow. The talk explores composable graphics, customization and hot reloading. There's also a metaballs demonstration, which gives the moving shapes a technical reason to be there.\nJohn: My technical question is whether the moving shapes let me keep typing.\nMara: A fair acceptance condition. I'd begin with one small visualization in an Emacs thirty-two development environment. Change its drawing code while it runs, then check how it behaves beside an ordinary buffer. The talk specifically addresses efficient use rather than assuming that every redraw is free.\nLiam: That gives editor-tool builders a concrete lesson to explore: follow one demonstration from its drawing code into the editor, then decide whether a graphical view would help explain something their package currently prints as text.",
+      "why_now": "Divyá Ranjan Pattanaik presented the Canvas talk at EmacsConf December 13, 2026. Its Hacker News submission appeared December 15 at 06:49:49+00:00; the supplied Lobsters observation had 15 points and 1 comment at 2026-12-15T08:00:06.287307+00:00.",
+      "why_early": "The fresh contribution is a recorded technical introduction and demonstrations of the canvas image type merged for Emacs 32 earlier in 2026. The talk covers internals, hot reloading and composable graphics. This is not evidence that an Emacs 32 stable release is available or that arbitrary graphics workloads perform well.",
+      "watch_next": "Small external Emacs 32 examples demonstrating reusable graphics components, interaction responsiveness and integration with ordinary editor buffers.",
+      "id": "story-fbf3d2978bde",
+      "number": 6,
+      "category": "Developer interfaces",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://emacsconf.org/2026/talks/canvas",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50901724",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-15T06:49:49+00:00",
+          "observed_at": "2026-12-15T08:00:06.287307+00:00",
+          "url": "https://emacsconf.org/2026/talks/canvas",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 15,
+            "comments": 1,
+            "url": "https://lobste.rs/s/fbk8hn/canvas_new_foundation_for_graphics_emacs"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-15T08:00:06.287307+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give a web keyboard a different voice",
+      "script": "John: And finally, Clackety lets a quiet keyboard sound like a mechanical one. Twenty-three choices, including IBM Buckling Spring and Quirky Quack. The second name suggests a design review got pleasantly out of hand.\nMara: You can audition the sounds on the website. There's a Chrome extension preview, and a JavaScript or TypeScript package with no runtime dependencies. A web developer can use Clackety to add keyboard sounds to an editor, game or small website.\nLiam: Would you attach sound to every keystroke?\nMara: I'd make it an explicit choice. Browsers already require a click or tap to begin audio. Build a tiny typing exercise, let someone enable one sound, then compare whether it helps them notice input or simply becomes irritating.\nJohn: The extension lets you choose particular sites, which seems civilized. The project says playback is local, password inputs are skipped and typing isn't saved.\nLiam: An interface designer could explore how much character a small sound adds without changing the visual layout.\nJohn: Begin with the volume low. You can always discover your inner buckling spring gradually.",
+      "why_now": "Show HN introduced Clackety December 14, 2026 at 12:19:32+00:00. It had 47 points and 24 comments at 2026-12-15T08:00:06.287307+00:00. The primary page documents a Chrome extension preview and a JavaScript/TypeScript package.",
+      "why_early": "The fresh public introduction offers 23 keyboard sound choices through a browser demo, an unpacked Chrome extension preview and a dependency-free runtime package. Local playback, skipped password inputs and no saved typing are project statements. Independent behavior and cross-browser audio testing remain open.",
+      "watch_next": "Small browser integrations checking audio activation, rapid typing, site-specific playback and password-field behavior.",
+      "id": "story-57ef85c83f0b",
+      "number": 7,
+      "category": "Offbeat web audio",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://clackety.hunvreus.workers.dev",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50888820",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-14T12:19:32+00:00",
+          "observed_at": "2026-12-15T08:00:06.287307+00:00",
+          "url": "https://clackety.hunvreus.workers.dev",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 47,
+            "comments": 24,
+            "url": "https://news.ycombinator.com/item?id=50888820"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-15T08:00:06.287307+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 3,
+    "title": "Thanks to Intelligrit",
+    "script": "Mara: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. We'll pick up with a signing-library fix. Visit intelligrit dot com and explore."
+  }
+}
