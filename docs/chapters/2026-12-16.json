@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 18.272,
+      "title": "Open the coding agent's control loop"
+    },
+    {
+      "startTime": 101.477,
+      "title": "Continue an agent session from another device"
+    },
+    {
+      "startTime": 169.828,
+      "title": "Let an optimizer work on local inference"
+    },
+    {
+      "startTime": 241.721,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 253.346,
+      "title": "Question what an incremental build must repeat"
+    },
+    {
+      "startTime": 324.932,
+      "title": "Design an audit agent that answers to an outsider"
+    },
+    {
+      "startTime": 401.669,
+      "title": "Give structured decisions their own model endpoint"
+    },
+    {
+      "startTime": 467.476,
+      "title": "Put Unicode on a DOS terminal"
+    },
+    {
+      "startTime": 549.682,
+      "title": "Closing"
+    }
+  ]
+}

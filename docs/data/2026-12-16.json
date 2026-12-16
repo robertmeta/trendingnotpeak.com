@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-16",
+  "title": "TNP - 2026-12-16",
+  "intro": "Liam: What would you change inside your coding agent? That's where we begin on Trending Not Peak for Wednesday, December 16. I'm Liam, with Mara and John. AI helped write this episode, and our voices are synthetic. Explore today's stories at trending not peak dot com.",
+  "outro": "John: Sakana Code to customize coding agents. Hyperloom to tune local model serving. NeonTerm to connect retro PCs. Three projects where you can get inside the machinery and change your options. Explore the sources at trending not peak dot com. I'm John, with Liam and Mara. Thanks for listening to Trending Not Peak. The old computer may still deserve a seat at the desk.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-16/trending-not-peak-2026-12-16-panel-v2.mp3",
+    "duration_seconds": 578.250113,
+    "bytes": 9254134,
+    "embedded_chapters": 10,
+    "sha256": "f943d4295bb97e5acd12f067226b25b451c90acdb4a4a048254e38186b016a10"
+  },
+  "stories": [
+    {
+      "title": "Open the coding agent's control loop",
+      "script": "Mara: First up, Sakana Code opens the machinery around a coding model. Its control loop, tools, middleware and interface can be replaced through plugins. A developer building agent tools could use Sakana Code to customize coding agents, starting with one behavior they already wish worked differently.\nLiam: Give that developer a small enough experiment to finish.\nMara: Change how a familiar tool presents its result. Keep the task and model fixed, then see whether the agent needs fewer corrections. Sakana released the Rust core and CLI under Apache two point zero, alongside its Fugu Max version two orchestration model. There's a Mac desktop application and a CLI for Mac and Linux.\nJohn: Customizing an agent can become another job maintaining the agent. What's the evidence that the default combination earns the trouble?\nMara: Sakana reports seventy-two point two percent on Terminal-Bench four point zero at a dollar fifty-three per task for Fugu Max version two. That's a vendor result. My bet is narrower: inspectable components let a team test whether one change fixes its own recurring failure.\nJohn: Then include the time spent maintaining that change. I can make a tool cheaper by donating my weekends.\nLiam: Fair condition. Pick one repeated failure, change one component, and count accepted results alongside the maintenance. The release gives that comparison an implementation you can actually alter.",
+      "why_now": "Sakana AI introduced Sakana Code and Fugu Max v2 on December 15, 2026. Its announcement at 09:59:00-05:00 had 176 likes, 20 replies and 18781 views at 2026-12-16T08:00:05.726722+00:00. The related repository rose from 48 to 194 stars between the December 15 and December 16 observations, a gain of 146 over approximately 24 hours. The repository excerpt displayed 19 forks, while the discovery row recorded 18.",
+      "why_early": "The meaningful change is a newly released Apache-2.0 coding-agent core and CLI paired with Fugu Max v2. Sakana Code is available through desktop and CLI applications; Fugu Max v2 is also accessible through an API. Swappable agent components provide a concrete customization opportunity. Cost and benchmark comparisons are Sakana's claims; independent reproduction and practical benefits from the proposed model-harness co-evolution remain unestablished. Global saturation is unknown within the configured sources.",
+      "watch_next": "External plugins and repeated task comparisons showing whether changes to tools, context handling or orchestration improve accepted work and total cost.",
+      "id": "story-28977ac08ecd",
+      "number": 1,
+      "category": "Open AI developer tools",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://sakana.ai/sakana-code-release",
+          "kind": "source"
+        },
+        {
+          "url": "https://github.com/SakanaAI/SakanaCode",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/sakanaailabs/status/2132852932701991311",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "github",
+          "published_at": "2026-12-16T06:53:10Z",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://github.com/SakanaAI/SakanaCode",
+          "metrics": {
+            "stars": 194,
+            "forks": 18
+          },
+          "momentum": {
+            "type": "measured_github_growth",
+            "stars_gained": 146,
+            "hours": 24.0,
+            "stars_per_day": 146.0,
+            "baseline_stars": 48,
+            "current_stars": 194,
+            "baseline_at": "2026-12-15T08:00:06.287307+00:00",
+            "observed_at": "2026-12-16T08:00:05.726722+00:00"
+          }
+        },
+        {
+          "kind": "x",
+          "published_at": "2026-12-15T09:59:00-05:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://sakana.ai/sakana-code-release",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 176,
+            "comments": 20,
+            "views": 18781,
+            "url": "https://x.com/sakanaailabs/status/2132852932701991311"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-16T08:00:05.726722+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Continue an agent session from another device",
+      "script": "Liam: Closer to the editor, VS Code one point one-fifty-one makes GitHub environments generally available. Share a development machine, then continue its agent session from another device, including through GitHub Mobile.\nJohn: Where does the work run when I leave?\nLiam: On that host machine. It has to stay online. The new preview automation controls also let scheduled work run after every client disconnects, so closing the interface doesn't have to cancel the assignment.\nMara: For someone moving between a desk and a laptop, that's a useful distinction to test. Start a harmless repository task, disconnect the client, then reconnect elsewhere and inspect the actual state. Remote automation management is off by default and requires its setting on both computers.\nJohn: I'd make the first scheduled task produce something unmistakable and boring. A short report. Then I can tell whether it ran once, twice or never.\nMara: Exactly. There's also experimental Apple container support for running Dev Containers in the Agents window without Docker on Apple silicon Macs. That gives Mac developers another environment to investigate, separately from the cross-device workflow.",
+      "why_now": "VS Code 1.151 was released December 15, 2026. The announcement at 15:25:12-05:00 had 231 likes, 9 replies and 19874 views at 2026-12-16T08:00:05.726722+00:00. This is a single interest observation, not measured acceleration.",
+      "why_early": "The material release changes include generally available GitHub environments and preview automation controls, distinct from prior VS Code Sweeper coverage. Host availability remains necessary for remote sessions. The release labels automations as Preview and Apple container support and custom-agent handoffs as Experimental; independent workflow reliability remains to be established.",
+      "watch_next": "Cross-device trials checking session continuity, host disconnection behavior and scheduled automation execution with no clients connected.",
+      "id": "story-d2e6bb13f6aa",
+      "number": 2,
+      "category": "Developer environments",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://aka.ms/VSCode/151",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/code/status/2132935026455331041",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-15T15:25:12-05:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://aka.ms/VSCode/151",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 231,
+            "comments": 9,
+            "views": 19874,
+            "url": "https://x.com/code/status/2132935026455331041"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-16T08:00:05.726722+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Let an optimizer work on local inference",
+      "script": "Mara: Inside the local inference server, Hyperloom now optimizes vLLM on selected Radeon cards and Ryzen AI Max plus three-ninety-five. It profiles a workload, changes server settings, edits framework code and can rewrite GPU code, validating changes before keeping them.\nJohn: That's quite a lot of permission to grant something whose assignment is faster.\nMara: Which is why I'd run it against a disposable copy with a fixed accuracy check. AMD reports twelve unattended twenty-hour sessions. At fifteen concurrent requests, median throughput reached one point six-three times the stock baseline. AMD says it remeasured every result outside Hyperloom.\nLiam: Who should care about fifteen concurrent requests on a local machine?\nMara: Someone serving several agents or a small shared model service. They could use Hyperloom to tune local model serving. An individual waiting for one answer needs a separate latency measurement.\nJohn: And twenty hours of tuning needs a bill. Include the optimization run, then estimate how much serving it takes to recover that cost.\nMara: Agreed. I'd save the resulting changes and examine one that made a measurable difference. Even if the economics don't fit, a concrete explanation of your bottleneck could improve the next manual change.",
+      "why_now": "AMD published its Hyperloom Radeon and Ryzen AI Max account December 15, 2026. Its announcement at 16:29:45-05:00 had 51 likes, 3 replies and 4805 views at 2026-12-16T08:00:05.726722+00:00. The announcement reports a 1.63-times median throughput result across 12 tests at 15 concurrent requests after 20-hour tuning sessions.",
+      "why_early": "The concrete extension brings Hyperloom's unattended optimization loop to specified Radeon GPUs and Ryzen AI Max+ 395. AMD says it remeasured all results outside Hyperloom. These remain vendor-reported workload measurements, not independent results or evidence of equivalent single-user latency improvements. Model-provider requirements and total tuning economics are not established by the excerpt.",
+      "watch_next": "Independent reproductions reporting tuning expenses, output accuracy, throughput and interactive latency on the supported hardware.",
+      "id": "story-e7fc2047ca10",
+      "number": 3,
+      "category": "Local AI systems",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://rocm.blogs.amd.com/software-tools-optimization/hyperloom-radeon/README.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/aiatamd/status/2132951269245436374",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-15T16:29:45-05:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://rocm.blogs.amd.com/software-tools-optimization/hyperloom-radeon/README.html",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 51,
+            "comments": 3,
+            "views": 4805,
+            "url": "https://x.com/aiatamd/status/2132951269245436374"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-16T08:00:05.726722+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Question what an incremental build must repeat",
+      "script": "John: Over at the compiler bench, Capillary starts with a productive irritation. Change a function body, and why does so much of the project need checking again? Arya Dradjica's new write-up follows that question into Krabby, an experimental Rust compiler.\nLiam: What's a query system doing inside a compiler?\nMara: Saving intermediate answers and reusing them when their inputs haven't changed. Think of a build system, then move that dependency tracking inside compilation. The article connects this to the feedback rust-analyzer provides while you type.\nJohn: The interesting turn is questioning the boundary. The author initially looked for a better crate dependency graph, then asked whether Cargo could process the same graph differently.\nMara: For a compiler or build-tool developer, that opens a design experiment: take one small dependency graph, change an implementation detail, and identify exactly which saved results become invalid. Capillary is still coming together, so this is a place to study the architecture.\nLiam: And for someone outside compiler development, follow one slow edit through your own build. Before splitting another module, establish which layer decided the work had to repeat.",
+      "why_now": "Arya Dradjica published the Capillary query-system write-up December 14, 2026, with the large-project subsection updated December 15. Their December 15 Lobsters submissions at 11:05:19.472-06:00 and 11:07:17.732-06:00 had respectively 27 points and 1 comment, and 8 points and 1 comment, at 2026-12-16T08:00:05.726722+00:00.",
+      "why_early": "The fresh contribution is a more accessible, expanded architectural account of Capillary, developed within the experimental Krabby Rust compiler. The author describes six months of design and implementation and lessons from rustc work. This is an implementation and design exploration, not demonstrated superiority to rustc or a production compiler replacement.",
+      "watch_next": "Working Capillary examples showing which intermediate results survive changes and measured rebuild behavior across component boundaries.",
+      "id": "story-23dcb75345e7",
+      "number": 4,
+      "category": "Compiler architecture",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system",
+          "kind": "source"
+        },
+        {
+          "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/large-projects",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/yoxodf/building_query_system",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/y7jbj2/building_query_system_large_projects",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-15T11:05:19.472-06:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 27,
+            "comments": 1,
+            "url": "https://lobste.rs/s/yoxodf/building_query_system"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-16T08:00:05.726722+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        },
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-15T11:07:17.732-06:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/large-projects",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 8,
+            "comments": 1,
+            "url": "https://lobste.rs/s/y7jbj2/building_query_system_large_projects"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-16T08:00:05.726722+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Design an audit agent that answers to an outsider",
+      "script": "Liam: Turning to oversight, Automated Auditing asks whether an independent auditor's agent could investigate records inside an AI company's infrastructure. Sensitive records would stay there, while findings and supporting evidence leave under agreed disclosure rules.\nJohn: If the company controls the building and the records, where does independent enter?\nMara: That's one of the proposal's minimum requirements. It also calls for complete, tamper-evident logs, protected evidence access, reliable audit agents and findings people can review. The agent would investigate on behalf of an outside human auditor.\nJohn: A tamper-evident record can still be an incomplete record. Nobody altered the page they never wrote.\nMara: Yes, and the paper explicitly treats incomplete records and false assurance as failure modes. I'd want a bounded pilot where the evaluators know what happened, deliberately remove some evidence, and see whether the audit identifies the gap.\nLiam: So the useful audience is audit-tool researchers and teams designing internal records. What becomes possible if that pilot works?\nMara: An auditor could investigate more complex claims without reading every agent transcript by hand. This is a research proposal. The first convincing result would be a reviewable finding, plus an honest account of what the agent couldn't inspect.",
+      "why_now": "Automated Auditing was submitted December 15, 2026. Its discovery post at 22:31:57-05:00 had 103 likes, 17 replies and 5441 views at 2026-12-16T08:00:05.726722+00:00. The retrieved paper page displayed '#6 on Trending' and 1 save. These are interest observations, not evidence of deployment.",
+      "why_early": "The paper proposes a framework and bounded pilots for agents investigating frontier-company records on behalf of independent auditors. It identifies credibility requirements and failure modes rather than demonstrating a reliable deployed audit system. Independence, evidence completeness, manipulation resistance and disclosure controls remain research and implementation questions.",
+      "watch_next": "Bounded pilots with known omissions and planted failures, measuring evidence access, missed findings and independent human review.",
+      "id": "story-364b5cd73cee",
+      "number": 5,
+      "category": "AI oversight research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.alphaxiv.org/abs/2612.23541",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/askalphaxiv/status/2133042418593542205",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-15T22:31:57-05:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://www.alphaxiv.org/abs/2612.23541",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 103,
+            "comments": 17,
+            "views": 5441,
+            "url": "https://x.com/askalphaxiv/status/2133042418593542205"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-16T08:00:05.726722+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give structured decisions their own model endpoint",
+      "script": "Mara: At the application boundary, LiquidAI's d1.3 targets decisions such as classification, routing and information extraction. OpenRouter lists the newly released model at two cents per million input tokens, with no output-token charge.\nJohn: An inexpensive wrong department is still the wrong department. What would you route first?\nMara: A small set of support requests with known destinations, including ambiguous examples. An application developer could compare its decisions with their existing classifier and inspect the disagreements before connecting it to a live queue.\nLiam: There's a consequential integration detail. This runs through OpenRouter's Decisions API. Ordinary chat-completions SDK calls won't work; the request and response shapes are different.\nMara: That makes it an interesting option for a bounded component inside a larger agent. Give it one decision whose correctness you can score. The product description includes multimodal tasks, but accuracy on your documents or images needs testing.\nJohn: Start with the routing table you already understand. Cheap decisions become useful when you can afford to examine where they disagree.",
+      "why_now": "OpenRouter lists LiquidAI d1.3 as released December 15, 2026. Liquid's announcement at 15:26:10-05:00 had 90 likes, 4 replies and 4024 views at 2026-12-16T08:00:05.726722+00:00. The retrieved listing specifies a Decisions API and one hosting provider.",
+      "why_early": "The meaningful change is a newly listed model targeting structured decisions, with a distinct API contract. Classification, routing, extraction and object detection are advertised uses, without task-specific independent quality measurements here. Listing latency and availability are service observations, not universal performance guarantees. EU in-region routing is explicitly unavailable.",
+      "watch_next": "Task-specific evaluations of decision accuracy, response schemas and integration behavior through the Decisions API.",
+      "id": "story-7d58ef08006c",
+      "number": 6,
+      "category": "AI application tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://openrouter.ai/liquid/d1.3",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/liquidai/status/2132935269485580594",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-15T15:26:10-05:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://openrouter.ai/liquid/d1.3",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 90,
+            "comments": 4,
+            "views": 4024,
+            "url": "https://x.com/liquidai/status/2132935269485580594"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-16T08:00:05.726722+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Put Unicode on a DOS terminal",
+      "script": "John: And finally, NeonTerm gives a DOS computer Unicode, including emoji. The machine you kept because it had a proper keyboard can now display the little pictures you were trying to escape.\nLiam: It's a serial terminal for connecting that retro PC to a modern UNIX machine. NeonTerm uses VGA's six-forty by four-eighty, sixteen-color mode to draw an eighty-by-thirty-four character grid.\nMara: A retrocomputing enthusiast could use NeonTerm to connect retro PCs and explore modern terminal applications from old hardware. Its emulation is based on st and adapted for xterm compatibility, so the project says custom terminfo files aren't needed on the host.\nJohn: Check the cable before digging out the computer. It uses RTS and CTS flow control, so a cheap three-wire null-modem cable won't provide the required connections.\nLiam: The listed minimum is a two-eighty-six, VGA, a serial port and DOS, though the author has tested three-eighty-six and later machines. The page shows old Toshiba computers connected to Linux systems.\nMara: Start with a shell and a Unicode sample, then open a familiar terminal program. That separates the old machine's display and input from the modern host doing the work.\nJohn: An entirely reasonable division of labor. Let the new computer compile things. The old one has already proved it can survive.",
+      "why_now": "NeonTerm's Lobsters introduction appeared December 15, 2026 at 11:59:09.958-06:00. It had 20 points and 10 comments at 2026-12-16T08:00:05.726722+00:00. The primary page introduces a new downloadable DOS serial terminal and documents hardware requirements and connection examples.",
+      "why_early": "The fresh contribution is a new serial terminal using VGA graphics to display Unicode, including emoji, on DOS hardware connected to a modern UNIX host. The listed minimum is a 286, but the author reports testing only 386 and later machines. Broader hardware compatibility and rendering coverage remain independently unestablished.",
+      "watch_next": "Independent retro-PC installations checking serial flow control, Unicode rendering and compatibility with modern terminal applications.",
+      "id": "story-22563d616788",
+      "number": 7,
+      "category": "Offbeat computing",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://luke8086.dev/neonterm",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-15T11:59:09.958-06:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://luke8086.dev/neonterm",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 20,
+            "comments": 10,
+            "url": "https://lobste.rs/s/palqwk/neonterm_new_terminal_emulator_for_dos"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-16T08:00:05.726722+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 3,
+    "title": "Thanks to Intelligrit",
+    "script": "Mara: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. We'll move from inference tuning to compiler internals next. Visit intelligrit dot com to explore."
+  }
+}

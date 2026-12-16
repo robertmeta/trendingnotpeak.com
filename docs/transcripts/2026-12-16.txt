@@ -1,0 +1,76 @@
+TNP - 2026-12-16
+
+Liam: What would you change inside your coding agent? That's where we begin on Trending Not Peak for Wednesday, December 16. I'm Liam, with Mara and John. AI helped write this episode, and our voices are synthetic. Explore today's stories at trending not peak dot com.
+
+Open the coding agent's control loop
+
+Mara: First up, Sakana Code opens the machinery around a coding model. Its control loop, tools, middleware and interface can be replaced through plugins. A developer building agent tools could use Sakana Code to customize coding agents, starting with one behavior they already wish worked differently.
+Liam: Give that developer a small enough experiment to finish.
+Mara: Change how a familiar tool presents its result. Keep the task and model fixed, then see whether the agent needs fewer corrections. Sakana released the Rust core and CLI under Apache two point zero, alongside its Fugu Max version two orchestration model. There's a Mac desktop application and a CLI for Mac and Linux.
+John: Customizing an agent can become another job maintaining the agent. What's the evidence that the default combination earns the trouble?
+Mara: Sakana reports seventy-two point two percent on Terminal-Bench four point zero at a dollar fifty-three per task for Fugu Max version two. That's a vendor result. My bet is narrower: inspectable components let a team test whether one change fixes its own recurring failure.
+John: Then include the time spent maintaining that change. I can make a tool cheaper by donating my weekends.
+Liam: Fair condition. Pick one repeated failure, change one component, and count accepted results alongside the maintenance. The release gives that comparison an implementation you can actually alter.
+
+Continue an agent session from another device
+
+Liam: Closer to the editor, VS Code one point one-fifty-one makes GitHub environments generally available. Share a development machine, then continue its agent session from another device, including through GitHub Mobile.
+John: Where does the work run when I leave?
+Liam: On that host machine. It has to stay online. The new preview automation controls also let scheduled work run after every client disconnects, so closing the interface doesn't have to cancel the assignment.
+Mara: For someone moving between a desk and a laptop, that's a useful distinction to test. Start a harmless repository task, disconnect the client, then reconnect elsewhere and inspect the actual state. Remote automation management is off by default and requires its setting on both computers.
+John: I'd make the first scheduled task produce something unmistakable and boring. A short report. Then I can tell whether it ran once, twice or never.
+Mara: Exactly. There's also experimental Apple container support for running Dev Containers in the Agents window without Docker on Apple silicon Macs. That gives Mac developers another environment to investigate, separately from the cross-device workflow.
+
+Let an optimizer work on local inference
+
+Mara: Inside the local inference server, Hyperloom now optimizes vLLM on selected Radeon cards and Ryzen AI Max plus three-ninety-five. It profiles a workload, changes server settings, edits framework code and can rewrite GPU code, validating changes before keeping them.
+John: That's quite a lot of permission to grant something whose assignment is faster.
+Mara: Which is why I'd run it against a disposable copy with a fixed accuracy check. AMD reports twelve unattended twenty-hour sessions. At fifteen concurrent requests, median throughput reached one point six-three times the stock baseline. AMD says it remeasured every result outside Hyperloom.
+Liam: Who should care about fifteen concurrent requests on a local machine?
+Mara: Someone serving several agents or a small shared model service. They could use Hyperloom to tune local model serving. An individual waiting for one answer needs a separate latency measurement.
+John: And twenty hours of tuning needs a bill. Include the optimization run, then estimate how much serving it takes to recover that cost.
+Mara: Agreed. I'd save the resulting changes and examine one that made a measurable difference. Even if the economics don't fit, a concrete explanation of your bottleneck could improve the next manual change.
+
+Thanks to Intelligrit
+
+Mara: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. We'll move from inference tuning to compiler internals next. Visit intelligrit dot com to explore.
+
+Question what an incremental build must repeat
+
+John: Over at the compiler bench, Capillary starts with a productive irritation. Change a function body, and why does so much of the project need checking again? Arya Dradjica's new write-up follows that question into Krabby, an experimental Rust compiler.
+Liam: What's a query system doing inside a compiler?
+Mara: Saving intermediate answers and reusing them when their inputs haven't changed. Think of a build system, then move that dependency tracking inside compilation. The article connects this to the feedback rust-analyzer provides while you type.
+John: The interesting turn is questioning the boundary. The author initially looked for a better crate dependency graph, then asked whether Cargo could process the same graph differently.
+Mara: For a compiler or build-tool developer, that opens a design experiment: take one small dependency graph, change an implementation detail, and identify exactly which saved results become invalid. Capillary is still coming together, so this is a place to study the architecture.
+Liam: And for someone outside compiler development, follow one slow edit through your own build. Before splitting another module, establish which layer decided the work had to repeat.
+
+Design an audit agent that answers to an outsider
+
+Liam: Turning to oversight, Automated Auditing asks whether an independent auditor's agent could investigate records inside an AI company's infrastructure. Sensitive records would stay there, while findings and supporting evidence leave under agreed disclosure rules.
+John: If the company controls the building and the records, where does independent enter?
+Mara: That's one of the proposal's minimum requirements. It also calls for complete, tamper-evident logs, protected evidence access, reliable audit agents and findings people can review. The agent would investigate on behalf of an outside human auditor.
+John: A tamper-evident record can still be an incomplete record. Nobody altered the page they never wrote.
+Mara: Yes, and the paper explicitly treats incomplete records and false assurance as failure modes. I'd want a bounded pilot where the evaluators know what happened, deliberately remove some evidence, and see whether the audit identifies the gap.
+Liam: So the useful audience is audit-tool researchers and teams designing internal records. What becomes possible if that pilot works?
+Mara: An auditor could investigate more complex claims without reading every agent transcript by hand. This is a research proposal. The first convincing result would be a reviewable finding, plus an honest account of what the agent couldn't inspect.
+
+Give structured decisions their own model endpoint
+
+Mara: At the application boundary, LiquidAI's d1.3 targets decisions such as classification, routing and information extraction. OpenRouter lists the newly released model at two cents per million input tokens, with no output-token charge.
+John: An inexpensive wrong department is still the wrong department. What would you route first?
+Mara: A small set of support requests with known destinations, including ambiguous examples. An application developer could compare its decisions with their existing classifier and inspect the disagreements before connecting it to a live queue.
+Liam: There's a consequential integration detail. This runs through OpenRouter's Decisions API. Ordinary chat-completions SDK calls won't work; the request and response shapes are different.
+Mara: That makes it an interesting option for a bounded component inside a larger agent. Give it one decision whose correctness you can score. The product description includes multimodal tasks, but accuracy on your documents or images needs testing.
+John: Start with the routing table you already understand. Cheap decisions become useful when you can afford to examine where they disagree.
+
+Put Unicode on a DOS terminal
+
+John: And finally, NeonTerm gives a DOS computer Unicode, including emoji. The machine you kept because it had a proper keyboard can now display the little pictures you were trying to escape.
+Liam: It's a serial terminal for connecting that retro PC to a modern UNIX machine. NeonTerm uses VGA's six-forty by four-eighty, sixteen-color mode to draw an eighty-by-thirty-four character grid.
+Mara: A retrocomputing enthusiast could use NeonTerm to connect retro PCs and explore modern terminal applications from old hardware. Its emulation is based on st and adapted for xterm compatibility, so the project says custom terminfo files aren't needed on the host.
+John: Check the cable before digging out the computer. It uses RTS and CTS flow control, so a cheap three-wire null-modem cable won't provide the required connections.
+Liam: The listed minimum is a two-eighty-six, VGA, a serial port and DOS, though the author has tested three-eighty-six and later machines. The page shows old Toshiba computers connected to Linux systems.
+Mara: Start with a shell and a Unicode sample, then open a familiar terminal program. That separates the old machine's display and input from the modern host doing the work.
+John: An entirely reasonable division of labor. Let the new computer compile things. The old one has already proved it can survive.
+
+John: Sakana Code to customize coding agents. Hyperloom to tune local model serving. NeonTerm to connect retro PCs. Three projects where you can get inside the machinery and change your options. Explore the sources at trending not peak dot com. I'm John, with Liam and Mara. Thanks for listening to Trending Not Peak. The old computer may still deserve a seat at the desk.
