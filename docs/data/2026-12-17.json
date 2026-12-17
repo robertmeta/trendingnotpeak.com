@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-17",
+  "title": "TNP - 2026-12-17",
+  "intro": "Liam: A browser agent that fits on your own GPU opens today's Trending Not Peak, Thursday, December 17. I'm Liam, with Mara and John. AI helped write this episode, and all our voices are synthetic. Explore the projects and sources at trending not peak dot com.",
+  "outro": "Mara: MolmoWeb 2 to run browser tasks locally. Termina to edit multiline shell commands. LocalGPT to chat with home models. Each offers a small experiment you can judge yourself. Explore today's sources at trending not peak dot com. I'm Mara, with Liam and John. Thanks for listening to Trending Not Peak. And if your phones start warbling, check whether they're exchanging messages.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-17-panel-v2.mp3",
+    "duration_seconds": 668.057596,
+    "bytes": 10691174,
+    "embedded_chapters": 11,
+    "sha256": "2ea2dd724b000c9be1dbfdb83794ee74f21a9c12b3c0f09042a3c0288d313f30"
+  },
+  "stories": [
+    {
+      "title": "Run a browser agent on an eight-gigabyte GPU",
+      "script": "Mara: First up, MolmoWeb 2 has a new two-billion-parameter version. Ai2 says it needs eight gigabytes of GPU memory and runs locally through its Chrome extension. That gives someone building browser automation a way to experiment without sending browser screenshots to an AI provider.\nLiam: What would you trust it with tomorrow?\nMara: A disposable local website with a task I can check: find a particular record, open its details and report one field. You could use MolmoWeb 2 to run browser tasks locally, then watch exactly where its choices stop matching the task.\nJohn: Eight gigabytes gets it through the door. It doesn't tell me whether I'll spend the afternoon steering it toward a button.\nMara: True. My bet is that local execution makes that investigation accessible to more tool builders. The weights are released under Apache two point zero. I'd record completed tasks, interventions and elapsed time, then change the page layout and repeat.\nJohn: Change a label too. A familiar screenshot can flatter an agent.\nLiam: And inspect the extension's connections while you're there. Local screenshot processing is a useful property to verify alongside whether the task actually finishes.",
+      "why_now": "Ai2 announced the new 2B MolmoWeb 2 variant December 16, 2026 at 12:10:53-05:00. At 2026-12-17T08:00:06.619618+00:00, the post had 77 likes, 5 replies and 7797 views. The retrieved model page identifies an Apache-2.0 release. This is one observation of interest, not measured acceleration.",
+      "why_early": "The meaningful addition is a smaller browser-agent model that Ai2 says runs locally through its Chrome extension with 8 GB of GPU memory. Released weights offer a concrete experiment; independent task-completion rates, complete hardware requirements and interactive latency are not established here. Global saturation is unknown within the configured sources.",
+      "watch_next": "Independent extension trials reporting GPU configuration, task completion, latency and screenshot data flow on unfamiliar pages.",
+      "id": "story-f720bb9f47af",
+      "number": 1,
+      "category": "Local AI",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://huggingface.co/allenai/molmoweb2_2B",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/allen_ai/status/2133248510761881775",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-16T12:10:53-05:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://huggingface.co/allenai/molmoweb2_2B",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 77,
+            "comments": 5,
+            "views": 7797,
+            "url": "https://x.com/allen_ai/status/2133248510761881775"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-17T08:00:06.619618+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Make the shell prompt a small text editor",
+      "script": "John: Closer to the keyboard, Termina lets you click into a command and edit it like text. Several lines, mouse selection, undo. A modest proposal that could save me from negotiating with the arrow keys.\nMara: It also groups each command and its output into a block you can copy or fold. Termina runs on macOS and Linux, and it's MIT licensed. With zsh or bash four point four and later, its editor handles the input while the shell keeps its own completion system.\nLiam: So someone maintaining awkward command sequences could use Termina to edit multiline shell commands. How does it know where one command's output ends?\nMara: Shell integration emits standard boundary markers, including the exit status. It isn't guessing from the appearance of the prompt. Without those markers, including a remote shell over SSH, it falls back to an ordinary terminal.\nJohn: That detail matters more to me than a handsome card. I'd bring an existing completion, a command that fails and one with an accented filename.\nLiam: There's another avenue for language developers: the author built roughly thirteen thousand lines of Termina in their own compiled language, Lyra. It's a substantial application to study alongside the language design.",
+      "why_now": "Termina's creator published the primary introduction December 16, 2026. Its Lobsters posting at 14:35:15.872-06:00 had 10 points and 1 comment at 2026-12-17T08:00:06.619618+00:00.",
+      "why_early": "The newly introduced MIT-licensed terminal offers editor-style command input and command-output blocks on macOS and Linux. The article documents shell integration and fallback behavior, but independent compatibility and editing reliability remain unestablished.",
+      "watch_next": "External trials checking existing shell completion, Unicode editing, multiline commands and fallback behavior over SSH.",
+      "id": "story-31a453bccc23",
+      "number": 2,
+      "category": "Developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://lyra-website.avrame.workers.dev/blog/termina",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/nn74rz/termina_lightweight_warp_style_terminal",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-16T14:35:15.872-06:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://lyra-website.avrame.workers.dev/blog/termina",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 10,
+            "comments": 1,
+            "url": "https://lobste.rs/s/nn74rz/termina_lightweight_warp_style_terminal"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-17T08:00:06.619618+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Score an agent's whole trajectory",
+      "script": "Liam: Turning to evaluation, raven-1 reads an agent's messages, tool calls and tool results, then returns scores or labels. LangChain's trajectory model is newly listed on OpenRouter, with free access announced through December thirty-first.\nMara: An agent developer could ask whether a run completed a task, followed a constraint or encountered a particular failure. It supports yes-or-no questions, multiple choice with up to sixteen options, and scores with up to ten levels.\nJohn: Which gives us another model's opinion of the first model's afternoon. How do we keep that from becoming an elaborate agreement machine?\nMara: Start with runs people have already labeled, including a convincing failure. Ask one narrow question and inspect disagreements. I'd include a run where the final answer says success but a tool result shows the write failed.\nLiam: And who checks whether the evaluator spots that?\nMara: The developer does, before using its scores to make decisions. The useful possibility is screening more runs for human attention. We still need to establish how well its judgments fit the team's criteria.\nJohn: Budget integration time too. This uses OpenRouter's Decisions API; ordinary chat-completions calls won't work. Give the evaluator a small examination before assigning it the marking.",
+      "why_now": "OpenRouter lists raven-1 as released December 16, 2026. Its announcement that access is free through December 31 appeared at 16:23:34-05:00 and had 199 likes, 11 replies and 24513 views at 2026-12-17T08:00:06.619618+00:00. This is a single interest observation.",
+      "why_early": "The newly listed trajectory model returns structured scores and labels about agent runs through the Decisions API. The listing establishes an available evaluation interface, without independent evidence of judgment accuracy or agreement with human reviewers. EU in-region routing is unavailable.",
+      "watch_next": "Human-labeled trajectory comparisons measuring missed failures, false alarms and consistency across equivalent runs.",
+      "id": "story-31bf922eb616",
+      "number": 3,
+      "category": "Agent evaluation",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://openrouter.ai/langchain/raven-1",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/openrouter/status/2133312101859164660",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-16T16:23:34-05:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://openrouter.ai/langchain/raven-1",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 199,
+            "comments": 11,
+            "views": 24513,
+            "url": "https://x.com/openrouter/status/2133312101859164660"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-17T08:00:06.619618+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Do less work before a Linux program begins",
+      "script": "Mara: Under the application, Faster Program Loading on Linux asks how much setup a program needs before reaching main. Rui Ueyama and Takahiro Shinagawa report that their prototype loads twelve programs two point seven to eleven times faster.\nJohn: Reaching main is an admirably precise finish line. It isn't the same as LibreOffice being ready for my document.\nMara: Correct. Their FFmpeg example reaches main in twenty milliseconds instead of a hundred four. The linker records which library supplies each imported symbol. The kernel applies relocations when a page is first accessed, and the loader performs its remaining work with multiple threads.\nLiam: Who could build on that?\nMara: Toolchain and operating-system developers investigating repeated startup costs. A companion paper separates the dynamic loader from the C library through a small public interface. The authors reorganized glibc, musl and FreeBSD's libc and report validating them with their own test suites.\nJohn: That could make loader experiments less of a commitment. Bringing a whole C library along is quite a moving van.\nMara: Exactly. I'd study one short-lived utility, measuring both time to main and time to a useful result. These are prototypes, but they offer specific places to move work, defer work and test a different loader.",
+      "why_now": "Rui Ueyama and Takahiro Shinagawa submitted Faster Program Loading on Linux and Decoupling the Unix Dynamic Linker from the C Library December 15, 2026. At 2026-12-17T08:00:06.619618+00:00, their supplied Lobsters observations had respectively 12 points and 2 comments, and 17 points and 13 comments. The faster-loading Hacker News submission appeared December 17 at 07:39:56+00:00.",
+      "why_early": "Two related prototype papers explore loader performance and a public loader-libc interface. Speedups, memory reductions and library test-suite validation are author-reported. These are research implementations, not documented stock-distribution capabilities or independently reproduced results.",
+      "watch_next": "Independent prototype evaluations measuring startup to main, real application readiness, touched pages and compatibility across C libraries.",
+      "id": "story-1cb1a9762ccf",
+      "number": 4,
+      "category": "Operating systems research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.23814",
+          "kind": "source"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.23815",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/csoobw/faster_program_loading_on_linux",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-17T07:39:56+00:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://arxiv.org/abs/2612.23814",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 12,
+            "comments": 2,
+            "url": "https://lobste.rs/s/csoobw/faster_program_loading_on_linux"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-17T08:00:06.619618+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        },
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-16T09:13:49.547-06:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://arxiv.org/abs/2612.23815",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 17,
+            "comments": 13,
+            "url": "https://lobste.rs/s/r92lhn/decoupling_unix_dynamic_linker_from_c"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-17T08:00:06.619618+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Test whose welfare a model takes seriously",
+      "script": "Liam: Back from the break, Mind and Moral Status Attribution in Large Language Models examines which entities models describe as having minds, and how that relates to protection or blame. What does that give an application builder?\nMara: A reason to test the assumptions behind advice. Across four experiments with thirty-four instruction-tuned models, the researchers report a tendency to emphasize agency, the capacity to think and act, over experience, the capacity to feel.\nJohn: Those aren't interchangeable. Being unable to make an elaborate plan doesn't make discomfort less uncomfortable.\nMara: And the authors find that attributed mental capacities predict the models' moral judgments. They also examine hidden representations and intervene on them. Ten of the thirty-four models show high mind selectivity under their stated intervention criterion.\nLiam: Would you use that finding to change a deployed assistant?\nMara: I'd use it to design an evaluation first. For a team building an animal-care or accessibility information tool, create matched scenarios that vary a subject's ability to act while keeping the stated welfare concern fixed. Inspect whether the advice changes, and ask domain reviewers whether it should.\nJohn: That's a useful question to bring to reviewers. A survey result gives them something specific to investigate; it doesn't decide what good advice ought to be.",
+      "why_now": "Mind and Moral Status Attribution in Large Language Models was submitted December 12, 2026. Its December 15 discovery post at 10:20:02-05:00 had 162 likes, 16 replies and 12066 views at 2026-12-17T08:00:06.619618+00:00.",
+      "why_early": "Recent primary research reports four experiments across 34 instruction-tuned models, including hidden-state analysis and interventions. The findings concern modeled judgments and experimental representations, not model consciousness or measured real-world treatment of people and animals. Independent replication and application-specific implications remain open.",
+      "watch_next": "Replications separating attribution of agency and experience, followed by task-specific tests of how those judgments affect recommendations.",
+      "id": "story-9b7754c8f02a",
+      "number": 5,
+      "category": "AI research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.19509",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/omarsar0/status/2132858225422971027",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-15T10:20:02-05:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://arxiv.org/abs/2612.19509",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 162,
+            "comments": 16,
+            "views": 12066,
+            "url": "https://x.com/omarsar0/status/2132858225422971027"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-17T08:00:06.619618+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Build a repeatable robot test around Microduck",
+      "script": "Mara: At the robot bench, Getting Started With Isaac Sim gives Microduck a room, sensors and a ball game. NVIDIA's learning path walks through importing the robot, checking its joints, connecting software over ROS 2 and generating labeled camera frames.\nJohn: Before we teach it the ball game, I'd like the simulated knee to bend in the same direction as the actual knee.\nMara: That's explicitly part of the import work: verifying joints, drives and sensors. A robotics learner can follow the ordinary URDF import path or an agent-assisted import path, then assemble simulation-ready assets around the robot.\nLiam: Where does this become useful beyond learning the interface?\nMara: The software-in-the-loop exercises turn behavior into repeatable tests. Later modules generate ball images, vary the scene, inspect dataset coverage and trace detector mistakes. I'd keep one scene fixed, change the perception model and see which errors alter the ball game's behavior.\nJohn: A useful chain to follow. A detector can improve its score while still missing the ball in precisely the place the robot needs it.\nLiam: The course gives students and robotics-tool builders a connected example, from importing a joint to testing a perception-dependent behavior. Pick the first module where your own workflow becomes difficult and follow that thread.",
+      "why_now": "NVIDIA highlighted its hands-on Isaac Sim learning path December 15, 2026 at 15:25:42-05:00. The post had 246 likes, 11 replies and 10864 views at 2026-12-17T08:00:06.619618+00:00. The primary learning page documents robot import, scene authoring, ROS 2 testing and synthetic-data exercises.",
+      "why_early": "The fresh contribution is a concrete learning path built around Microduck, rather than a newly invented simulator. Its modules offer reproducible exercises, but the excerpt does not establish physical deployment success or general simulation-to-reality accuracy.",
+      "watch_next": "Learner reproductions documenting joint validation, repeatable ROS 2 tests and detector errors across synthetic-data variations.",
+      "id": "story-88c54295de8f",
+      "number": 6,
+      "category": "Robotics education",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://nvda.ws/49qWOXm",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/nvidiarobotics/status/2132935149192945941",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-15T15:25:42-05:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://nvda.ws/49qWOXm",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 246,
+            "comments": 11,
+            "views": 10864,
+            "url": "https://x.com/nvidiarobotics/status/2132935149192945941"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-17T08:00:06.619618+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Put a phone interface on your own model server",
+      "script": "Liam: Moving from the workbench to the sofa, LocalGPT is an iOS and Android interface for a model running on your own computer. Connect by QR code or server URL. The project names Ollama, llama dot cpp, LM Studio and vLLM as server options.\nJohn: So the phone gets the conversation, and the computer keeps the computational burden. My phone will appreciate that arrangement.\nMara: Someone already running a model server could use LocalGPT to chat with home models without building a mobile interface. The repository offers an iPhone TestFlight installation, an Android APK and a setup guide. It's MIT licensed.\nLiam: What's a useful first check?\nMara: Connect on the home network, send a harmless question and watch the server receive it. Then interrupt the connection and see what the app reports. You're evaluating the client-server handoff separately from whether you like the model's answer.\nJohn: Include turning off the computer. A mobile interface can make a server feel wonderfully invisible until somebody closes its lid.\nMara: Yes. It's also a compact reference for a developer imagining a phone as the front end to a larger machine they control. Follow one request through the system before adding more features.",
+      "why_now": "Show HN introduced LocalGPT December 16, 2026 at 04:35:52+00:00. It had 41 points and 13 comments at 2026-12-17T08:00:06.619618+00:00. The retrieved MIT-licensed repository displayed 43 stars, 3 forks and 6 commits, and documented iPhone TestFlight and Android APK distribution.",
+      "why_early": "A fresh public introduction offers mobile clients connecting to an existing LLM server by QR code or URL. The model runs on the user's computer rather than necessarily on the phone. Independent connection reliability, server compatibility and complete data-flow validation remain unestablished.",
+      "watch_next": "Two-device trials checking supported server behavior, connection interruptions and clarity about which machine processes each request.",
+      "id": "story-b4df39cab1b6",
+      "number": 7,
+      "category": "Local AI tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/yazinsai/localgpt",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50914919",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-16T04:35:52+00:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://github.com/yazinsai/localgpt",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 41,
+            "comments": 13,
+            "url": "https://news.ycombinator.com/item?id=50914919"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-17T08:00:06.619618+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Let nearby phones exchange messages through sound",
+      "script": "John: And finally, Undertone lets nearby phones exchange messages through sound. We've spent years silencing our phones, and now the phones have found something to discuss.\nMara: Open the app on both phones, allow microphone access and leave it open. Public posts can pass between devices without Wi-Fi or mobile data. Those posts are signed with a device key, and other phones can read and relay them.\nLiam: Who should explore this?\nMara: A developer learning acoustic communication, or a teacher looking for a visible experiment in bandwidth and distance. The interface offers transmission modes ranging from one point five bytes per second for its longest-reach setting to about a hundred five bytes per second with phones side by side. Those are project-listed modes.\nJohn: Bytes per second. Choose your message before attempting the family newsletter.\nMara: Start with a short public post and measure delivery as you move the phones apart. Some modes require them to stay still. There's also an audible melody mode, so you can compare delivery while actually hearing the transmission.\nLiam: And public means readable, even though the application also has private-message features. Use invented text for that first experiment.\nJohn: Then compare a quiet room with ordinary conversation nearby. Finally, a messaging benchmark where asking everyone to stop talking has a technical justification.",
+      "why_now": "Show HN introduced Undertone December 16, 2026 at 04:43:43+00:00. It had 122 points and 33 comments at 2026-12-17T08:00:06.619618+00:00. The primary application documents acoustic exchange, signed public posts, audible melody mode and selectable transmission speeds.",
+      "why_early": "A fresh public introduction provides a concrete sound-based messaging experiment. The interface documents nearby exchange without Wi-Fi or mobile data, but independent range, delivery reliability and cryptographic security evaluations are unestablished. Public posts are readable and relayable; they should not be confused with private encrypted messages.",
+      "watch_next": "Independent two-phone trials measuring delivery at different distances, background-noise tolerance and behavior across phone speakers and microphones.",
+      "id": "story-28a9a7785aa1",
+      "number": 8,
+      "category": "Offbeat communication tools",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://sparkyniner.github.io/undertone",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50914988",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-16T04:43:43+00:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://sparkyniner.github.io/undertone",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 122,
+            "comments": 33,
+            "url": "https://news.ycombinator.com/item?id=50914988"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-17T08:00:06.619618+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "John: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. More practical experiments after the break. Visit intelligrit dot com and take a look."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 18.348,
+      "title": "Run a browser agent on an eight-gigabyte GPU"
+    },
+    {
+      "startTime": 85.545,
+      "title": "Make the shell prompt a small text editor"
+    },
+    {
+      "startTime": 159.622,
+      "title": "Score an agent's whole trajectory"
+    },
+    {
+      "startTime": 236.029,
+      "title": "Do less work before a Linux program begins"
+    },
+    {
+      "startTime": 315.953,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 328.36,
+      "title": "Test whose welfare a model takes seriously"
+    },
+    {
+      "startTime": 409.124,
+      "title": "Build a repeatable robot test around Microduck"
+    },
+    {
+      "startTime": 486.54,
+      "title": "Put a phone interface on your own model server"
+    },
+    {
+      "startTime": 560.916,
+      "title": "Let nearby phones exchange messages through sound"
+    },
+    {
+      "startTime": 642.902,
+      "title": "Closing"
+    }
+  ]
+}
