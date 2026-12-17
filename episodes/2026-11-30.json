@@ -5,7 +5,7 @@
   "outro": "A few starting points: Fleetlayer to coordinate agent sessions, Go proposal tracker to track upcoming Go changes, and Videotex-UI to build mosaic interfaces. Explore the projects and sources at trending not peak dot com. This is Trending Not Peak. Have fun making something useful, and see what happens when your next interface gets only eight colors.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-30/trending-not-peak-2026-11-30-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-30-kinetic-grid-r2.mp3",
     "duration_seconds": 595.167483,
     "bytes": 9524757,
     "embedded_chapters": 12,

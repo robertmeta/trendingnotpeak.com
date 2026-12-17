@@ -1,6 +1,7 @@
 """Exercise feed identity, public data boundaries and podcast delivery metadata."""
 
 import copy
+import hashlib
 import json
 import unittest
 import xml.etree.ElementTree as ET
@@ -47,6 +48,13 @@ class Podcast(unittest.TestCase):
             self.assertEqual(item.find('enclosure').attrib,
                              {'url': episode['audio']['url'], 'length': str(episode['audio']['bytes']),
                               'type': 'audio/mpeg'})
+            audio = episode['audio']
+            name = audio['url'].rsplit('/', 1)[-1]
+            self.assertEqual(audio['url'], f"{self.site['base_url']}/audio/{name}")
+            self.assertTrue(name.startswith(f'trending-not-peak-{day}-') and name.endswith('.mp3'))
+            media = (OUT / 'audio' / name).read_bytes()
+            self.assertEqual(len(media), audio['bytes'])
+            self.assertEqual(hashlib.sha256(media).hexdigest(), audio['sha256'])
             self.assertEqual(parsedate_to_datetime(item.findtext('pubDate')),
                              datetime.fromisoformat(self.podcast['publications'][day].replace('Z', '+00:00'))
                              .replace(microsecond=0))

@@ -5,7 +5,7 @@
   "outro": "A few experiments to take with you: miniPG to run disposable Postgres databases, Dependency Cooldown to delay fresh package installs, and agent-mcts to explore alternative coding paths. Find the sources at trending not peak dot com. This is Trending Not Peak. Have fun giving an idea a small place to start, even if today's first commit contains nothing except your intention to begin.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-22/trending-not-peak-2026-11-22-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-22-kinetic-grid-r2.mp3",
     "duration_seconds": 605.082766,
     "bytes": 9683583,
     "embedded_chapters": 12,

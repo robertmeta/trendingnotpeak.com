@@ -5,7 +5,7 @@
   "outro": "A few places to begin: REKI to inspect robot pretraining pipelines, CSS mixins to reuse grouped style rules, and SimDrop to move simulator test files. Explore the sources at trending not peak dot com. This is Trending Not Peak. Have fun making something useful, and leave a little time to discover how an Amiga thought your interface should behave.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-27/trending-not-peak-2026-11-27-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-27-kinetic-grid-r2.mp3",
     "duration_seconds": 588.937868,
     "bytes": 9425314,
     "embedded_chapters": 12,

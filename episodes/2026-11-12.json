@@ -5,7 +5,7 @@
   "outro": "A few possibilities for your next project: ExecuTorch to run models in browsers, AssemblyForNeovim to inspect compiler output, and ThingStudio to build microcontroller flows. Find the projects and their details at trending not peak dot com. This is Trending Not Peak. Have fun finding out what your tools can do.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-12/trending-not-peak-2026-11-12-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-12-kinetic-grid-r2.mp3",
     "duration_seconds": 561.083333,
     "bytes": 8979332,
     "embedded_chapters": 12,

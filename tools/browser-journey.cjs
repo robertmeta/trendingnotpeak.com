@@ -170,7 +170,7 @@ const ARTIFACTS = process.env.TNP_TEST_ARTIFACTS || path.resolve('.cache/browser
     const record = JSON.parse(await page.locator('body').innerText());
     assert.equal(record.stories.length, 20);
     assert.equal(record.audio.embedded_chapters, 23);
-    assert.match(new URL(record.audio.url).pathname, /\/episode-2026-10-29\/[^/]+\.mp3$/);
+    assert.match(new URL(record.audio.url).pathname, /^\/audio\/trending-not-peak-2026-10-29-[^/]+\.mp3$/);
     assert.ok(Math.abs(record.audio.duration_seconds - duration) < 0.1);
     assert.equal(record.stories[0].observations[0].community.score, 143);
     assert.equal(record.production, undefined);

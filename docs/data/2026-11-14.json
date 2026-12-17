@@ -5,7 +5,7 @@
   "outro": "Three experiments to carry into the weekend: Helion to configure GPU kernels, e-means to cluster fixed datasets, and VRM InstantHMR to drive an avatar locally. Find the projects and sources at trending not peak dot com. This is Trending Not Peak. Have fun following an idea somewhere useful, even if it starts on a hexagonal word board.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-14/trending-not-peak-2026-11-14-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-14-kinetic-grid-r2.mp3",
     "duration_seconds": 599.153447,
     "bytes": 9588812,
     "embedded_chapters": 13,

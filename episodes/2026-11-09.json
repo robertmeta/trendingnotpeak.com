@@ -5,7 +5,7 @@
   "outro": "A few experiments to carry into the week: Evolver to reuse agent procedures, Nspawn to test Docker API workflows, and VFlash to generate visual plans. Pick a small task and see what changes. Trending Not Peak has the sources at trending not peak dot com. I'll leave you with that simulator patiently thinking about Paris.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-09/trending-not-peak-2026-11-09-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-09-kinetic-grid-r2.mp3",
     "duration_seconds": 545.800726,
     "bytes": 8734844,
     "embedded_chapters": 12,

@@ -5,7 +5,7 @@
   "outro": "Liam: Docker Sandboxes to isolate coding sessions. Offidia to carry editable notes. Miser to build small Lisp utilities. Three different ways to make a project easier to take somewhere useful. Explore the sources at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. Let someone else choose the next song.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-13/trending-not-peak-2026-12-13-panel-v2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-13-panel-v2.mp3",
     "duration_seconds": 655.9539,
     "bytes": 10497265,
     "embedded_chapters": 11,

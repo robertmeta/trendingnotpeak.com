@@ -5,7 +5,7 @@
   "outro": "Liam: Pick one small experiment to try from today's projects. MiniMax Code to inspect harness costs. DataFusion to rank rows per group. Clackety to add keyboard sounds. You can explore the projects and sources at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. Keep the keyboard volume negotiable.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-15/trending-not-peak-2026-12-15-panel-v2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-15-panel-v2.mp3",
     "duration_seconds": 579.555941,
     "bytes": 9275059,
     "embedded_chapters": 10,

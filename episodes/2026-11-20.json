@@ -5,7 +5,7 @@
   "outro": "A few starting points: Dreamverse Harness to assemble films, pgledger-ui to trace transfers, and PHP to prefill arguments. Find the sources at trending not peak dot com. This is Trending Not Peak. Have fun turning one interesting component into something you can explore, even if you spend the weekend wiring your GPU one logic gate at a time.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-20/trending-not-peak-2026-11-20-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-20-kinetic-grid-r2.mp3",
     "duration_seconds": 604.680476,
     "bytes": 9676938,
     "embedded_chapters": 12,

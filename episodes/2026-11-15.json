@@ -5,7 +5,7 @@
   "outro": "A few experiments to take with you: MemCredit to select useful memories, Gawain to require explicit Python types, and Nano-Edge-TTS to synthesize speech on CPUs. Find the projects and sources at trending not peak dot com. This is Trending Not Peak. Have fun exploring what a smaller component, a clearer declaration, or a particularly colorful letter might unlock.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-15/trending-not-peak-2026-11-15-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-15-kinetic-grid-r2.mp3",
     "duration_seconds": 599.794512,
     "bytes": 9598802,
     "embedded_chapters": 13,

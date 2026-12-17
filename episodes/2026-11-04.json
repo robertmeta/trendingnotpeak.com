@@ -5,7 +5,7 @@
   "outro": "That's Trending Not Peak. Missed something? The links and details are at trending not peak dot com.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-04/trending-not-peak-2026-11-04-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-04-kinetic-grid-r2.mp3",
     "duration_seconds": 420.680385,
     "bytes": 6733602,
     "embedded_chapters": 16,

@@ -5,7 +5,7 @@
   "outro": "Take a few useful experiments with you: Mason to query Postgres analytics, OCRia-1 to parse documents locally, and Sashay to share pane layouts. Find their sources at trending not peak dot com. This is Trending Not Peak. Have fun giving an idea something concrete to do, whether that's reading a difficult table or making a twenty-six-year-old graphics demo splash again.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-25/trending-not-peak-2026-11-25-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-25-kinetic-grid-r2.mp3",
     "duration_seconds": 634.600998,
     "bytes": 10156005,
     "embedded_chapters": 13,

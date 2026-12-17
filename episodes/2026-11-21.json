@@ -5,7 +5,7 @@
   "outro": "A few places to start: jj-musubi to sync unfinished changes, OpenMed to search medical FAQs, and Alice to build OCaml with C. Explore their sources at trending not peak dot com. This is Trending Not Peak. Have fun finding another use for something you already understand, or discovering how difficult a recognizable drawing becomes when every shape has three corners.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-21/trending-not-peak-2026-11-21-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-21-kinetic-grid-r2.mp3",
     "duration_seconds": 596.768413,
     "bytes": 9550651,
     "embedded_chapters": 12,

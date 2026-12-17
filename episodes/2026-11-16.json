@@ -5,7 +5,7 @@
   "outro": "Three useful starting points: Turbo-Browser-MCP to batch browser form filling, Jiff to handle time zones, and Umbrella to capture per-app audio. Find their sources at trending not peak dot com. This is Trending Not Peak. Have fun exploring what your next project could do, even if its build graph eventually starts singing.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-16/trending-not-peak-2026-11-16-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-16-kinetic-grid-r2.mp3",
     "duration_seconds": 553.96678,
     "bytes": 8865562,
     "embedded_chapters": 11,

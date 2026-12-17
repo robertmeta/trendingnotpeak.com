@@ -5,7 +5,7 @@
   "outro": "A few places to start: SoMem to organize linked memories, Apron to build self-hosted chats, and RealtimeVAD to detect speech endings earlier. Pick an experiment small enough to understand when it surprises you. Find the sources at trending not peak dot com. This is Trending Not Peak. Have a curious weekend.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-13/trending-not-peak-2026-11-13-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-13-kinetic-grid-r2.mp3",
     "duration_seconds": 614.99771,
     "bytes": 9842094,
     "embedded_chapters": 13,

@@ -9,187 +9,187 @@
 - [December 16, 2026 edition](https://trendingnotpeak.com/2026/12/16/): Stories, selection reasons and source links.
 - [2026-12-16 transcript](https://trendingnotpeak.com/transcripts/2026-12-16.txt): Full spoken script.
 - [2026-12-16 story data](https://trendingnotpeak.com/data/2026-12-16.json): Structured public records and dated signal snapshots.
-- [2026-12-16 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-16/trending-not-peak-2026-12-16-panel-v2.mp3): Download the MP3.
+- [2026-12-16 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-16-panel-v2.mp3): Download the MP3.
 - [December 15, 2026 edition](https://trendingnotpeak.com/2026/12/15/): Stories, selection reasons and source links.
 - [2026-12-15 transcript](https://trendingnotpeak.com/transcripts/2026-12-15.txt): Full spoken script.
 - [2026-12-15 story data](https://trendingnotpeak.com/data/2026-12-15.json): Structured public records and dated signal snapshots.
-- [2026-12-15 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-15/trending-not-peak-2026-12-15-panel-v2.mp3): Download the MP3.
+- [2026-12-15 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-15-panel-v2.mp3): Download the MP3.
 - [December 13, 2026 edition](https://trendingnotpeak.com/2026/12/13/): Stories, selection reasons and source links.
 - [2026-12-13 transcript](https://trendingnotpeak.com/transcripts/2026-12-13.txt): Full spoken script.
 - [2026-12-13 story data](https://trendingnotpeak.com/data/2026-12-13.json): Structured public records and dated signal snapshots.
-- [2026-12-13 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-13/trending-not-peak-2026-12-13-panel-v2.mp3): Download the MP3.
+- [2026-12-13 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-13-panel-v2.mp3): Download the MP3.
 - [December 12, 2026 edition](https://trendingnotpeak.com/2026/12/12/): Stories, selection reasons and source links.
 - [2026-12-12 transcript](https://trendingnotpeak.com/transcripts/2026-12-12.txt): Full spoken script.
 - [2026-12-12 story data](https://trendingnotpeak.com/data/2026-12-12.json): Structured public records and dated signal snapshots.
-- [2026-12-12 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-12/trending-not-peak-2026-12-12-panel-v2.mp3): Download the MP3.
+- [2026-12-12 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-12-panel-v2.mp3): Download the MP3.
 - [December 11, 2026 edition](https://trendingnotpeak.com/2026/12/11/): Stories, selection reasons and source links.
 - [2026-12-11 transcript](https://trendingnotpeak.com/transcripts/2026-12-11.txt): Full spoken script.
 - [2026-12-11 story data](https://trendingnotpeak.com/data/2026-12-11.json): Structured public records and dated signal snapshots.
-- [2026-12-11 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-11/trending-not-peak-2026-12-11-panel-v2.mp3): Download the MP3.
+- [2026-12-11 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-11-panel-v2.mp3): Download the MP3.
 - [December 10, 2026 edition](https://trendingnotpeak.com/2026/12/10/): Stories, selection reasons and source links.
 - [2026-12-10 transcript](https://trendingnotpeak.com/transcripts/2026-12-10.txt): Full spoken script.
 - [2026-12-10 story data](https://trendingnotpeak.com/data/2026-12-10.json): Structured public records and dated signal snapshots.
-- [2026-12-10 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-10/trending-not-peak-2026-12-10-panel-v2.mp3): Download the MP3.
+- [2026-12-10 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-10-panel-v2.mp3): Download the MP3.
 - [December 8, 2026 edition](https://trendingnotpeak.com/2026/12/08/): Stories, selection reasons and source links.
 - [2026-12-08 transcript](https://trendingnotpeak.com/transcripts/2026-12-08.txt): Full spoken script.
 - [2026-12-08 story data](https://trendingnotpeak.com/data/2026-12-08.json): Structured public records and dated signal snapshots.
-- [2026-12-08 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-08/trending-not-peak-2026-12-08-panel-v2.mp3): Download the MP3.
+- [2026-12-08 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-08-panel-v2.mp3): Download the MP3.
 - [December 7, 2026 edition](https://trendingnotpeak.com/2026/12/07/): Stories, selection reasons and source links.
 - [2026-12-07 transcript](https://trendingnotpeak.com/transcripts/2026-12-07.txt): Full spoken script.
 - [2026-12-07 story data](https://trendingnotpeak.com/data/2026-12-07.json): Structured public records and dated signal snapshots.
-- [2026-12-07 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-07/trending-not-peak-2026-12-07-panel-v2.mp3): Download the MP3.
+- [2026-12-07 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-07-panel-v2.mp3): Download the MP3.
 - [December 6, 2026 edition](https://trendingnotpeak.com/2026/12/06/): Stories, selection reasons and source links.
 - [2026-12-06 transcript](https://trendingnotpeak.com/transcripts/2026-12-06.txt): Full spoken script.
 - [2026-12-06 story data](https://trendingnotpeak.com/data/2026-12-06.json): Structured public records and dated signal snapshots.
-- [2026-12-06 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-06/trending-not-peak-2026-12-06-panel-v2.mp3): Download the MP3.
+- [2026-12-06 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-06-panel-v2.mp3): Download the MP3.
 - [December 5, 2026 edition](https://trendingnotpeak.com/2026/12/05/): Stories, selection reasons and source links.
 - [2026-12-05 transcript](https://trendingnotpeak.com/transcripts/2026-12-05.txt): Full spoken script.
 - [2026-12-05 story data](https://trendingnotpeak.com/data/2026-12-05.json): Structured public records and dated signal snapshots.
-- [2026-12-05 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-05/trending-not-peak-2026-12-05-panel-v2.mp3): Download the MP3.
+- [2026-12-05 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-05-panel-v2.mp3): Download the MP3.
 - [December 4, 2026 edition](https://trendingnotpeak.com/2026/12/04/): Stories, selection reasons and source links.
 - [2026-12-04 transcript](https://trendingnotpeak.com/transcripts/2026-12-04.txt): Full spoken script.
 - [2026-12-04 story data](https://trendingnotpeak.com/data/2026-12-04.json): Structured public records and dated signal snapshots.
-- [2026-12-04 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-04/trending-not-peak-2026-12-04-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-12-04 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-04-kinetic-grid-r2.mp3): Download the MP3.
 - [December 2, 2026 edition](https://trendingnotpeak.com/2026/12/02/): Stories, selection reasons and source links.
 - [2026-12-02 transcript](https://trendingnotpeak.com/transcripts/2026-12-02.txt): Full spoken script.
 - [2026-12-02 story data](https://trendingnotpeak.com/data/2026-12-02.json): Structured public records and dated signal snapshots.
-- [2026-12-02 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-02/trending-not-peak-2026-12-02-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-12-02 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-02-kinetic-grid-r2.mp3): Download the MP3.
 - [December 1, 2026 edition](https://trendingnotpeak.com/2026/12/01/): Stories, selection reasons and source links.
 - [2026-12-01 transcript](https://trendingnotpeak.com/transcripts/2026-12-01.txt): Full spoken script.
 - [2026-12-01 story data](https://trendingnotpeak.com/data/2026-12-01.json): Structured public records and dated signal snapshots.
-- [2026-12-01 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-01/trending-not-peak-2026-12-01-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-12-01 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-01-kinetic-grid-r2.mp3): Download the MP3.
 - [November 30, 2026 edition](https://trendingnotpeak.com/2026/11/30/): Stories, selection reasons and source links.
 - [2026-11-30 transcript](https://trendingnotpeak.com/transcripts/2026-11-30.txt): Full spoken script.
 - [2026-11-30 story data](https://trendingnotpeak.com/data/2026-11-30.json): Structured public records and dated signal snapshots.
-- [2026-11-30 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-30/trending-not-peak-2026-11-30-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-30 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-30-kinetic-grid-r2.mp3): Download the MP3.
 - [November 29, 2026 edition](https://trendingnotpeak.com/2026/11/29/): Stories, selection reasons and source links.
 - [2026-11-29 transcript](https://trendingnotpeak.com/transcripts/2026-11-29.txt): Full spoken script.
 - [2026-11-29 story data](https://trendingnotpeak.com/data/2026-11-29.json): Structured public records and dated signal snapshots.
-- [2026-11-29 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-29/trending-not-peak-2026-11-29-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-29 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-29-kinetic-grid-r2.mp3): Download the MP3.
 - [November 28, 2026 edition](https://trendingnotpeak.com/2026/11/28/): Stories, selection reasons and source links.
 - [2026-11-28 transcript](https://trendingnotpeak.com/transcripts/2026-11-28.txt): Full spoken script.
 - [2026-11-28 story data](https://trendingnotpeak.com/data/2026-11-28.json): Structured public records and dated signal snapshots.
-- [2026-11-28 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-28/trending-not-peak-2026-11-28-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-28 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-28-kinetic-grid-r2.mp3): Download the MP3.
 - [November 27, 2026 edition](https://trendingnotpeak.com/2026/11/27/): Stories, selection reasons and source links.
 - [2026-11-27 transcript](https://trendingnotpeak.com/transcripts/2026-11-27.txt): Full spoken script.
 - [2026-11-27 story data](https://trendingnotpeak.com/data/2026-11-27.json): Structured public records and dated signal snapshots.
-- [2026-11-27 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-27/trending-not-peak-2026-11-27-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-27 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-27-kinetic-grid-r2.mp3): Download the MP3.
 - [November 26, 2026 edition](https://trendingnotpeak.com/2026/11/26/): Stories, selection reasons and source links.
 - [2026-11-26 transcript](https://trendingnotpeak.com/transcripts/2026-11-26.txt): Full spoken script.
 - [2026-11-26 story data](https://trendingnotpeak.com/data/2026-11-26.json): Structured public records and dated signal snapshots.
-- [2026-11-26 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-26/trending-not-peak-2026-11-26-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-26 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-26-kinetic-grid-r2.mp3): Download the MP3.
 - [November 25, 2026 edition](https://trendingnotpeak.com/2026/11/25/): Stories, selection reasons and source links.
 - [2026-11-25 transcript](https://trendingnotpeak.com/transcripts/2026-11-25.txt): Full spoken script.
 - [2026-11-25 story data](https://trendingnotpeak.com/data/2026-11-25.json): Structured public records and dated signal snapshots.
-- [2026-11-25 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-25/trending-not-peak-2026-11-25-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-25 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-25-kinetic-grid-r2.mp3): Download the MP3.
 - [November 24, 2026 edition](https://trendingnotpeak.com/2026/11/24/): Stories, selection reasons and source links.
 - [2026-11-24 transcript](https://trendingnotpeak.com/transcripts/2026-11-24.txt): Full spoken script.
 - [2026-11-24 story data](https://trendingnotpeak.com/data/2026-11-24.json): Structured public records and dated signal snapshots.
-- [2026-11-24 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-24/trending-not-peak-2026-11-24-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-24 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-24-kinetic-grid-r2.mp3): Download the MP3.
 - [November 23, 2026 edition](https://trendingnotpeak.com/2026/11/23/): Stories, selection reasons and source links.
 - [2026-11-23 transcript](https://trendingnotpeak.com/transcripts/2026-11-23.txt): Full spoken script.
 - [2026-11-23 story data](https://trendingnotpeak.com/data/2026-11-23.json): Structured public records and dated signal snapshots.
-- [2026-11-23 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-23/trending-not-peak-2026-11-23-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-23 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-23-kinetic-grid-r2.mp3): Download the MP3.
 - [November 22, 2026 edition](https://trendingnotpeak.com/2026/11/22/): Stories, selection reasons and source links.
 - [2026-11-22 transcript](https://trendingnotpeak.com/transcripts/2026-11-22.txt): Full spoken script.
 - [2026-11-22 story data](https://trendingnotpeak.com/data/2026-11-22.json): Structured public records and dated signal snapshots.
-- [2026-11-22 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-22/trending-not-peak-2026-11-22-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-22 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-22-kinetic-grid-r2.mp3): Download the MP3.
 - [November 21, 2026 edition](https://trendingnotpeak.com/2026/11/21/): Stories, selection reasons and source links.
 - [2026-11-21 transcript](https://trendingnotpeak.com/transcripts/2026-11-21.txt): Full spoken script.
 - [2026-11-21 story data](https://trendingnotpeak.com/data/2026-11-21.json): Structured public records and dated signal snapshots.
-- [2026-11-21 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-21/trending-not-peak-2026-11-21-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-21 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-21-kinetic-grid-r2.mp3): Download the MP3.
 - [November 20, 2026 edition](https://trendingnotpeak.com/2026/11/20/): Stories, selection reasons and source links.
 - [2026-11-20 transcript](https://trendingnotpeak.com/transcripts/2026-11-20.txt): Full spoken script.
 - [2026-11-20 story data](https://trendingnotpeak.com/data/2026-11-20.json): Structured public records and dated signal snapshots.
-- [2026-11-20 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-20/trending-not-peak-2026-11-20-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-20 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-20-kinetic-grid-r2.mp3): Download the MP3.
 - [November 19, 2026 edition](https://trendingnotpeak.com/2026/11/19/): Stories, selection reasons and source links.
 - [2026-11-19 transcript](https://trendingnotpeak.com/transcripts/2026-11-19.txt): Full spoken script.
 - [2026-11-19 story data](https://trendingnotpeak.com/data/2026-11-19.json): Structured public records and dated signal snapshots.
-- [2026-11-19 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-19/trending-not-peak-2026-11-19-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-19 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-19-kinetic-grid-r2.mp3): Download the MP3.
 - [November 18, 2026 edition](https://trendingnotpeak.com/2026/11/18/): Stories, selection reasons and source links.
 - [2026-11-18 transcript](https://trendingnotpeak.com/transcripts/2026-11-18.txt): Full spoken script.
 - [2026-11-18 story data](https://trendingnotpeak.com/data/2026-11-18.json): Structured public records and dated signal snapshots.
-- [2026-11-18 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-18/trending-not-peak-2026-11-18-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-18 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-18-kinetic-grid-r2.mp3): Download the MP3.
 - [November 17, 2026 edition](https://trendingnotpeak.com/2026/11/17/): Stories, selection reasons and source links.
 - [2026-11-17 transcript](https://trendingnotpeak.com/transcripts/2026-11-17.txt): Full spoken script.
 - [2026-11-17 story data](https://trendingnotpeak.com/data/2026-11-17.json): Structured public records and dated signal snapshots.
-- [2026-11-17 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-17/trending-not-peak-2026-11-17-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-17 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-17-kinetic-grid-r2.mp3): Download the MP3.
 - [November 16, 2026 edition](https://trendingnotpeak.com/2026/11/16/): Stories, selection reasons and source links.
 - [2026-11-16 transcript](https://trendingnotpeak.com/transcripts/2026-11-16.txt): Full spoken script.
 - [2026-11-16 story data](https://trendingnotpeak.com/data/2026-11-16.json): Structured public records and dated signal snapshots.
-- [2026-11-16 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-16/trending-not-peak-2026-11-16-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-16 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-16-kinetic-grid-r2.mp3): Download the MP3.
 - [November 15, 2026 edition](https://trendingnotpeak.com/2026/11/15/): Stories, selection reasons and source links.
 - [2026-11-15 transcript](https://trendingnotpeak.com/transcripts/2026-11-15.txt): Full spoken script.
 - [2026-11-15 story data](https://trendingnotpeak.com/data/2026-11-15.json): Structured public records and dated signal snapshots.
-- [2026-11-15 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-15/trending-not-peak-2026-11-15-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-15 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-15-kinetic-grid-r2.mp3): Download the MP3.
 - [November 14, 2026 edition](https://trendingnotpeak.com/2026/11/14/): Stories, selection reasons and source links.
 - [2026-11-14 transcript](https://trendingnotpeak.com/transcripts/2026-11-14.txt): Full spoken script.
 - [2026-11-14 story data](https://trendingnotpeak.com/data/2026-11-14.json): Structured public records and dated signal snapshots.
-- [2026-11-14 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-14/trending-not-peak-2026-11-14-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-14 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-14-kinetic-grid-r2.mp3): Download the MP3.
 - [November 13, 2026 edition](https://trendingnotpeak.com/2026/11/13/): Stories, selection reasons and source links.
 - [2026-11-13 transcript](https://trendingnotpeak.com/transcripts/2026-11-13.txt): Full spoken script.
 - [2026-11-13 story data](https://trendingnotpeak.com/data/2026-11-13.json): Structured public records and dated signal snapshots.
-- [2026-11-13 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-13/trending-not-peak-2026-11-13-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-13 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-13-kinetic-grid-r2.mp3): Download the MP3.
 - [November 12, 2026 edition](https://trendingnotpeak.com/2026/11/12/): Stories, selection reasons and source links.
 - [2026-11-12 transcript](https://trendingnotpeak.com/transcripts/2026-11-12.txt): Full spoken script.
 - [2026-11-12 story data](https://trendingnotpeak.com/data/2026-11-12.json): Structured public records and dated signal snapshots.
-- [2026-11-12 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-12/trending-not-peak-2026-11-12-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-12 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-12-kinetic-grid-r2.mp3): Download the MP3.
 - [November 11, 2026 edition](https://trendingnotpeak.com/2026/11/11/): Stories, selection reasons and source links.
 - [2026-11-11 transcript](https://trendingnotpeak.com/transcripts/2026-11-11.txt): Full spoken script.
 - [2026-11-11 story data](https://trendingnotpeak.com/data/2026-11-11.json): Structured public records and dated signal snapshots.
-- [2026-11-11 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-11/trending-not-peak-2026-11-11-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-11 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-11-kinetic-grid-r2.mp3): Download the MP3.
 - [November 10, 2026 edition](https://trendingnotpeak.com/2026/11/10/): Stories, selection reasons and source links.
 - [2026-11-10 transcript](https://trendingnotpeak.com/transcripts/2026-11-10.txt): Full spoken script.
 - [2026-11-10 story data](https://trendingnotpeak.com/data/2026-11-10.json): Structured public records and dated signal snapshots.
-- [2026-11-10 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-10/trending-not-peak-2026-11-10-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-10 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-10-kinetic-grid-r2.mp3): Download the MP3.
 - [November 9, 2026 edition](https://trendingnotpeak.com/2026/11/09/): Stories, selection reasons and source links.
 - [2026-11-09 transcript](https://trendingnotpeak.com/transcripts/2026-11-09.txt): Full spoken script.
 - [2026-11-09 story data](https://trendingnotpeak.com/data/2026-11-09.json): Structured public records and dated signal snapshots.
-- [2026-11-09 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-09/trending-not-peak-2026-11-09-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-09 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-09-kinetic-grid-r2.mp3): Download the MP3.
 - [November 8, 2026 edition](https://trendingnotpeak.com/2026/11/08/): Stories, selection reasons and source links.
 - [2026-11-08 transcript](https://trendingnotpeak.com/transcripts/2026-11-08.txt): Full spoken script.
 - [2026-11-08 story data](https://trendingnotpeak.com/data/2026-11-08.json): Structured public records and dated signal snapshots.
-- [2026-11-08 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-08/trending-not-peak-2026-11-08-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-08 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-08-kinetic-grid-r2.mp3): Download the MP3.
 - [November 7, 2026 edition](https://trendingnotpeak.com/2026/11/07/): Stories, selection reasons and source links.
 - [2026-11-07 transcript](https://trendingnotpeak.com/transcripts/2026-11-07.txt): Full spoken script.
 - [2026-11-07 story data](https://trendingnotpeak.com/data/2026-11-07.json): Structured public records and dated signal snapshots.
-- [2026-11-07 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-07/trending-not-peak-2026-11-07-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-07 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-07-kinetic-grid-r2.mp3): Download the MP3.
 - [November 6, 2026 edition](https://trendingnotpeak.com/2026/11/06/): Stories, selection reasons and source links.
 - [2026-11-06 transcript](https://trendingnotpeak.com/transcripts/2026-11-06.txt): Full spoken script.
 - [2026-11-06 story data](https://trendingnotpeak.com/data/2026-11-06.json): Structured public records and dated signal snapshots.
-- [2026-11-06 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-06/trending-not-peak-2026-11-06-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-06 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-06-kinetic-grid-r2.mp3): Download the MP3.
 - [November 5, 2026 edition](https://trendingnotpeak.com/2026/11/05/): Stories, selection reasons and source links.
 - [2026-11-05 transcript](https://trendingnotpeak.com/transcripts/2026-11-05.txt): Full spoken script.
 - [2026-11-05 story data](https://trendingnotpeak.com/data/2026-11-05.json): Structured public records and dated signal snapshots.
-- [2026-11-05 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-05/trending-not-peak-2026-11-05-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-05 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-05-kinetic-grid-r2.mp3): Download the MP3.
 - [November 4, 2026 edition](https://trendingnotpeak.com/2026/11/04/): Stories, selection reasons and source links.
 - [2026-11-04 transcript](https://trendingnotpeak.com/transcripts/2026-11-04.txt): Full spoken script.
 - [2026-11-04 story data](https://trendingnotpeak.com/data/2026-11-04.json): Structured public records and dated signal snapshots.
-- [2026-11-04 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-04/trending-not-peak-2026-11-04-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-04 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-04-kinetic-grid-r2.mp3): Download the MP3.
 - [November 3, 2026 edition](https://trendingnotpeak.com/2026/11/03/): Stories, selection reasons and source links.
 - [2026-11-03 transcript](https://trendingnotpeak.com/transcripts/2026-11-03.txt): Full spoken script.
 - [2026-11-03 story data](https://trendingnotpeak.com/data/2026-11-03.json): Structured public records and dated signal snapshots.
-- [2026-11-03 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-03/trending-not-peak-2026-11-03-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-03 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-03-kinetic-grid-r2.mp3): Download the MP3.
 - [November 2, 2026 edition](https://trendingnotpeak.com/2026/11/02/): Stories, selection reasons and source links.
 - [2026-11-02 transcript](https://trendingnotpeak.com/transcripts/2026-11-02.txt): Full spoken script.
 - [2026-11-02 story data](https://trendingnotpeak.com/data/2026-11-02.json): Structured public records and dated signal snapshots.
-- [2026-11-02 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-02/trending-not-peak-2026-11-02-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-02 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-02-kinetic-grid-r2.mp3): Download the MP3.
 - [November 1, 2026 edition](https://trendingnotpeak.com/2026/11/01/): Stories, selection reasons and source links.
 - [2026-11-01 transcript](https://trendingnotpeak.com/transcripts/2026-11-01.txt): Full spoken script.
 - [2026-11-01 story data](https://trendingnotpeak.com/data/2026-11-01.json): Structured public records and dated signal snapshots.
-- [2026-11-01 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-01/trending-not-peak-2026-11-01-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-11-01 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-11-01-kinetic-grid-r2.mp3): Download the MP3.
 - [October 31, 2026 edition](https://trendingnotpeak.com/2026/10/31/): Stories, selection reasons and source links.
 - [2026-10-31 transcript](https://trendingnotpeak.com/transcripts/2026-10-31.txt): Full spoken script.
 - [2026-10-31 story data](https://trendingnotpeak.com/data/2026-10-31.json): Structured public records and dated signal snapshots.
-- [2026-10-31 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-10-31/trending-not-peak-2026-10-31-kinetic-grid-r2.mp3): Download the MP3.
+- [2026-10-31 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-10-31-kinetic-grid-r2.mp3): Download the MP3.
 - [October 30, 2026 edition](https://trendingnotpeak.com/2026/10/30/): Stories, selection reasons and source links.
 - [2026-10-30 transcript](https://trendingnotpeak.com/transcripts/2026-10-30.txt): Full spoken script.
 - [2026-10-30 story data](https://trendingnotpeak.com/data/2026-10-30.json): Structured public records and dated signal snapshots.
-- [2026-10-30 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-10-30/trending-not-peak-2026-10-30-kinetic-grid-r3-ai-disclosure.mp3): Download the MP3.
+- [2026-10-30 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-10-30-kinetic-grid-r3-ai-disclosure.mp3): Download the MP3.
 - [October 29, 2026 edition](https://trendingnotpeak.com/2026/10/29/): Stories, selection reasons and source links.
 - [2026-10-29 transcript](https://trendingnotpeak.com/transcripts/2026-10-29.txt): Full spoken script.
 - [2026-10-29 story data](https://trendingnotpeak.com/data/2026-10-29.json): Structured public records and dated signal snapshots.
-- [2026-10-29 audio](https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-10-29/trending-not-peak-2026-10-29-kinetic-grid-r3-ai-disclosure.mp3): Download the MP3.
+- [2026-10-29 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-10-29-kinetic-grid-r3-ai-disclosure.mp3): Download the MP3.
 
 ## Reuse and source
 - [Content license](https://github.com/robertmeta/trendingnotpeak.com/blob/main/LICENSE-CONTENT.md): Original show content is CC BY 4.0 with credit.

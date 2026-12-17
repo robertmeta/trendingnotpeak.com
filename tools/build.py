@@ -147,7 +147,7 @@ def audio_html(episode):
 <div class="cassette-controls"><button type="button" data-restart aria-label="Restart episode" disabled><span aria-hidden="true">↶</span></button><button type="button" data-play aria-label="Play episode"><span aria-hidden="true">▶</span></button><button type="button" data-mute aria-label="Mute"><span aria-hidden="true">♪</span></button></div>
 </div><div class="cassette-settings" hidden><label for="episode-speed">Speed <select id="episode-speed" aria-label="Playback speed"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="1.75">1.75×</option><option value="2">2×</option></select></label><div class="cassette-volume"><label for="episode-volume">Volume</label><input id="episode-volume" type="range" min="0" max="1" value="0.78" step="0.05"></div></div>
 <p class="cassette-error" role="alert" hidden></p></div>
-<a href="{link(audio['url'])}">Download the MP3 ↗</a><p class="fine">{audio['duration_seconds'] / 60:.1f} minutes · AI narration{chapter_note}</p></section>'''
+<a download href="{link(audio['url'])}">Download the MP3 ↗</a><p class="fine">{audio['duration_seconds'] / 60:.1f} minutes · AI narration{chapter_note}</p></section>'''
 
 
 def listen_html(config, prefix, section_id=''):

@@ -5,7 +5,7 @@
   "outro": "A few experiments to take with you: Datasette Lite to share database demos, Unref to find unused Python code, and d1 gestures to explore mobile gesture interfaces. Find their sources at trending not peak dot com. This is Trending Not Peak. Have fun making an idea small enough to try, even if your first prototype has feathers.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-18/trending-not-peak-2026-11-18-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-18-kinetic-grid-r2.mp3",
     "duration_seconds": 614.607143,
     "bytes": 9835817,
     "embedded_chapters": 13,

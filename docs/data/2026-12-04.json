@@ -5,7 +5,7 @@
   "outro": "A few experiments for the weekend: Warpspec to check protocol models, TorchCodec to decode media into tensors, and ArkType to validate TypeScript inputs. Explore today's projects and sources at trending not peak dot com. This is Trending Not Peak. Have fun building something useful, and if your program needs alliteration, give yourself a little extra debugging time.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-04/trending-not-peak-2026-12-04-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-04-kinetic-grid-r2.mp3",
     "duration_seconds": 604.771247,
     "bytes": 9678572,
     "embedded_chapters": 12,

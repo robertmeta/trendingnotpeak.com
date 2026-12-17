@@ -5,7 +5,7 @@
   "outro": "Take a few experiments with you: ABFS to reuse Android build work, springrep to generate exact CAD solids, and FastFrames to test interactive video generation. Find the sources at trending not peak dot com. This is Trending Not Peak. Have fun finding the smallest version of something you've wanted to build. A dancing baby is already handling the music.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-19/trending-not-peak-2026-11-19-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-19-kinetic-grid-r2.mp3",
     "duration_seconds": 609.233197,
     "bytes": 9750053,
     "embedded_chapters": 12,

@@ -5,7 +5,7 @@
   "outro": "Three experiments to carry away: ty to check Python types, specbench to benchmark speculative decoding, and GoModel to route model requests. Explore today's projects and sources at trending not peak dot com. This is Trending Not Peak. Have fun making something useful, and leave a little space on the workbench for a computer that might eventually knit.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-02/trending-not-peak-2026-12-02-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-02-kinetic-grid-r2.mp3",
     "duration_seconds": 566.528934,
     "bytes": 9066626,
     "embedded_chapters": 11,

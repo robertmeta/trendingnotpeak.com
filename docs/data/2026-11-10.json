@@ -5,7 +5,7 @@
   "outro": "Something to carry into your next project: Loopt to generate workflow YAML, PanoTac to explore touch-guided manipulation, and Recalc to inspect agents in cells. The sources await at trending not peak dot com. This is Trending Not Peak. Leave a little room in your next experiment for an interface you hadn't considered.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-10/trending-not-peak-2026-11-10-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-10-kinetic-grid-r2.mp3",
     "duration_seconds": 521.321769,
     "bytes": 8343206,
     "embedded_chapters": 12,

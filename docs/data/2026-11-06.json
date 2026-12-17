@@ -5,7 +5,7 @@
   "outro": "Which one would you try? Firenook to replay local Firebase tests; Stroq to inspect coding agent sessions; Delta to share an unfinished coding task. That's Trending Not Peak. Missed something? The links and details are at trending not peak dot com.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-06/trending-not-peak-2026-11-06-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-06-kinetic-grid-r2.mp3",
     "duration_seconds": 556.691247,
     "bytes": 8909217,
     "embedded_chapters": 13,

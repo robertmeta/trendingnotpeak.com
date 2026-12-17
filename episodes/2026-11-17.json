@@ -5,7 +5,7 @@
   "outro": "A few useful places to begin: StreetReaderAI to explore streets virtually, funkycache to cache Python function results, and rbit to host Git repositories. Find the projects and sources at trending not peak dot com. This is Trending Not Peak. Have fun following a small question into a project, even if that question starts with a strangely cropped Wii game.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-11-17/trending-not-peak-2026-11-17-kinetic-grid-r2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-11-17-kinetic-grid-r2.mp3",
     "duration_seconds": 570.287846,
     "bytes": 9126881,
     "embedded_chapters": 12,

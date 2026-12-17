@@ -5,7 +5,7 @@
   "outro": "Liam: SPECTER3 to retrieve scientific papers, Neovim to resume remote editing, and Datasette Agent to query data with local models. Which one fits a problem you've been putting off? Explore the projects and sources at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. Leave a little desk space for the palmtop.",
   "schema_version": 1,
   "audio": {
-    "url": "https://github.com/robertmeta/trendingnotpeak.com/releases/download/episode-2026-12-10/trending-not-peak-2026-12-10-panel-v2.mp3",
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-10-panel-v2.mp3",
     "duration_seconds": 676.947959,
     "bytes": 10833359,
     "embedded_chapters": 11,
