@@ -202,6 +202,13 @@ def home(episodes, config):
 <a class="lead-panel" href="{route}#1"><div class="panel-top"><span class="eyebrow">Today's strongest signal</span><span>01 / {len(latest['stories']):02d}</span></div><img class="signal-art" src="./assets/signal-landscape.svg" width="576" height="336" alt="">
 <p class="eyebrow">{escape(lead['category'])}</p><h2>{escape(lead['title'])}</h2><p>{escape(lead['script'].split('. ')[0])}.</p><span class="panel-cta">Follow this thread ↗</span></a></section>
 {listen_html(config, './', 'listen')}
+<section id="why" class="hero" aria-labelledby="why-title" style="padding: 0 0 3rem; row-gap: 0">
+<div class="section-heading"><div><p class="eyebrow">A note from Robert Melton</p>
+<h2 id="why-title">Why another<br>AI-generated podcast?</h2></div></div>
+<div><p><strong>Because I wanted to listen to it.</strong></p>
+<p>I work in AI. By breakfast, I can read a dozen versions of the same model announcement. It takes a lot more digging to find the little tool a handful of developers tried last week and kept using this week.</p>
+<p>I made <em>Trending Not Peak</em> because I want to know what’s coming while it’s still small enough to miss.</p></div>
+</section>
 <section class="archive" id="archive"><div class="section-heading"><div><p class="eyebrow">Miss something?</p><h2>It's all here.</h2></div><span class="fine">The story archive</span></div><ul>{editions}</ul></section>
 <section class="method" id="method"><p class="eyebrow">How we pick</p><h2>Interesting is a start.<br>Evidence gets it in.</h2><div class="method-grid"><div><span>01 / Find the signal</span><p>We look across project activity, developer communities, research and curated public posts. GitHub is one source, not the whole map.</p></div><div><span>02 / Follow the source</span><p>Posts lead us to work we can inspect: a paper, a release, a working project. Big claims stay attributed. Limitations stay visible.</p></div><div><span>03 / Show the receipts</span><p>Every story links its sources and explains why it made the cut. Dated counts are clues, not a prediction that something will take off.</p></div></div><p class="fine">We keep a coverage history. When a topic returns, we explain what changed. These are editorial picks from a bounded source sample, not a claim to have measured the entire internet.</p></section>'''
     return shell('Early signals in AI & development', body, './', config['base_url'] + '/', config)
