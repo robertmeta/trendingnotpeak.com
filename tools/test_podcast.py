@@ -80,6 +80,39 @@ class Podcast(unittest.TestCase):
         self.assertEqual(old.findtext('pubDate'), new.findtext('pubDate'))
         self.assertEqual(old.find('guid').get('isPermaLink'), 'false')
 
+    def test_youtube_can_import_either_description_without_truncation(self):
+        for item in ET.parse(OUT / 'feed.xml').findall('channel/item'):
+            for name in ('description', f'{{{CONTENT}}}encoded'):
+                with self.subTest(episode=item.findtext('title'), field=name):
+                    notes = item.findtext(name)
+                    self.assertLessEqual(len(notes.encode('utf-8')), 5000)
+                    self.assertIn('synthetic narration', notes)
+                    self.assertIn('Full transcript', notes)
+
+    def test_long_copy_preserves_complete_links_and_disclosure(self):
+        self.episode['intro'] = 'Very long introduction. ' * 300
+        self.episode['outro'] = 'Very long closing. ' * 300
+        self.episode['stories'][0]['title'] = 'A & B < C 🎙' * 500
+        item = self.feed().find('channel/item')
+        for name in ('description', f'{{{CONTENT}}}encoded'):
+            notes = item.findtext(name)
+            self.assertLessEqual(len(notes.encode('utf-8')), 5000)
+            self.assertIn('synthetic narration', notes)
+            html = ET.fromstring('<root>' + notes + '</root>')
+            links = html.findall('ul/li/a')
+            self.assertEqual([a.get('href') for a in links],
+                             [item.findtext('link') + f'#{i}' for i in range(1, 21)])
+            self.assertTrue(links[0].text.startswith('01 · A & B < C 🎙'))
+            self.assertTrue(links[0].text.endswith('…'))
+            self.assertIn(self.episode['stories'][1]['title'], links[1].text)
+            self.assertIn('https://trendingnotpeak.com/transcripts/2026-10-29.txt',
+                          [a.get('href') for a in html.iter('a')])
+
+    def test_source_links_still_require_https(self):
+        self.episode['stories'][0]['sources'][0]['url'] = 'http://media.test/insecure'
+        with self.assertRaisesRegex(ValueError, 'HTTPS'):
+            self.feed()
+
     def test_notes_keep_sources_and_exclude_unknown_private_fields(self):
         self.episode['internal_notes'] = 'DO_NOT_PUBLISH_SENTINEL'
         self.episode['stories'][0]['raw_article'] = 'DO_NOT_PUBLISH_SENTINEL'
@@ -89,7 +122,8 @@ class Podcast(unittest.TestCase):
         self.assertNotIn('DO_NOT_PUBLISH_SENTINEL', xml)
         self.assertEqual(root.findtext('channel/item/title'), 'AI & tools <today>')
         notes = root.findtext(f'channel/item/{{{CONTENT}}}encoded')
-        self.assertIn('https://odysseysbench.com/v2', notes)
+        self.assertIn('https://trendingnotpeak.com/2026/10/29/#1', notes)
+        self.assertIn('https://odysseysbench.com/v2', (OUT / '2026/10/29/index.html').read_text())
         self.assertIn('synthetic narration', notes)
 
     def test_every_story_links_to_its_public_detail_anchor(self):
@@ -106,10 +140,13 @@ class Podcast(unittest.TestCase):
                 notes = ET.fromstring('<root>' + item.findtext(tag) + '</root>')
                 links = notes.findall('ul/li/a')
                 self.assertEqual(len(links), len(episode['stories']))
-                self.assertEqual([(link.get('href'), link.text) for link in links],
-                                 [(f'{episode_url}#{number}', f'{number:02d} · {story["title"]}')
-                                  for number, story in enumerate(episode['stories'], 1)])
-            self.assertLessEqual(len(item.findtext('description')), 10000)
+                for number, (link, story) in enumerate(zip(links, episode['stories']), 1):
+                    self.assertEqual(link.get('href'), f'{episode_url}#{number}')
+                    expected = f'{number:02d} · {story["title"]}'
+                    if link.text != expected:
+                        self.assertTrue(link.text.endswith('…') and expected.startswith(link.text[:-1]))
+                        self.assertGreater(len(link.text), len('01 · …'))
+            self.assertEqual(item.findtext('description'), item.findtext(f'{{{CONTENT}}}encoded'))
             for number in range(1, len(episode['stories']) + 1):
                 self.assertIn(f'id="{number}"', page)
 

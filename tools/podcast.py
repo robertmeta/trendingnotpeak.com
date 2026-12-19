@@ -14,6 +14,7 @@ ITUNES = 'http://www.itunes.com/dtds/podcast-1.0.dtd'
 ATOM = 'http://www.w3.org/2005/Atom'
 CONTENT = 'http://purl.org/rss/1.0/modules/content/'
 PODCAST = 'https://podcastindex.org/namespace/1.0'
+MAX_NOTES_BYTES = 5000
 DISCLOSURE = 'AI-assisted writing and synthetic narration, with editorial review.'
 for prefix, uri in (('itunes', ITUNES), ('atom', ATOM), ('content', CONTENT), ('podcast', PODCAST)):
     ET.register_namespace(prefix, uri)
@@ -66,44 +67,42 @@ def validate_chapters(data, episode):
         raise ValueError('The first chapter must start at zero')
 
 
-def notes_header(episode, url):
-    """Put every story's permanent detail link near the top of the notes."""
+def episode_description(episode, url):
+    """Keep both RSS fields within YouTube's limit, including markup and URLs."""
+    for story in episode['stories']:
+        for source in story['sources']:
+            https_url(source['url'])
+
     parsed = urlsplit(url)
     transcript_url = (f'{parsed.scheme}://{parsed.netloc}/transcripts/'
                       f'{episode["date"]}.txt')
-    links = ''.join(
-        f'<li><a href="{escape(url + "#" + str(number), quote=True)}">'
-        f'{number:02d} · {escape(story["title"])}</a></li>'
-        for number, story in enumerate(episode['stories'], 1))
-    return (f'<p>{escape(episode["intro"])}</p>'
-            f'<p>{len(episode["stories"])} stories. Tap one for its transcript, why we picked it, and source links:</p>'
-            f'<ul>{links}</ul>'
-            f'<p><a href="{escape(transcript_url, quote=True)}">Full transcript</a> · '
-            f'<a href="{escape(url, quote=True)}">All story details and sources</a></p>')
+    titles = [story['title'] for story in episode['stories']]
 
+    def notes():
+        links = ''.join(
+            f'<li><a href="{escape(url + "#" + str(number), quote=True)}">'
+            f'{number:02d} · {escape(title)}</a></li>'
+            for number, title in enumerate(titles, 1))
+        return (f'<p>{len(titles)} stories. Tap one for its transcript, why we picked it, and source links:</p>'
+                f'<ul>{links}</ul>'
+                f'<p><a href="{escape(transcript_url, quote=True)}">Full transcript</a> · '
+                f'<a href="{escape(url, quote=True)}">All story details and sources</a></p>')
 
-def episode_description(episode, url):
-    """Apple-compatible compact show notes, including the numbered story links."""
-    notes = (notes_header(episode, url) + f'<p>{escape(episode["outro"])}</p>'
-             f'<p>{DISCLOSURE}</p>')
-    if len(notes) > 10000:
-        raise ValueError('Episode description exceeds Apple Podcasts 10,000-character limit')
-    return notes
-
-
-def show_notes(episode, url):
-    """Include useful episode context and primary-source links, never manifests."""
-    parts = [notes_header(episode, url)]
-    for number, story in enumerate(episode['stories'], 1):
-        sources = ' '.join(f'<a href="{escape(https_url(source["url"]), quote=True)}">Source {i}</a>'
-                           for i, source in enumerate(story['sources'], 1))
-        parts.append(f'<h2>{escape(story["title"])}</h2><p>{escape(story["script"])}</p><p>{sources}</p>')
-        interlude = episode.get('interlude')
-        if interlude and number == interlude['after_story']:
-            parts.append(f'<p>{escape(interlude["script"])}</p>')
-    parts.extend([f'<p>{escape(episode["outro"])}</p>',
-                  f'<p>{DISCLOSURE}</p>'])
-    return ''.join(parts)
+    # Count UTF-8 bytes conservatively. Drop optional prose before shortening
+    # unusual titles, and never slice an HTML tag, entity or story URL.
+    body = notes()
+    intro = f'<p>{escape(episode["intro"])}</p>'
+    outro = f'<p>{escape(episode["outro"])}</p>'
+    disclosure = f'<p>{DISCLOSURE}</p>'
+    for text in (intro + body + outro, intro + body, body):
+        if len((text + disclosure).encode('utf-8')) <= MAX_NOTES_BYTES:
+            return text + disclosure
+    for limit in (64, 32, 12):
+        titles = [title if len(title) <= limit else title[:limit].rstrip() + '…' for title in titles]
+        compact = notes() + disclosure
+        if len(compact.encode('utf-8')) <= MAX_NOTES_BYTES:
+            return compact
+    raise ValueError('Shortened episode notes still exceed the YouTube description limit')
 
 
 def build_feed(site, podcast, episodes, chapter_dates):
@@ -166,8 +165,9 @@ def build_feed(site, podcast, episodes, chapter_dates):
         tag(item, 'link', episode_url)
         tag(item, 'guid', 'urn:uuid:' + str(uuid.uuid5(uuid.NAMESPACE_URL, podcast['id'] + '/' + day)), isPermaLink='false')
         tag(item, 'pubDate', format_datetime(published(podcast['publications'][day])))
-        for name, value in (('description', episode_description(episode, episode_url)),
-                            (f'{{{CONTENT}}}encoded', show_notes(episode, episode_url))):
+        # Some directories import content:encoded in preference to description.
+        value = episode_description(episode, episode_url)
+        for name in ('description', f'{{{CONTENT}}}encoded'):
             marker = f'TNP_CDATA_{len(cdata)}_END'
             cdata[marker] = value
             tag(item, name, marker)
