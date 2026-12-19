@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-14",
+  "title": "TNP - 2026-12-14",
+  "intro": "John: Which click actually gets the job done? That's our starting question on Trending Not Peak, Monday, December 14. I'm John, joining our host Liam and Mara. AI helped write this episode, and you're hearing synthetic voices. Explore the stories at trending not peak dot com.",
+  "outro": "Mara: You could use shot-scraper video to record browser demos, PAL C# to verify annotated C# code, or Technomachina to share editable techno tracks. Pick a small task whose result you can recognize. Explore the projects and sources at trending not peak dot com. I'm Mara, with Liam and John. Thanks for listening to Trending Not Peak. John still has access to the tempo control.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-14-panel-v2.mp3",
+    "duration_seconds": 535.187959,
+    "bytes": 8564938,
+    "embedded_chapters": 10,
+    "sha256": "e6bc2d89d1ca6ff311d486dfdb3d7e2202fe5cc59358b04c87e762a2f9891c47"
+  },
+  "stories": [
+    {
+      "title": "Teach a small selector which action makes progress",
+      "script": "Liam: First up, Action Decision Models tackle a browser agent that keeps making reasonable clicks and getting nowhere. Mara, how do you teach it the difference between an available action and a useful one?\nMara: During training, let a teacher see what happens after competing actions. The teacher compares short continuations, then a smaller selector learns those preferences. At decision time, that selector sees the current context and proposed actions without having to run those possible futures.\nJohn: Useful, provided the actor proposes a useful action. Choosing the finest of four wrong buttons still leaves me on the wrong page.\nMara: Yes. Candidate generation remains part of the system. But separating proposal from selection gives agent builders another component to improve. The authors report that a four-million-parameter head matches their four-billion-parameter decoder's web success with about forty percent fewer system floating-point operations.\nLiam: Does the little selector replace the browser agent?\nMara: No. It helps choose among the actor's candidates. I'd compare the same actor with and without selection on a task where backtracking wastes time. Count completed tasks and the entire wait, including proposing those candidates.\nJohn: And give it an unfamiliar website. Otherwise we may have taught it a very economical route around yesterday's furniture.\nMara: Agreed. The paper reports improvements across three web benchmarks. The next useful question is whether those learned preferences survive a different room.",
+      "why_now": "Action Decision Models for Computer Use was submitted December 9, 2026 and highlighted December 13 at 04:28:50-05:00. The discovery post had 249 likes, 10 replies and 11213 views at 2026-12-14T08:00:02.701064+00:00. This is one interest observation, not measured acceleration.",
+      "why_early": "Recent primary research introduces action preferences learned from privileged training-time lookahead. The compact selector's success and approximately 40% reduction in system FLOPs are author-reported in the evaluated web setting. Independent reproduction, implementation availability and transfer to unfamiliar interfaces remain unestablished. Global saturation is unknown within the configured sources.",
+      "watch_next": "Independent comparisons measuring task completion, candidate-generation costs and complete latency on unfamiliar websites.",
+      "id": "story-67e11641a481",
+      "number": 1,
+      "category": "AI agent research",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://www.alphaxiv.org/abs/2612.11711",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/askalphaxiv/status/2132045070593618370",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-13T04:28:50-05:00",
+          "observed_at": "2026-12-14T08:00:02.701064+00:00",
+          "url": "https://www.alphaxiv.org/abs/2612.11711",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 249,
+            "comments": 10,
+            "views": 11213,
+            "url": "https://x.com/askalphaxiv/status/2132045070593618370"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-14T08:00:02.701064+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give a coding agent a repeatable demo storyboard",
+      "script": "Mara: Next, shot-scraper video gives an agent something useful to leave beside its code: a recording of the application doing the requested thing. Simon Willison demonstrates a YAML storyboard that opens a page, waits for text and performs browser actions.\nJohn: Please tell me the recording isn't simply the agent explaining how well everything went.\nMara: It's captured from a browser running through Playwright. His example visits documentation, opens installation instructions and uses search. The storyboard also controls the viewport and visible cursor. A maintainer could use shot-scraper video to record browser demos for a change.\nLiam: Why a storyboard instead of asking someone to record their screen?\nMara: You can inspect and rerun the sequence. Willison designed the command's help to explain the format well enough for an agent to write it. I'd ask a coding assistant to demonstrate one changed interaction, then read the storyboard beside the resulting video.\nJohn: That last part earns its place. A carefully selected route can avoid the broken button immediately next door.\nLiam: Then let the reviewer choose a second route. The useful handoff is a demonstration somebody else can change and repeat.",
+      "why_now": "Simon Willison published his shot-scraper video demonstration December 13, 2026 at 19:51:02-05:00. It had 177 likes, 101 replies and 15821 views at 2026-12-14T08:00:02.701064+00:00. The primary transcript demonstrates storyboard execution and agent-directed authoring. The feature was added during 2026, rather than necessarily released that day.",
+      "why_early": "The fresh contribution is a concrete practitioner demonstration of an agent-writable video storyboard workflow. It establishes an inspectable example, not general agent reliability or proof that recorded applications behave correctly outside the demonstrated path.",
+      "watch_next": "Reproducible storyboards showing how recordings handle changed selectors, delayed content and failed application actions.",
+      "id": "story-5b8cdaa3554b",
+      "number": 2,
+      "category": "Developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://datasette.io/videos/day-13-shot-scraper-video",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/simonw/status/2132277146353860683",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-13T19:51:02-05:00",
+          "observed_at": "2026-12-14T08:00:02.701064+00:00",
+          "url": "https://datasette.io/videos/day-13-shot-scraper-video",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 177,
+            "comments": 101,
+            "views": 15821,
+            "url": "https://x.com/simonw/status/2132277146353860683"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-14T08:00:02.701064+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Reach an air monitor's sensor through its internal bus",
+      "script": "John: Over at the hardware bench, ALPSTUGA ESPHome reaches inside IKEA's air monitor to offer a settable temperature offset and expose its sensor values over Wi-Fi. The adjustment has escaped the settings menu and acquired wires.\nLiam: What does the modification actually add?\nMara: A XIAO ESP32-C3 connects to the SEN63C sensor's I-squared-C bus. ESPHome supplies the software side. For a home-automation tinkerer who wants those readings in a configurable setup, the repository gives a concrete hardware and software path to examine.\nJohn: This is opening and modifying the device. The author reports destroying one monitor along the way. Budget for the learning experience having physical consequences.\nMara: And start with a measurement question. Compare the temperature reading with a reference instrument before choosing an offset, then repeat under similar conditions. Being able to change a number is useful when you know what the change should represent.\nLiam: The broader possibility is giving a finished household device a more accessible interface. Here, the repository lets an electronics hobbyist study exactly where that interface enters.",
+      "why_now": "Show HN introduced the ALPSTUGA ESPHome modification December 12, 2026 at 18:35:46+00:00. It had 126 points and 48 comments at 2026-12-14T08:00:02.701064+00:00. The retrieved repository displayed 53 stars, 2 forks and 47 commits.",
+      "why_early": "A fresh public introduction documents a hardware modification using a XIAO ESP32-C3 on the SEN63C I²C bus, with configurable temperature offset and sensor values exposed over Wi-Fi through ESPHome. Independent replication, measurement accuracy and behavior across device revisions remain unestablished.",
+      "watch_next": "Independent builds checking wiring, simultaneous sensor access and temperature-offset behavior against a reference instrument.",
+      "id": "story-3b4a005225e6",
+      "number": 3,
+      "category": "Hardware tinkering",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/tuct/alpstuga-esphome",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50868134",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-12T18:35:46+00:00",
+          "observed_at": "2026-12-14T08:00:02.701064+00:00",
+          "url": "https://github.com/tuct/alpstuga-esphome",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 126,
+            "comments": 48,
+            "url": "https://news.ycombinator.com/item?id=50868134"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-14T08:00:02.701064+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Explore an open macOS application firewall",
+      "script": "Liam: Back on the Mac, Egron is a newly introduced open-source application firewall and network monitor. Its purpose is to show connections and let you decide which ones proceed. John, where would you begin?\nJohn: With an application whose connection I deliberately initiate. If I can't connect the row on the screen to the action I just took, a larger dashboard won't improve my understanding.\nMara: That's a useful exercise for a developer studying desktop network controls. Make one known request, inspect its attribution, then test an allow and a deny decision. Egron's source also gives a Swift developer somewhere to examine how the interface connects to the filtering implementation.\nJohn: I'd welcome a readable explanation of that path. A firewall's most interesting feature is whether the decision reaches the connection.",
+      "why_now": "Show HN introduced Egron December 12, 2026 at 14:06:24+00:00. It had 98 points and 37 comments at 2026-12-14T08:00:02.701064+00:00. The retrieved AGPL-3.0 repository displayed 262 stars, 10 forks and 120 commits.",
+      "why_early": "The fresh public introduction provides an open-source macOS application firewall and network monitor. The available excerpt establishes the project's purpose and inspectable implementation, without independent validation of connection attribution, filtering completeness or operational reliability.",
+      "watch_next": "Independent macOS trials documenting connection attribution and whether configured allow and deny decisions behave as expected.",
+      "id": "story-26b4f06e8dfc",
+      "number": 4,
+      "category": "Security tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/Azzurriii/egron",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50865651",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-12T14:06:24+00:00",
+          "observed_at": "2026-12-14T08:00:02.701064+00:00",
+          "url": "https://github.com/Azzurriii/egron",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 98,
+            "comments": 37,
+            "url": "https://news.ycombinator.com/item?id=50865651"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-14T08:00:02.701064+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Add checked contracts to ordinary C#",
+      "script": "Mara: Turning to correctness, PAL C# lets you keep ordinary C# and add specifications beside it. The new verifier checks those contracts using F-star and Pulse. A library developer can explore PAL C# to verify annotated C# code.\nLiam: Give me a promise it can check.\nMara: The introduction uses multiplication by repeated addition. Preconditions say the inputs are nonnegative and the product fits in an integer. A postcondition says the returned value is their product. Loop invariants connect each intermediate total to the number of additions, and a decreasing quantity establishes termination.\nJohn: That sounds like more work than writing the multiplication. Where does the bargain improve?\nMara: When the implementation is complicated enough that preserving a promise becomes difficult. The project already has examples involving arrays, mutable structures and a small web application's transactional core. I'd take one bounded utility function, write its contract, then ask a coding assistant to change the implementation while retaining the checked property.\nJohn: And if the contract forgot something important, the assistant gets a certificate for forgetting it consistently.\nMara: Yes. Read the contract before admiring the proof. This supports a growing fragment of C#, so begin with a documented example. The Advent lessons build toward a verified SAT solver that solves a Sudoku. That's a rather good reason to spend an evening understanding an invariant.",
+      "why_now": "Nik Swamy introduced PAL C# on the RiSE MSR Blog December 12, 2026, alongside twelve days of Advent of pal-cs lessons and puzzles. Its Lobsters posting at 17:11:01.289-06:00 had 6 points and no comments at 2026-12-14T08:00:02.701064+00:00.",
+      "why_early": "The newly introduced open-source verifier supports a growing fragment of C#, using F* and Pulse. The authors explicitly exclude arbitrary C# application verification. Examples include array algorithms, mutable data structures and a small application's transactional core; independent coverage and integration experience remain open.",
+      "watch_next": "External examples tracing ordinary C# code, its contracts and verifier results, including unsupported constructs and specification mistakes.",
+      "id": "story-4683a78e6282",
+      "number": 5,
+      "category": "Software verification",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://risemsr.github.io/blog/2026-12-12-palcs",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/qaesxs/proof_annotation_language_for_c",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-12T17:11:01.289-06:00",
+          "observed_at": "2026-12-14T08:00:02.701064+00:00",
+          "url": "https://risemsr.github.io/blog/2026-12-12-palcs",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 6,
+            "comments": 0,
+            "url": "https://lobste.rs/s/qaesxs/proof_annotation_language_for_c"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-14T08:00:02.701064+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Study a real-time ocean film in browser code",
+      "script": "Liam: For a change of scenery, Open Water follows a humpback whale from a breach toward a reef and a sunken galleon. Its creator describes a hundred-and-one-second film rendered in real time with WebGPU.\nMara: A browser-graphics learner gets a whole scene to explore, with source files for waves, marine life, lighting effects and the journey itself. I'd choose one effect and trace how it changes as the camera moves. That's a manageable way into an ambitious visual project.\nJohn: Start with one effect, please. Rebuilding the entire ocean before lunch sounds like a scheduling error.\nMara: One patch of water would do. Then alter a parameter and watch its effect across the sequence. The interesting possibility for a creative programmer is telling a short visual story with a running browser program.\nLiam: Check how it runs on your machine, then follow the source behind the moment that caught your eye.",
+      "why_now": "Ivan Fioravanti announced Open Water December 13, 2026 at 15:28:25-05:00. The post had 123 likes, 11 replies and 6006 views at 2026-12-14T08:00:02.701064+00:00. The retrieved repository displayed 21 stars, 4 forks and 5 commits.",
+      "why_early": "The newly announced project offers a concrete 101-second real-time WebGPU film and inspectable browser source. Independent frame-rate, device compatibility and development-process evaluations are unestablished. The creator's informal model comparison is not treated as a controlled benchmark.",
+      "watch_next": "Independent runs reporting browser and GPU compatibility, plus small adaptations showing how individual visual systems fit into the sequence.",
+      "id": "story-50c9a86d7037",
+      "number": 6,
+      "category": "Creative programming",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/ivanfioravanti/open-water-webgpu",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/ivanfioravanti/status/2132211056885788833",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-13T15:28:25-05:00",
+          "observed_at": "2026-12-14T08:00:02.701064+00:00",
+          "url": "https://github.com/ivanfioravanti/open-water-webgpu",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 123,
+            "comments": 11,
+            "views": 6006,
+            "url": "https://x.com/ivanfioravanti/status/2132211056885788833"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-14T08:00:02.701064+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Send a techno groove as an editable link",
+      "script": "John: And finally, Technomachina is a browser techno generator with an undo button. A sensible provision for anyone allowing me near a musical instrument.\nMara: Randomize builds a new track while keeping the tempo and beat running. You can adjust accents, percussion counter-rhythms and effects. The tempo range is a hundred twenty-eight to a hundred forty-eight beats per minute.\nLiam: What's the useful little design idea hiding in the dance floor?\nMara: Copy link stores the sound and pattern in a URL. A music tinkerer can use Technomachina to share editable techno tracks. Someone receiving the link can play it and change it, so the thing you send carries controls as well as a result.\nJohn: I'd send one groove to two people and ask each to change just one control. Then compare what they heard worth changing.\nLiam: That's also a compact experiment for an interface designer: can another person recognize the starting state and make an intentional variation?\nJohn: Mine will be intentional. Whether anybody dances is a separate evaluation.",
+      "why_now": "Show HN introduced Technomachina December 13, 2026 at 14:55:38+00:00. It had 13 points and 3 comments at 2026-12-14T08:00:02.701064+00:00. The primary application documents live randomization, undo and sound-and-pattern sharing through URLs.",
+      "why_early": "A fresh public introduction provides a browser techno generator with concrete performance and sharing controls. Cross-browser sound consistency, reproducibility of shared state and musical usefulness remain untested independently. No AI-generation mechanism is established or claimed here.",
+      "watch_next": "Two-browser trials checking whether shared links preserve the intended sound and pattern while allowing independent edits.",
+      "id": "story-5f61980b0184",
+      "number": 7,
+      "category": "Offbeat browser music",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://technomachina.surge.sh",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50877124",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-13T14:55:38+00:00",
+          "observed_at": "2026-12-14T08:00:02.701064+00:00",
+          "url": "https://technomachina.surge.sh",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 13,
+            "comments": 3,
+            "url": "https://news.ycombinator.com/item?id=50877124"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-14T08:00:02.701064+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 3,
+    "title": "Thanks to Intelligrit",
+    "script": "Liam: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. We'll return to the controls in a moment. Visit intelligrit dot com to explore."
+  }
+}

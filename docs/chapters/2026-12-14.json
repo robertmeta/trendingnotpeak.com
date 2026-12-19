@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 21.935,
+      "title": "Teach a small selector which action makes progress"
+    },
+    {
+      "startTime": 111.992,
+      "title": "Give a coding agent a repeatable demo storyboard"
+    },
+    {
+      "startTime": 180.224,
+      "title": "Reach an air monitor's sensor through its internal bus"
+    },
+    {
+      "startTime": 253.452,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 263.528,
+      "title": "Explore an open macOS application firewall"
+    },
+    {
+      "startTime": 313.122,
+      "title": "Add checked contracts to ordinary C#"
+    },
+    {
+      "startTime": 396.121,
+      "title": "Study a real-time ocean film in browser code"
+    },
+    {
+      "startTime": 447.685,
+      "title": "Send a techno groove as an editable link"
+    },
+    {
+      "startTime": 509.738,
+      "title": "Closing"
+    }
+  ]
+}

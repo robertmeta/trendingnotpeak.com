@@ -18,6 +18,10 @@
 - [2026-12-15 transcript](https://trendingnotpeak.com/transcripts/2026-12-15.txt): Full spoken script.
 - [2026-12-15 story data](https://trendingnotpeak.com/data/2026-12-15.json): Structured public records and dated signal snapshots.
 - [2026-12-15 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-15-panel-v2.mp3): Download the MP3.
+- [December 14, 2026 edition](https://trendingnotpeak.com/2026/12/14/): Stories, selection reasons and source links.
+- [2026-12-14 transcript](https://trendingnotpeak.com/transcripts/2026-12-14.txt): Full spoken script.
+- [2026-12-14 story data](https://trendingnotpeak.com/data/2026-12-14.json): Structured public records and dated signal snapshots.
+- [2026-12-14 audio](https://trendingnotpeak.com/audio/trending-not-peak-2026-12-14-panel-v2.mp3): Download the MP3.
 - [December 13, 2026 edition](https://trendingnotpeak.com/2026/12/13/): Stories, selection reasons and source links.
 - [2026-12-13 transcript](https://trendingnotpeak.com/transcripts/2026-12-13.txt): Full spoken script.
 - [2026-12-13 story data](https://trendingnotpeak.com/data/2026-12-13.json): Structured public records and dated signal snapshots.

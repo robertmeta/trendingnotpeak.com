@@ -1,0 +1,74 @@
+TNP - 2026-12-14
+
+John: Which click actually gets the job done? That's our starting question on Trending Not Peak, Monday, December 14. I'm John, joining our host Liam and Mara. AI helped write this episode, and you're hearing synthetic voices. Explore the stories at trending not peak dot com.
+
+Teach a small selector which action makes progress
+
+Liam: First up, Action Decision Models tackle a browser agent that keeps making reasonable clicks and getting nowhere. Mara, how do you teach it the difference between an available action and a useful one?
+Mara: During training, let a teacher see what happens after competing actions. The teacher compares short continuations, then a smaller selector learns those preferences. At decision time, that selector sees the current context and proposed actions without having to run those possible futures.
+John: Useful, provided the actor proposes a useful action. Choosing the finest of four wrong buttons still leaves me on the wrong page.
+Mara: Yes. Candidate generation remains part of the system. But separating proposal from selection gives agent builders another component to improve. The authors report that a four-million-parameter head matches their four-billion-parameter decoder's web success with about forty percent fewer system floating-point operations.
+Liam: Does the little selector replace the browser agent?
+Mara: No. It helps choose among the actor's candidates. I'd compare the same actor with and without selection on a task where backtracking wastes time. Count completed tasks and the entire wait, including proposing those candidates.
+John: And give it an unfamiliar website. Otherwise we may have taught it a very economical route around yesterday's furniture.
+Mara: Agreed. The paper reports improvements across three web benchmarks. The next useful question is whether those learned preferences survive a different room.
+
+Give a coding agent a repeatable demo storyboard
+
+Mara: Next, shot-scraper video gives an agent something useful to leave beside its code: a recording of the application doing the requested thing. Simon Willison demonstrates a YAML storyboard that opens a page, waits for text and performs browser actions.
+John: Please tell me the recording isn't simply the agent explaining how well everything went.
+Mara: It's captured from a browser running through Playwright. His example visits documentation, opens installation instructions and uses search. The storyboard also controls the viewport and visible cursor. A maintainer could use shot-scraper video to record browser demos for a change.
+Liam: Why a storyboard instead of asking someone to record their screen?
+Mara: You can inspect and rerun the sequence. Willison designed the command's help to explain the format well enough for an agent to write it. I'd ask a coding assistant to demonstrate one changed interaction, then read the storyboard beside the resulting video.
+John: That last part earns its place. A carefully selected route can avoid the broken button immediately next door.
+Liam: Then let the reviewer choose a second route. The useful handoff is a demonstration somebody else can change and repeat.
+
+Reach an air monitor's sensor through its internal bus
+
+John: Over at the hardware bench, ALPSTUGA ESPHome reaches inside IKEA's air monitor to offer a settable temperature offset and expose its sensor values over Wi-Fi. The adjustment has escaped the settings menu and acquired wires.
+Liam: What does the modification actually add?
+Mara: A XIAO ESP32-C3 connects to the SEN63C sensor's I-squared-C bus. ESPHome supplies the software side. For a home-automation tinkerer who wants those readings in a configurable setup, the repository gives a concrete hardware and software path to examine.
+John: This is opening and modifying the device. The author reports destroying one monitor along the way. Budget for the learning experience having physical consequences.
+Mara: And start with a measurement question. Compare the temperature reading with a reference instrument before choosing an offset, then repeat under similar conditions. Being able to change a number is useful when you know what the change should represent.
+Liam: The broader possibility is giving a finished household device a more accessible interface. Here, the repository lets an electronics hobbyist study exactly where that interface enters.
+
+Thanks to Intelligrit
+
+Liam: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. We'll return to the controls in a moment. Visit intelligrit dot com to explore.
+
+Explore an open macOS application firewall
+
+Liam: Back on the Mac, Egron is a newly introduced open-source application firewall and network monitor. Its purpose is to show connections and let you decide which ones proceed. John, where would you begin?
+John: With an application whose connection I deliberately initiate. If I can't connect the row on the screen to the action I just took, a larger dashboard won't improve my understanding.
+Mara: That's a useful exercise for a developer studying desktop network controls. Make one known request, inspect its attribution, then test an allow and a deny decision. Egron's source also gives a Swift developer somewhere to examine how the interface connects to the filtering implementation.
+John: I'd welcome a readable explanation of that path. A firewall's most interesting feature is whether the decision reaches the connection.
+
+Add checked contracts to ordinary C#
+
+Mara: Turning to correctness, PAL C# lets you keep ordinary C# and add specifications beside it. The new verifier checks those contracts using F-star and Pulse. A library developer can explore PAL C# to verify annotated C# code.
+Liam: Give me a promise it can check.
+Mara: The introduction uses multiplication by repeated addition. Preconditions say the inputs are nonnegative and the product fits in an integer. A postcondition says the returned value is their product. Loop invariants connect each intermediate total to the number of additions, and a decreasing quantity establishes termination.
+John: That sounds like more work than writing the multiplication. Where does the bargain improve?
+Mara: When the implementation is complicated enough that preserving a promise becomes difficult. The project already has examples involving arrays, mutable structures and a small web application's transactional core. I'd take one bounded utility function, write its contract, then ask a coding assistant to change the implementation while retaining the checked property.
+John: And if the contract forgot something important, the assistant gets a certificate for forgetting it consistently.
+Mara: Yes. Read the contract before admiring the proof. This supports a growing fragment of C#, so begin with a documented example. The Advent lessons build toward a verified SAT solver that solves a Sudoku. That's a rather good reason to spend an evening understanding an invariant.
+
+Study a real-time ocean film in browser code
+
+Liam: For a change of scenery, Open Water follows a humpback whale from a breach toward a reef and a sunken galleon. Its creator describes a hundred-and-one-second film rendered in real time with WebGPU.
+Mara: A browser-graphics learner gets a whole scene to explore, with source files for waves, marine life, lighting effects and the journey itself. I'd choose one effect and trace how it changes as the camera moves. That's a manageable way into an ambitious visual project.
+John: Start with one effect, please. Rebuilding the entire ocean before lunch sounds like a scheduling error.
+Mara: One patch of water would do. Then alter a parameter and watch its effect across the sequence. The interesting possibility for a creative programmer is telling a short visual story with a running browser program.
+Liam: Check how it runs on your machine, then follow the source behind the moment that caught your eye.
+
+Send a techno groove as an editable link
+
+John: And finally, Technomachina is a browser techno generator with an undo button. A sensible provision for anyone allowing me near a musical instrument.
+Mara: Randomize builds a new track while keeping the tempo and beat running. You can adjust accents, percussion counter-rhythms and effects. The tempo range is a hundred twenty-eight to a hundred forty-eight beats per minute.
+Liam: What's the useful little design idea hiding in the dance floor?
+Mara: Copy link stores the sound and pattern in a URL. A music tinkerer can use Technomachina to share editable techno tracks. Someone receiving the link can play it and change it, so the thing you send carries controls as well as a result.
+John: I'd send one groove to two people and ask each to change just one control. Then compare what they heard worth changing.
+Liam: That's also a compact experiment for an interface designer: can another person recognize the starting state and make an intentional variation?
+John: Mine will be intentional. Whether anybody dances is a separate evaluation.
+
+Mara: You could use shot-scraper video to record browser demos, PAL C# to verify annotated C# code, or Technomachina to share editable techno tracks. Pick a small task whose result you can recognize. Explore the projects and sources at trending not peak dot com. I'm Mara, with Liam and John. Thanks for listening to Trending Not Peak. John still has access to the tempo control.
