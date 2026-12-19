@@ -1,0 +1,89 @@
+TNP - 2026-12-18
+
+Mara: A model that can point needs software that understands its pointing. I'm Mara, with our host Liam and John. This is Trending Not Peak for Friday, December 18. AI helped write today's episode; our voices are synthetic. Explore the stories at trending not peak dot com.
+
+Adapt a vision model that returns points and masks
+
+Mara: First up, Molmo 3 can identify an image region through dedicated pointing and segmentation heads. Ai2 has now released fine-tuning code for its four-billion- and eight-billion-parameter models. Someone building an image inspection tool could use Molmo 3 to adapt visual grounding to their own examples.
+Liam: Why care how the model points, if the application eventually gets a location?
+Mara: Many vision-language models spell coordinates out as text. Molmo 3 uses attention-based heads to produce points and masks. That changes what the serving software must carry through the system. Christopher Clark's new engineering account explains bringing those components into vLLM, whose usual pipeline wasn't designed for them.
+John: So adapting the model is only half the afternoon. Your server must understand the answer without turning it into a creative writing exercise.
+Mara: Exactly. Tomorrow I'd choose one recurring visual task, perhaps locating a particular component in equipment photographs. Fine-tune on examples, then hold back different viewpoints. Check the predicted region in the application that will actually display it.
+John: Include photographs where the component is absent. Otherwise we've built a very determined pointer.
+Mara: Yes. My bet is that a narrow, inspectable task makes adaptation useful. We'd need held-out results before calling it an improvement.
+Liam: And the serving write-up gives model-tool builders another experiment: trace one point or mask from the model head all the way to the interface.
+
+Test a new route to post-quantum web certificates
+
+Liam: Turning to web infrastructure, Magnolia is a new certification authority being built by Geomys. It plans to issue free Merkle Tree Certificates through ACME, the protocol that automates certificate requests and renewals.
+John: Certificate renewal is one of the few chores I enthusiastically delegate. What changes here?
+Mara: Post-quantum signatures and public keys are larger. Merkle Tree Certificates aim to make that transition practical for web authentication. Magnolia's announcement compares a traditional ML-DSA-forty-four certificate chain with transparency at about thirteen point three kilobytes against an equivalent MTC as small as twenty-three hundred bytes.
+Liam: Who can do something with it today?
+Mara: Developers of ACME clients and TLS stacks. Experimental services are available, and the project says its certificates can be tried with Chrome Canary. I'd exercise certificate issuance and renewal in a disposable setup, then inspect what the browser accepts.
+John: Website operators are still waiting for their turn. There's no committed general-availability date.
+Liam: For those operators, the immediate preparation is knowing how to update the ACME client and TLS server. For implementers, there's already another endpoint against which to test the emerging certificate machinery.
+
+Learn small repairs inside an agent's control loop
+
+Mara: Inside the agent loop, AnchorOpt studies recurring mistakes at specific decision points: invoking a tool, changing persistent state or recovering from an error. It searches for small controllers at those points while keeping the overall loop fixed.
+John: A collection of little repairs can eventually become the machine nobody understands. How does it stop each repair from breaking the next one?
+Mara: It installs accepted controllers one at a time, looks again at the failures that remain, and judges candidates by downstream task value. The search uses signals actually available at that runtime boundary. If it stalls, it can expand the signals the controller observes.
+Liam: Does fixing the local decision count, or must the whole task improve?
+Mara: The whole task is the judge. That's the useful design choice. The authors report improvements across host models and environments, and additional gains when combining local optimization with GEPA prompt optimization.
+John: I'd still want tomorrow's task in the examination. A controller can become exquisitely familiar with yesterday's mistake.
+Mara: Agreed. An agent researcher could begin with one repeated recovery failure, learn a bounded intervention, then evaluate it on held-out tasks. Count the optimization cost too. I'm interested in whether one understandable controller can replace a growing pile of handwritten exceptions.
+
+Explore a compressor built for fast decoding
+
+John: Closer to the bytes, Kitten Red is a new C-ninety-nine lossless compression library. It aims for compression near zlib level nine with decoding near LZ4. A kitten with unusually specific performance ambitions.
+Mara: Its byte-aligned format is designed to work well with SIMD instructions, which process several values together. On the Silesia corpus, the project reports level-nine output about one point five percent smaller than zlib level nine, decoding at five point one gigabytes per second.
+Liam: Where would that combination matter?
+Mara: An application that writes compressed assets once and reads them repeatedly. A storage or game-tool developer could compare their own asset bundle, checking exact round trips before timing repeated reads. The implementation is x86-only, so the target machine matters.
+John: Bring the awkward files too. The project says results vary by data type. I'd like to know whether my particular bundle benefits before giving it a new permanent format.
+
+Thanks to Intelligrit
+
+John: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. More tools and experiments ahead. Take a moment to explore intelligrit dot com.
+
+Change robot training data one variable at a time
+
+Mara: Back at the robot table, ToyBlocks version two makes alphabet blocks into a controlled research environment. Ai2's release includes more than a million successful demonstrations, generated without teleoperation, and roughly eighty-four hundred hours of robot execution.
+John: What can we learn from another large pile of demonstrations?
+Mara: Here we can change what goes into the pile. The simulator knows block identities, poses and visible faces. Tasks use explicit predicates, and the same predicates accept demonstrations and score policies. A researcher can vary the training data while keeping the model and evaluation fixed.
+Liam: Give me a question that arrangement helps answer.
+Mara: Whether seeing more camera poses helps a policy handle a held-out viewpoint. Or whether it needs more examples of flipping a block to reveal a hidden letter. The release integrates reinforcement-learned skills with planning, including episodes that chain up to twenty-four skills.
+John: I'd take the camera question first. A successful simulated stack still has to meet an actual gripper.
+Mara: Yes. The simulated glyph blocks copy the wooden blocks in the physical setup, which gives researchers a concrete comparison to attempt. I'd establish the effect in simulation, then check whether that same data change helps on the real table.
+
+Follow a review diagram into the actual diff
+
+Liam: At the review desk, Whiteboard turns a pull request into an interactive walkthrough. Start with a video or architecture diagram, then click into the code underneath. Can that help someone understand a change before the diff overwhelms them?
+Mara: A reviewer could use Whiteboard to review linked code changes. Agents can submit traces and evidence alongside the code through its CLI or MCP interface. The product requires diagrams to link to code and claims about requirements or decisions to link to their sources.
+John: A diagram can accurately describe the pleasant half of a change. What happens to the half the author forgot?
+Mara: The links make the explanation inspectable; they don't establish completeness. I'd take a familiar pull request with a consequential error path and see whether a reviewer can find it from the board. Then compare with the underlying diff.
+Liam: Could the reviewer change the route through that explanation?
+Mara: They can comment on a diagram, page or code line, and inspect agent traces behind the request. I'd ask a question the walkthrough didn't anticipate and follow its answer into the implementation.
+John: That could earn its screen space. I want a map that helps me investigate, especially when I decide to leave the guided tour.
+
+Search an Android library by meaning
+
+Mara: Moving onto the phone, Media Search is an Android app that builds a semantic index of local photos, videos, audio and documents. It uses EmbeddingGemma two, with processing described as entirely on-device.
+John: Meaning I can remember what something contains without remembering what I called it. That matches my filing system rather well.
+Mara: That's the opportunity. Someone with a scattered phone library could use Media Search to search local media by text, voice or a similar photo or document. It also offers camera input to find matching material.
+Liam: How would you check whether semantic search helps?
+Mara: Choose a small library where you know the contents. Search for an object or idea without using its filename, and inspect the results. Then include two visually similar items with different meanings. I'd measure initial indexing separately from the wait for a search.
+John: And check the phone after indexing. A private search tool still has to fit the battery and memory budget.
+Liam: For Android developers, the Apache-licensed source offers another starting point: follow how an on-device embedding model becomes a search interaction someone can actually use.
+
+Find out whether Welsh mountains fit in an Arizona canyon
+
+John: And finally, UK mountains in the Grand Canyon addresses a geographical storage problem: could the Brecon Beacons fit inside it? Simon Willison has built an interactive way to investigate. Apparently moving house wasn't sufficiently complicated.
+Mara: You can move and rotate terrain, inspect a cross-section, walk through the scene and compare ten UK ranges. There's even an upside-down option. The tool tests whether the range stays below a selected rim height without intersecting canyon rock.
+Liam: What does fitting mean when we're moving a whole landscape?
+Mara: Each model has a flat cut below its lowest sampled point. Only the terrain above that cut moves. Touching is allowed, and a gap underneath is allowed. Balance and stability are left aside.
+John: Good. I'd hate to approve an unstable mountain installation.
+Liam: A geography teacher or browser-graphics learner could use this to turn a scale question into something testable. Predict a fit, inspect the section, then change the orientation.
+Mara: And read the method when a placement barely clears. The tool flags that small gaps may be within terrain uncertainty. You can also switch from true scale to exaggerated relief and see how the display changes your intuition.
+John: Start upright. We can discuss turning Wales over once everyone's understood the cross-section.
+
+Liam: Molmo 3 to adapt visual grounding. Whiteboard to review linked code changes. Media Search to search local media. Each gives you a concrete starting point for an experiment. Explore today's projects and sources at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. We'll leave the mountains where they are.

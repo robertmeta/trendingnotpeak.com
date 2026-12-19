@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 19.493,
+      "title": "Adapt a vision model that returns points and masks"
+    },
+    {
+      "startTime": 106.145,
+      "title": "Test a new route to post-quantum web certificates"
+    },
+    {
+      "startTime": 180.349,
+      "title": "Learn small repairs inside an agent's control loop"
+    },
+    {
+      "startTime": 260.573,
+      "title": "Explore a compressor built for fast decoding"
+    },
+    {
+      "startTime": 323.75,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 335.597,
+      "title": "Change robot training data one variable at a time"
+    },
+    {
+      "startTime": 411.153,
+      "title": "Follow a review diagram into the actual diff"
+    },
+    {
+      "startTime": 483.418,
+      "title": "Search an Android library by meaning"
+    },
+    {
+      "startTime": 550.872,
+      "title": "Find out whether Welsh mountains fit in an Arizona canyon"
+    },
+    {
+      "startTime": 632.083,
+      "title": "Closing"
+    }
+  ]
+}

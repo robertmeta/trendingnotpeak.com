@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-18",
+  "title": "TNP - 2026-12-18",
+  "intro": "Mara: A model that can point needs software that understands its pointing. I'm Mara, with our host Liam and John. This is Trending Not Peak for Friday, December 18. AI helped write today's episode; our voices are synthetic. Explore the stories at trending not peak dot com.",
+  "outro": "Liam: Molmo 3 to adapt visual grounding. Whiteboard to review linked code changes. Media Search to search local media. Each gives you a concrete starting point for an experiment. Explore today's projects and sources at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. We'll leave the mountains where they are.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-18-panel-v2.mp3",
+    "duration_seconds": 654.492109,
+    "bytes": 10473871,
+    "embedded_chapters": 11,
+    "sha256": "205372e73ac415c60265b1941e5eca0474a8b372b201223e94da1026bd97f2b3"
+  },
+  "stories": [
+    {
+      "title": "Adapt a vision model that returns points and masks",
+      "script": "Mara: First up, Molmo 3 can identify an image region through dedicated pointing and segmentation heads. Ai2 has now released fine-tuning code for its four-billion- and eight-billion-parameter models. Someone building an image inspection tool could use Molmo 3 to adapt visual grounding to their own examples.\nLiam: Why care how the model points, if the application eventually gets a location?\nMara: Many vision-language models spell coordinates out as text. Molmo 3 uses attention-based heads to produce points and masks. That changes what the serving software must carry through the system. Christopher Clark's new engineering account explains bringing those components into vLLM, whose usual pipeline wasn't designed for them.\nJohn: So adapting the model is only half the afternoon. Your server must understand the answer without turning it into a creative writing exercise.\nMara: Exactly. Tomorrow I'd choose one recurring visual task, perhaps locating a particular component in equipment photographs. Fine-tune on examples, then hold back different viewpoints. Check the predicted region in the application that will actually display it.\nJohn: Include photographs where the component is absent. Otherwise we've built a very determined pointer.\nMara: Yes. My bet is that a narrow, inspectable task makes adaptation useful. We'd need held-out results before calling it an improvement.\nLiam: And the serving write-up gives model-tool builders another experiment: trace one point or mask from the model head all the way to the interface.",
+      "why_now": "Ai2 announced Molmo 3 fine-tuning code December 17, 2026 at 14:08:25-05:00. At 2026-12-18T08:00:05.941224+00:00, that post had 115 likes, 6 replies and 4343 views. A related vLLM engineering post announced at 14:27:18-05:00 had 88 likes, 7 replies and 3821 views. The repository excerpt displayed 115 stars and 7 forks. These are single interest observations, not measured acceleration.",
+      "why_early": "The concrete additions are released fine-tuning code for the 4B and 8B models and a technical account of integrating their specialized pointing and segmentation heads into vLLM. Molmo 3 itself was released weeks earlier. The repository supports specified existing datasets; the full dataset release is still pending. Independent adaptation quality, training requirements and serving reliability remain unestablished. Global saturation is unknown within the configured sources.",
+      "watch_next": "External fine-tuning examples measuring held-out pointing and segmentation quality, alongside serving tests that preserve structured outputs.",
+      "id": "story-34991e0aa722",
+      "number": 1,
+      "category": "Open multimodal AI",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://github.com/allenai/molmo3",
+          "kind": "source"
+        },
+        {
+          "url": "https://allenai.org/blog/molmo3-vllm",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/allen_ai/status/2133640478297845912",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/allen_ai/status/2133645230477869121",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-17T14:08:25-05:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://github.com/allenai/molmo3",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 115,
+            "comments": 6,
+            "views": 4343,
+            "url": "https://x.com/allen_ai/status/2133640478297845912"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-18T08:00:05.941224+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        },
+        {
+          "kind": "x",
+          "published_at": "2026-12-17T14:27:18-05:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://allenai.org/blog/molmo3-vllm",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 88,
+            "comments": 7,
+            "views": 3821,
+            "url": "https://x.com/allen_ai/status/2133645230477869121"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-18T08:00:05.941224+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Test a new route to post-quantum web certificates",
+      "script": "Liam: Turning to web infrastructure, Magnolia is a new certification authority being built by Geomys. It plans to issue free Merkle Tree Certificates through ACME, the protocol that automates certificate requests and renewals.\nJohn: Certificate renewal is one of the few chores I enthusiastically delegate. What changes here?\nMara: Post-quantum signatures and public keys are larger. Merkle Tree Certificates aim to make that transition practical for web authentication. Magnolia's announcement compares a traditional ML-DSA-forty-four certificate chain with transparency at about thirteen point three kilobytes against an equivalent MTC as small as twenty-three hundred bytes.\nLiam: Who can do something with it today?\nMara: Developers of ACME clients and TLS stacks. Experimental services are available, and the project says its certificates can be tried with Chrome Canary. I'd exercise certificate issuance and renewal in a disposable setup, then inspect what the browser accepts.\nJohn: Website operators are still waiting for their turn. There's no committed general-availability date.\nLiam: For those operators, the immediate preparation is knowing how to update the ACME client and TLS server. For implementers, there's already another endpoint against which to test the emerging certificate machinery.",
+      "why_now": "Geomys announced Magnolia December 17, 2026. Its Lobsters submission appeared at 14:21:14.363-06:00 and had 122 points and 11 comments at 2026-12-18T08:00:05.941224+00:00. This is one observation of early interest.",
+      "why_early": "Magnolia offers experimental services for ACME-client and TLS-stack developers, with certificates testable in Chrome Canary. General website-operator availability is forthcoming without a committed date. Certificate-size comparisons and rollout expectations are project claims; broad interoperability and operational experience remain open.",
+      "watch_next": "ACME-client interoperability reports and a documented general rollout, including certificate handling across browser and server implementations.",
+      "id": "story-5b36d5beb01f",
+      "number": 2,
+      "category": "Internet protocols",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://blog.magnolia-ca.eu/hello",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-17T14:21:14.363-06:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://blog.magnolia-ca.eu/hello",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 122,
+            "comments": 11,
+            "url": "https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-18T08:00:05.941224+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Learn small repairs inside an agent's control loop",
+      "script": "Mara: Inside the agent loop, AnchorOpt studies recurring mistakes at specific decision points: invoking a tool, changing persistent state or recovering from an error. It searches for small controllers at those points while keeping the overall loop fixed.\nJohn: A collection of little repairs can eventually become the machine nobody understands. How does it stop each repair from breaking the next one?\nMara: It installs accepted controllers one at a time, looks again at the failures that remain, and judges candidates by downstream task value. The search uses signals actually available at that runtime boundary. If it stalls, it can expand the signals the controller observes.\nLiam: Does fixing the local decision count, or must the whole task improve?\nMara: The whole task is the judge. That's the useful design choice. The authors report improvements across host models and environments, and additional gains when combining local optimization with GEPA prompt optimization.\nJohn: I'd still want tomorrow's task in the examination. A controller can become exquisitely familiar with yesterday's mistake.\nMara: Agreed. An agent researcher could begin with one repeated recovery failure, learn a bounded intervention, then evaluate it on held-out tasks. Count the optimization cost too. I'm interested in whether one understandable controller can replace a growing pile of handwritten exceptions.",
+      "why_now": "AnchorOpt was submitted December 15, 2026 at 18:36:47 UTC. Its December 16 discovery post at 11:01:15-05:00 had 138 likes, 43 replies and 13438 views at 2026-12-18T08:00:05.941224+00:00. This is a single interest observation.",
+      "why_early": "Recent primary research introduces sequentially learned local controllers within a fixed agent loop, evaluated on BFCL Agent Memory and AppWorld. Improvements and compatibility with GEPA are author-reported. Independent reproduction, implementation availability and benefits on production workloads remain unestablished.",
+      "watch_next": "Reproductions reporting downstream success, optimization expense and whether accepted controllers remain useful after tasks or host models change.",
+      "id": "story-dc9d191fb7f2",
+      "number": 3,
+      "category": "AI systems research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.25069",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/omarsar0/status/2133230986125332589",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-16T11:01:15-05:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://arxiv.org/abs/2612.25069",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 138,
+            "comments": 43,
+            "views": 13438,
+            "url": "https://x.com/omarsar0/status/2133230986125332589"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-18T08:00:05.941224+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Explore a compressor built for fast decoding",
+      "script": "John: Closer to the bytes, Kitten Red is a new C-ninety-nine lossless compression library. It aims for compression near zlib level nine with decoding near LZ4. A kitten with unusually specific performance ambitions.\nMara: Its byte-aligned format is designed to work well with SIMD instructions, which process several values together. On the Silesia corpus, the project reports level-nine output about one point five percent smaller than zlib level nine, decoding at five point one gigabytes per second.\nLiam: Where would that combination matter?\nMara: An application that writes compressed assets once and reads them repeatedly. A storage or game-tool developer could compare their own asset bundle, checking exact round trips before timing repeated reads. The implementation is x86-only, so the target machine matters.\nJohn: Bring the awkward files too. The project says results vary by data type. I'd like to know whether my particular bundle benefits before giving it a new permanent format.",
+      "why_now": "Show HN introduced Kitten Red December 17, 2026 at 22:46:15+00:00. It had 66 points and 20 comments at 2026-12-18T08:00:05.941224+00:00. The repository excerpt displayed 29 stars, 2 forks and 2 commits. These are interest observations, not adoption measurements.",
+      "why_early": "A fresh public introduction provides a C99 lossless compression library and a documented byte-aligned format. Compression and throughput comparisons are project-reported on specified data, including the Silesia corpus. The implementation is x86-only; independent correctness, portability and workload results remain open.",
+      "watch_next": "Independent round-trip checks and matched-hardware benchmarks covering representative data, encoding cost and decoding throughput.",
+      "id": "story-47f45443e0e4",
+      "number": 4,
+      "category": "Developer libraries",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/FedNazar/KittenRed",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50944081",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-17T22:46:15+00:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://github.com/FedNazar/KittenRed",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 66,
+            "comments": 20,
+            "url": "https://news.ycombinator.com/item?id=50944081"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-18T08:00:05.941224+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Change robot training data one variable at a time",
+      "script": "Mara: Back at the robot table, ToyBlocks version two makes alphabet blocks into a controlled research environment. Ai2's release includes more than a million successful demonstrations, generated without teleoperation, and roughly eighty-four hundred hours of robot execution.\nJohn: What can we learn from another large pile of demonstrations?\nMara: Here we can change what goes into the pile. The simulator knows block identities, poses and visible faces. Tasks use explicit predicates, and the same predicates accept demonstrations and score policies. A researcher can vary the training data while keeping the model and evaluation fixed.\nLiam: Give me a question that arrangement helps answer.\nMara: Whether seeing more camera poses helps a policy handle a held-out viewpoint. Or whether it needs more examples of flipping a block to reveal a hidden letter. The release integrates reinforcement-learned skills with planning, including episodes that chain up to twenty-four skills.\nJohn: I'd take the camera question first. A successful simulated stack still has to meet an actual gripper.\nMara: Yes. The simulated glyph blocks copy the wooden blocks in the physical setup, which gives researchers a concrete comparison to attempt. I'd establish the effect in simulation, then check whether that same data change helps on the real table.",
+      "why_now": "Ai2 announced ToyBlocks v2 December 16, 2026 at 14:18:22-05:00. The announcement had 71 likes, 6 replies and 5251 views at 2026-12-18T08:00:05.941224+00:00. It introduces a technical report, updated simulation stack, integrated reinforcement-learned skills, dataset and retrained models.",
+      "why_early": "The concrete release supplies a controlled manipulation framework, 1068507 successful automatically generated demonstrations and approximately 8438 hours of robot execution. Its current stack uses Isaac Sim 6.1, Isaac Lab 3.0 and Newton by default. Controlled simulation enables research comparisons but does not establish general physical-world transfer or independent policy performance.",
+      "watch_next": "Controlled studies changing training-data composition while holding model and evaluation fixed, followed by matched physical tests.",
+      "id": "story-6eaee05e9991",
+      "number": 5,
+      "category": "Open robotics research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://allenai.github.io/ToyBlocks",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/allen_ai/status/2133280594603769993",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-16T14:18:22-05:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://allenai.github.io/ToyBlocks",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 71,
+            "comments": 6,
+            "views": 5251,
+            "url": "https://x.com/allen_ai/status/2133280594603769993"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-18T08:00:05.941224+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Follow a review diagram into the actual diff",
+      "script": "Liam: At the review desk, Whiteboard turns a pull request into an interactive walkthrough. Start with a video or architecture diagram, then click into the code underneath. Can that help someone understand a change before the diff overwhelms them?\nMara: A reviewer could use Whiteboard to review linked code changes. Agents can submit traces and evidence alongside the code through its CLI or MCP interface. The product requires diagrams to link to code and claims about requirements or decisions to link to their sources.\nJohn: A diagram can accurately describe the pleasant half of a change. What happens to the half the author forgot?\nMara: The links make the explanation inspectable; they don't establish completeness. I'd take a familiar pull request with a consequential error path and see whether a reviewer can find it from the board. Then compare with the underlying diff.\nLiam: Could the reviewer change the route through that explanation?\nMara: They can comment on a diagram, page or code line, and inspect agent traces behind the request. I'd ask a question the walkthrough didn't anticipate and follow its answer into the implementation.\nJohn: That could earn its screen space. I want a map that helps me investigate, especially when I decide to leave the guided tour.",
+      "why_now": "Show HN introduced Whiteboard December 17, 2026 at 19:35:30+00:00. It had 49 points and 19 comments at 2026-12-18T08:00:05.941224+00:00. The primary page identifies the product as beta and documents linked diagrams, diffs and agent traces.",
+      "why_early": "The fresh public introduction offers interactive pull-request walkthroughs with code and source links, AST-based diffs and synchronized review threads. Review effectiveness and completeness are unmeasured here. The main source release is planned after security hardening; self-hosting is alpha, while a separate desktop component is described as open source.",
+      "watch_next": "Reviewer trials measuring whether linked walkthroughs expose omitted behavior and reduce time to understand an unfamiliar change.",
+      "id": "story-b652ad9178cd",
+      "number": 6,
+      "category": "Code review tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://whiteboard.build",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50941287",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-17T19:35:30+00:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://whiteboard.build",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 49,
+            "comments": 19,
+            "url": "https://news.ycombinator.com/item?id=50941287"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-18T08:00:05.941224+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Search an Android library by meaning",
+      "script": "Mara: Moving onto the phone, Media Search is an Android app that builds a semantic index of local photos, videos, audio and documents. It uses EmbeddingGemma two, with processing described as entirely on-device.\nJohn: Meaning I can remember what something contains without remembering what I called it. That matches my filing system rather well.\nMara: That's the opportunity. Someone with a scattered phone library could use Media Search to search local media by text, voice or a similar photo or document. It also offers camera input to find matching material.\nLiam: How would you check whether semantic search helps?\nMara: Choose a small library where you know the contents. Search for an object or idea without using its filename, and inspect the results. Then include two visually similar items with different meanings. I'd measure initial indexing separately from the wait for a search.\nJohn: And check the phone after indexing. A private search tool still has to fit the battery and memory budget.\nLiam: For Android developers, the Apache-licensed source offers another starting point: follow how an on-device embedding model becomes a search interaction someone can actually use.",
+      "why_now": "Show HN introduced Media Search December 16, 2026 at 18:14:11+00:00. It had 11 points and 1 comment at 2026-12-18T08:00:05.941224+00:00. The repository excerpt displayed 3 stars and 66 commits. These are discovery observations, not evidence of adoption.",
+      "why_early": "The fresh introduction provides an Apache-2.0 Android application using EmbeddingGemma 2 for on-device semantic search across local media and documents. It was extracted and adapted from Google AI Edge Gallery's Smart Album feature. Independent retrieval quality, device requirements, indexing time and battery behavior remain unestablished.",
+      "watch_next": "Device trials reporting initial indexing cost and retrieval quality across known photos, documents, video and audio.",
+      "id": "story-2800c572ac2f",
+      "number": 7,
+      "category": "On-device AI tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/sohamw03/media-search",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50923482",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-16T18:14:11+00:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://github.com/sohamw03/media-search",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 11,
+            "comments": 1,
+            "url": "https://news.ycombinator.com/item?id=50923482"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-18T08:00:05.941224+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Find out whether Welsh mountains fit in an Arizona canyon",
+      "script": "John: And finally, UK mountains in the Grand Canyon addresses a geographical storage problem: could the Brecon Beacons fit inside it? Simon Willison has built an interactive way to investigate. Apparently moving house wasn't sufficiently complicated.\nMara: You can move and rotate terrain, inspect a cross-section, walk through the scene and compare ten UK ranges. There's even an upside-down option. The tool tests whether the range stays below a selected rim height without intersecting canyon rock.\nLiam: What does fitting mean when we're moving a whole landscape?\nMara: Each model has a flat cut below its lowest sampled point. Only the terrain above that cut moves. Touching is allowed, and a gap underneath is allowed. Balance and stability are left aside.\nJohn: Good. I'd hate to approve an unstable mountain installation.\nLiam: A geography teacher or browser-graphics learner could use this to turn a scale question into something testable. Predict a fit, inspect the section, then change the orientation.\nMara: And read the method when a placement barely clears. The tool flags that small gaps may be within terrain uncertainty. You can also switch from true scale to exaggerated relief and see how the display changes your intuition.\nJohn: Start upright. We can discuss turning Wales over once everyone's understood the cross-section.",
+      "why_now": "Simon Willison introduced the terrain comparison December 17, 2026 at 18:16:23-05:00, describing agent-assisted development with GPT-6.3 Astra. The post had 96 likes, 65 replies and 14182 views at 2026-12-18T08:00:05.941224+00:00. This is one interest observation.",
+      "why_early": "A newly introduced interactive tool documents geometric placement tests for ten UK mountain ranges within a specified Grand Canyon study area. Results depend on sampled terrain, mapped outlines, chosen bases and tested placements. It explicitly excludes balance and stability; small clearances may fall within terrain-data uncertainty.",
+      "watch_next": "Independent checks of terrain inputs and placement tests, especially cases whose clearances are close to the data uncertainty.",
+      "id": "story-aae99c535f15",
+      "number": 8,
+      "category": "Offbeat browser experiments",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://tools.simonwillison.net/fits-in-grand-canyon",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/simonw/status/2133702879563465154",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-17T18:16:23-05:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://tools.simonwillison.net/fits-in-grand-canyon",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 96,
+            "comments": 65,
+            "views": 14182,
+            "url": "https://x.com/simonw/status/2133702879563465154"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-18T08:00:05.941224+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "John: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. More tools and experiments ahead. Take a moment to explore intelligrit dot com."
+  }
+}
