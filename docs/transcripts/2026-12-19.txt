@@ -1,0 +1,78 @@
+TNP - 2026-12-19
+
+John: How much agent can you fit on your own computer? I'm John, with our host Liam and Mara. This is Trending Not Peak for Saturday, December 19. AI assisted the writing, and our voices are synthetic. Explore today's stories at trending not peak dot com.
+
+Put a multimodal coding agent on your own machine
+
+Mara: First up, Muse Glimmer 1.5 puts vision, tool use and adjustable reasoning into a thirty-billion-parameter model available through LM Studio. Meta released it under Apache two point zero. A developer with suitable hardware can use Muse Glimmer to run coding experiments locally.
+John: Suitable hardware is where the laptop announcement meets the laptop I actually own.
+Mara: The listing says at least nineteen gigabytes of RAM for the smallest version. Context length, visual inputs and runtime settings affect actual memory use. Meta reports million-token operation on thirty-two-gigabyte systems using its optimized quantized stack and four-bit attention cache. That isn't a promise for every LM Studio configuration.
+Liam: What makes a useful first experiment beyond getting it to load?
+Mara: Give a local coding harness a tiny application with a visible layout error. Let the model inspect a screenshot, edit the code and check the result. Then repeat at a lower reasoning setting. Its default is X-High; I'd like to know whether a smaller thinking budget still finishes that particular job.
+John: And count the corrections you make. A model fitting in memory doesn't mean its supervision fits in my afternoon.
+Mara: Fair. My bet is a bounded task where we can inspect every tool call. Compare accepted results and the whole wait. Local execution gives us room to change the harness and repeat the experiment.
+
+Let an assistant query a database through a bounded interface
+
+Liam: Next, dotplane keeps database browsing, SQL and data analysis in one desktop application. Its assistant interface can find tables and run queries against sources you explicitly allow. What would that change for someone investigating unfamiliar data?
+Mara: They could use dotplane to query selected databases with an assistant, while keeping the schema and query results nearby. The application supports SQLite, PostgreSQL, MySQL and MariaDB, and lets you profile, chart and cluster data without exporting it to a notebook.
+John: What prevents a helpful assistant from tidying away the rows it considers inconvenient?
+Mara: The project says assistant sessions open SQLite read-only and use read-only transactions for those other relational databases. Results default to fifty rows, with a maximum of five hundred. The ordinary application can edit data; the assistant connection has a narrower role.
+Liam: Read-only still allows reading. Someone connecting a remote assistant needs to decide which data it may receive.
+Mara: Yes. I'd start with a disposable database and a question whose answer I already know. Inspect the generated SQL, compare the result with a saved query, then ask a question requiring a join. That shows whether the assistant understands the relationships rather than merely finding plausible column names.
+John: A useful first assignment: explain a table without giving it responsibility for the table's continued existence.
+
+Pair larger proofs with sharper specification review
+
+Mara: Turning to verification, AlphaProof Code reports proofs about the compiled machine code of libsignal, the reference implementation behind Signal's messaging protocol. Humans and agents write specifications in Lean; autonomous agents write proofs that the proof assistant checks.
+Liam: How much human judgment remains inside that result?
+Mara: A substantial amount. The authors report about four million lines of proofs resting on fifteen thousand lines of human-vetted Signal-specific specifications, plus a reusable fifteen-thousand-line description of Arm machine-code behavior. They prove key security properties. The interesting possibility for verification researchers is extending checked reasoning to the actual compiled program.
+John: Then this week's Rattle parser report belongs beside it. Modestas Valauskas reports three syntax bugs in Anthropic's separate language research preview. The parser agrees with its executable grammar. The grammar appears to reject programs its authors intended to accept.
+Liam: Give us one concrete mismatch.
+John: An attribute before a character literal makes a match arm fail parsing. Replace the character with a number and it passes. That's a very small program with a very useful question attached.
+Mara: Agreed. Larger proofs make specification review more valuable. A language-tool team could collect pairs like those: nearly identical programs that should behave alike. Check the intended behavior with people, then preserve it as a regression case.
+John: I'd happily let agents do more proof work if that frees people to argue carefully about the promise being proved. That argument still needs a chair at the table.
+
+Thanks to Intelligrit
+
+Mara: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. We'll return with a button worth testing. Explore intelligrit dot com.
+
+Test what happens after the consent button
+
+John: Back from the break, OpenDingo tested whether Reject all actually changed a website's behavior. Across nine thousand two hundred sixty sites where its click was confirmed to work, forty-two percent continued loading well-known tracking services.
+Liam: Forty-two percent of that subset. How large was the whole study?
+John: Forty thousand two hundred fifteen websites, visited from the EU during November and December. Thirteen thousand two hundred thirty-five showed a cookie banner. Keeping those denominators attached stops the headline growing a different meaning.
+Mara: For a web developer, this suggests an acceptance test you can actually run. Capture network requests before a choice, click Reject all, and capture them afterward. Then trace any continuing service back to the script or integration that started it.
+Liam: Does a loaded service establish exactly what information it received?
+Mara: No. Inspect the requests and configuration before drawing that conclusion. But the report gives teams a concrete reason to test behavior beyond whether the banner disappears.
+John: I'd put that check beside the ordinary browser tests. A consent interface has work to do after the button has finished looking clicked.
+
+Find the companion model for speculative decoding
+
+Mara: Over on the model shelf, Hugging Face now gives drafters their own relationship in the model tree and a discovery filter. These are companion models used in speculative decoding, where proposed tokens are checked by the main model.
+John: A small navigation change with a useful consequence: I might find the companion before spending an evening building the wrong pairing.
+Liam: Who should explore it?
+Mara: Someone already serving an open model and investigating generation speed. Find a drafter associated with that model, inspect its compatibility instructions, then compare the same workload with and without it. The filter makes candidates easier to discover; it doesn't establish that your runtime supports them.
+John: Measure memory too. The assistant model has brought its own luggage.
+
+Study robot movement with the rest of the body attached
+
+Liam: At the robotics bench, UnifoLM-WBT-Dataset version three records manipulation with the rest of the body attached. Unitree released more than three hundred hours from its G-one humanoid: twenty-five thousand seven hundred sixty episodes across two hundred thirteen tasks.
+Mara: The useful detail is what travels together. Four synchronized cameras cover the head and wrists. Frames include the robot's floating-base pose and twenty-nine joint positions, hand state, and the teleoperator's motion represented with a standard human skeleton.
+John: So a researcher can investigate the reach, rather than treating the hand as something that mysteriously arrived beside the object.
+Mara: Exactly. I'd inspect one task where reaching and body movement interact. Compare the wrist views with the head views and joint state. The data is in LeRobot version-three format, organized into a repository per task, so you can begin with a bounded slice.
+Liam: What deserves attention before combining episodes?
+Mara: The release includes three end-effector configurations: two dexterous hands and a parallel gripper. Those have different action shapes. A policy researcher should identify the configuration first, then test whether adding whole-body information improves a held-out task.
+John: A dataset with enough context to ask why the wrist moved. That's a worthwhile afternoon before asking the robot to move yours.
+
+Give an Apple IIe a newly written memory
+
+John: And finally, OpenII gives the enhanced Apple IIe newly written motherboard firmware. Sixteen kibibytes covering startup, screen and keyboard routines, graphics, the Monitor and a BASIC interpreter. An entire computing personality with a remarkably modest luggage allowance.
+Mara: It's independently written from public documentation and measured behavior, under the MIT license. An emulator developer or retrocomputing learner could use OpenII to study firmware routines, tracing bytes back to source lines.
+Liam: What makes replacing that firmware difficult?
+Mara: Old software calls routines at fixed addresses. Some programs even inspect particular bytes to identify the machine. OpenII has to preserve those interfaces. The project records behavior as contracts: initial registers and memory, the entry being called, and the expected result.
+John: Which makes a lovely little lesson. Pick the routine that prints a character and follow the promise from entry to screen. The project limits compatibility claims to what it has tested.
+Liam: Start in an emulator with one familiar program, then investigate a difference. OpenII replaces the motherboard image; keyboard, character-generator and card ROMs are separate work.
+John: There we are. A Saturday project where getting one letter onto the screen can reasonably count as progress.
+
+Liam: Explore Muse Glimmer to run coding experiments, dotplane to query selected databases, and OpenII to study firmware routines. Choose something small enough to examine closely, then see where it takes you. Today's projects and sources are at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak.

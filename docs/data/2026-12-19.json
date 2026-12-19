@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-19",
+  "title": "TNP - 2026-12-19",
+  "intro": "John: How much agent can you fit on your own computer? I'm John, with our host Liam and Mara. This is Trending Not Peak for Saturday, December 19. AI assisted the writing, and our voices are synthetic. Explore today's stories at trending not peak dot com.",
+  "outro": "Liam: Explore Muse Glimmer to run coding experiments, dotplane to query selected databases, and OpenII to study firmware routines. Choose something small enough to examine closely, then see where it takes you. Today's projects and sources are at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-19-panel-v2.mp3",
+    "duration_seconds": 608.038413,
+    "bytes": 9730660,
+    "embedded_chapters": 10,
+    "sha256": "7c98a6f4d8e23bd6341f0cb16e6cb0a948f368dabb8cd34cf71c770f46a1f8ff"
+  },
+  "stories": [
+    {
+      "title": "Put a multimodal coding agent on your own machine",
+      "script": "Mara: First up, Muse Glimmer 1.5 puts vision, tool use and adjustable reasoning into a thirty-billion-parameter model available through LM Studio. Meta released it under Apache two point zero. A developer with suitable hardware can use Muse Glimmer to run coding experiments locally.\nJohn: Suitable hardware is where the laptop announcement meets the laptop I actually own.\nMara: The listing says at least nineteen gigabytes of RAM for the smallest version. Context length, visual inputs and runtime settings affect actual memory use. Meta reports million-token operation on thirty-two-gigabyte systems using its optimized quantized stack and four-bit attention cache. That isn't a promise for every LM Studio configuration.\nLiam: What makes a useful first experiment beyond getting it to load?\nMara: Give a local coding harness a tiny application with a visible layout error. Let the model inspect a screenshot, edit the code and check the result. Then repeat at a lower reasoning setting. Its default is X-High; I'd like to know whether a smaller thinking budget still finishes that particular job.\nJohn: And count the corrections you make. A model fitting in memory doesn't mean its supervision fits in my afternoon.\nMara: Fair. My bet is a bounded task where we can inspect every tool call. Compare accepted results and the whole wait. Local execution gives us room to change the harness and repeat the experiment.",
+      "why_now": "LM Studio announced Muse Glimmer 1.5 availability December 18, 2026 at 21:08:16-05:00. At 2026-12-19T08:00:06.340701+00:00, the post had 199 likes, 17 replies and 7209 views. The retrieved listing displayed 3.2K downloads. These are interest observations, not measured acceleration or demonstrated adoption.",
+      "why_early": "The concrete addition is LM Studio availability of Meta's Apache-2.0 30B dense vision-language model for coding and multistep tool use. GGUF downloads make local experiments possible. The listed 19 GB minimum memory does not guarantee million-token operation. Quality and efficiency comparisons are vendor-reported, with different reasoning settings used for versions 1.5 and 1.0. Global saturation is unknown within the configured sources.",
+      "watch_next": "Independent local-agent trials reporting quantization, memory, context length, completed tasks and full elapsed time at different reasoning settings.",
+      "id": "story-3c10b337603f",
+      "number": 1,
+      "category": "Local AI",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://lmstudio.ai/models/muse-glimmer-1.5",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/lmstudio/status/2134108521834959060",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-18T21:08:16-05:00",
+          "observed_at": "2026-12-19T08:00:06.340701+00:00",
+          "url": "https://lmstudio.ai/models/muse-glimmer-1.5",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 199,
+            "comments": 17,
+            "views": 7209,
+            "url": "https://x.com/lmstudio/status/2134108521834959060"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-19T08:00:06.340701+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Let an assistant query a database through a bounded interface",
+      "script": "Liam: Next, dotplane keeps database browsing, SQL and data analysis in one desktop application. Its assistant interface can find tables and run queries against sources you explicitly allow. What would that change for someone investigating unfamiliar data?\nMara: They could use dotplane to query selected databases with an assistant, while keeping the schema and query results nearby. The application supports SQLite, PostgreSQL, MySQL and MariaDB, and lets you profile, chart and cluster data without exporting it to a notebook.\nJohn: What prevents a helpful assistant from tidying away the rows it considers inconvenient?\nMara: The project says assistant sessions open SQLite read-only and use read-only transactions for those other relational databases. Results default to fifty rows, with a maximum of five hundred. The ordinary application can edit data; the assistant connection has a narrower role.\nLiam: Read-only still allows reading. Someone connecting a remote assistant needs to decide which data it may receive.\nMara: Yes. I'd start with a disposable database and a question whose answer I already know. Inspect the generated SQL, compare the result with a saved query, then ask a question requiring a join. That shows whether the assistant understands the relationships rather than merely finding plausible column names.\nJohn: A useful first assignment: explain a table without giving it responsibility for the table's continued existence.",
+      "why_now": "Show HN introduced dotplane December 17, 2026 at 22:45:21+00:00. It had 15 points and 12 comments at 2026-12-19T08:00:06.340701+00:00. The primary page documents database browsing, integrated analysis and opt-in assistant access.",
+      "why_early": "The fresh public introduction offers a concrete desktop workflow combining SQL, data inspection and assistant queries. Assistant access is documented as opt-in per source and read-only through the database engine or transaction. Independent access-control testing, analysis quality and operational reliability remain unestablished.",
+      "watch_next": "Trials checking per-source permissions, attempted writes, query correctness and the information passed to the chosen assistant.",
+      "id": "story-40ecb7ce0e0c",
+      "number": 2,
+      "category": "Data developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://dotplane.ai/app",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50944071",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-17T22:45:21+00:00",
+          "observed_at": "2026-12-19T08:00:06.340701+00:00",
+          "url": "https://dotplane.ai/app",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 15,
+            "comments": 12,
+            "url": "https://news.ycombinator.com/item?id=50944071"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-19T08:00:06.340701+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Pair larger proofs with sharper specification review",
+      "script": "Mara: Turning to verification, AlphaProof Code reports proofs about the compiled machine code of libsignal, the reference implementation behind Signal's messaging protocol. Humans and agents write specifications in Lean; autonomous agents write proofs that the proof assistant checks.\nLiam: How much human judgment remains inside that result?\nMara: A substantial amount. The authors report about four million lines of proofs resting on fifteen thousand lines of human-vetted Signal-specific specifications, plus a reusable fifteen-thousand-line description of Arm machine-code behavior. They prove key security properties. The interesting possibility for verification researchers is extending checked reasoning to the actual compiled program.\nJohn: Then this week's Rattle parser report belongs beside it. Modestas Valauskas reports three syntax bugs in Anthropic's separate language research preview. The parser agrees with its executable grammar. The grammar appears to reject programs its authors intended to accept.\nLiam: Give us one concrete mismatch.\nJohn: An attribute before a character literal makes a match arm fail parsing. Replace the character with a number and it passes. That's a very small program with a very useful question attached.\nMara: Agreed. Larger proofs make specification review more valuable. A language-tool team could collect pairs like those: nearly identical programs that should behave alike. Check the intended behavior with people, then preserve it as a regression case.\nJohn: I'd happily let agents do more proof work if that frees people to argue carefully about the promise being proved. That argument still needs a chair at the table.",
+      "why_now": "The AlphaProof Code paper was submitted December 16, 2026. Its Lobsters posting December 18 at 04:58:13.580-06:00 had 5 points and no comments at 2026-12-19T08:00:06.340701+00:00. A separate Rattle parser analysis, dated December 19, had a December 18 Lobsters submission with 28 points and 11 comments at the same observation time. These related verification developments are combined into one story.",
+      "why_early": "The primary paper reports AI-assisted proofs of key security properties for unmodified compiled libsignal code, with substantial human-vetted specifications. A separate primary analysis reports three unintended syntax rejections in Rattle despite parser-specification agreement. The systems and proof frameworks are distinct. Independent reproduction of the libsignal results and resolution of the reported grammar issues remain open.",
+      "watch_next": "Independent checking of the released proof artifacts and specification coverage, plus regression cases and grammar changes addressing the reported Rattle rejections.",
+      "id": "story-bc3b7049edb4",
+      "number": 3,
+      "category": "AI software verification",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.26424",
+          "kind": "source"
+        },
+        {
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-18T17:19:45.451-06:00",
+          "observed_at": "2026-12-19T08:00:06.340701+00:00",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 28,
+            "comments": 11,
+            "url": "https://lobste.rs/s/22yiyc/three_bugs_anthropic_s_verified_rattle"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-19T08:00:06.340701+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        },
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-18T04:58:13.580-06:00",
+          "observed_at": "2026-12-19T08:00:06.340701+00:00",
+          "url": "https://arxiv.org/abs/2612.26424",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 5,
+            "comments": 0,
+            "url": "https://lobste.rs/s/oqgcfc/formally_verifying_signal_s_security_at"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-19T08:00:06.340701+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Test what happens after the consent button",
+      "script": "John: Back from the break, OpenDingo tested whether Reject all actually changed a website's behavior. Across nine thousand two hundred sixty sites where its click was confirmed to work, forty-two percent continued loading well-known tracking services.\nLiam: Forty-two percent of that subset. How large was the whole study?\nJohn: Forty thousand two hundred fifteen websites, visited from the EU during November and December. Thirteen thousand two hundred thirty-five showed a cookie banner. Keeping those denominators attached stops the headline growing a different meaning.\nMara: For a web developer, this suggests an acceptance test you can actually run. Capture network requests before a choice, click Reject all, and capture them afterward. Then trace any continuing service back to the script or integration that started it.\nLiam: Does a loaded service establish exactly what information it received?\nMara: No. Inspect the requests and configuration before drawing that conclusion. But the report gives teams a concrete reason to test behavior beyond whether the banner disappears.\nJohn: I'd put that check beside the ordinary browser tests. A consent interface has work to do after the button has finished looking clicked.",
+      "why_now": "The OpenDingo report covers data collected November–December 2026. Its Hacker News submission appeared December 19 at 05:17:10+00:00 and had 147 points and 63 comments at 2026-12-19T08:00:06.340701+00:00. This is one observation of interest, not measured acceleration.",
+      "why_early": "The fresh report supplies a concrete behavioral measurement across 40215 sites visited from the EU, including 9260 confirmed Reject all interactions. Its 42% finding applies to that confirmed-click subset. Tracker-service loading is the reported observation; the excerpt does not establish every request's payload or an individual site's legal status. Independent replication remains open.",
+      "watch_next": "Reproductions separating pre-choice requests, post-rejection requests, service classification and actual data transmitted.",
+      "id": "story-366e647eb4ad",
+      "number": 4,
+      "category": "Web privacy engineering",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://opendingo.com/research/2026-11-popular-websites",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50961743",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-19T05:17:10+00:00",
+          "observed_at": "2026-12-19T08:00:06.340701+00:00",
+          "url": "https://opendingo.com/research/2026-11-popular-websites",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 147,
+            "comments": 63,
+            "url": "https://news.ycombinator.com/item?id=50961743"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-19T08:00:06.340701+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Find the companion model for speculative decoding",
+      "script": "Mara: Over on the model shelf, Hugging Face now gives drafters their own relationship in the model tree and a discovery filter. These are companion models used in speculative decoding, where proposed tokens are checked by the main model.\nJohn: A small navigation change with a useful consequence: I might find the companion before spending an evening building the wrong pairing.\nLiam: Who should explore it?\nMara: Someone already serving an open model and investigating generation speed. Find a drafter associated with that model, inspect its compatibility instructions, then compare the same workload with and without it. The filter makes candidates easier to discover; it doesn't establish that your runtime supports them.\nJohn: Measure memory too. The assistant model has brought its own luggage.",
+      "why_now": "Hugging Face announced its drafter model relationship and discovery filter December 18, 2026 at 11:22:37-05:00. The announcement had 80 likes, 8 replies and 8314 views at 2026-12-19T08:00:06.340701+00:00. The retrieved filtered page displayed 822 models; that listing count is not a compatibility or quality measurement.",
+      "why_early": "The meaningful change is first-class discovery of drafters in the Hub model tree and filters. It is a metadata and navigation feature, rather than a newly demonstrated decoding algorithm or guaranteed performance improvement. Runtime compatibility and workload-specific benefits still require checking.",
+      "watch_next": "Model cards documenting exact base-model and runtime compatibility, with complete latency and memory comparisons against generation without a drafter.",
+      "id": "story-dc8e5e6934a4",
+      "number": 5,
+      "category": "Open model infrastructure",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://huggingface.co/models?base_model_relation=drafter&sort=trending",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/mervenoyann/status/2133961139633766688",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-18T11:22:37-05:00",
+          "observed_at": "2026-12-19T08:00:06.340701+00:00",
+          "url": "https://huggingface.co/models?base_model_relation=drafter&sort=trending",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 80,
+            "comments": 8,
+            "views": 8314,
+            "url": "https://x.com/mervenoyann/status/2133961139633766688"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-19T08:00:06.340701+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Study robot movement with the rest of the body attached",
+      "script": "Liam: At the robotics bench, UnifoLM-WBT-Dataset version three records manipulation with the rest of the body attached. Unitree released more than three hundred hours from its G-one humanoid: twenty-five thousand seven hundred sixty episodes across two hundred thirteen tasks.\nMara: The useful detail is what travels together. Four synchronized cameras cover the head and wrists. Frames include the robot's floating-base pose and twenty-nine joint positions, hand state, and the teleoperator's motion represented with a standard human skeleton.\nJohn: So a researcher can investigate the reach, rather than treating the hand as something that mysteriously arrived beside the object.\nMara: Exactly. I'd inspect one task where reaching and body movement interact. Compare the wrist views with the head views and joint state. The data is in LeRobot version-three format, organized into a repository per task, so you can begin with a bounded slice.\nLiam: What deserves attention before combining episodes?\nMara: The release includes three end-effector configurations: two dexterous hands and a parallel gripper. Those have different action shapes. A policy researcher should identify the configuration first, then test whether adding whole-body information improves a held-out task.\nJohn: A dataset with enough context to ask why the wrist moved. That's a worthwhile afternoon before asking the robot to move yours.",
+      "why_now": "Unitree published UnifoLM-WBT-Dataset V3.0 December 17, 2026. LeRobot's announcement that day at 07:02:05-05:00 had 80 likes, 8 replies and 4164 views at 2026-12-19T08:00:06.340701+00:00. The primary article displayed 10 upvotes and a +4 indicator without an established comparison interval.",
+      "why_early": "The concrete release supplies more than 300 hours of real-world Unitree G1 whole-body manipulation data in LeRobot v3.0 format, including synchronized views, robot state and teleoperator motion references. Availability enables data and policy experiments; it does not independently establish training improvements or transfer to other robot bodies and end effectors.",
+      "watch_next": "External dataset inspections and controlled policy comparisons reporting task splits, end-effector configuration and effects of whole-body information.",
+      "id": "story-9d1e3d453fe4",
+      "number": 6,
+      "category": "Open robotics data",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/lerobothf/status/2133533186227315129",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-17T07:02:05-05:00",
+          "observed_at": "2026-12-19T08:00:06.340701+00:00",
+          "url": "https://huggingface.co/blog/unitreerobotics/unifolm-wbt-smpl-dataset-v30",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 80,
+            "comments": 8,
+            "views": 4164,
+            "url": "https://x.com/lerobothf/status/2133533186227315129"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-19T08:00:06.340701+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give an Apple IIe a newly written memory",
+      "script": "John: And finally, OpenII gives the enhanced Apple IIe newly written motherboard firmware. Sixteen kibibytes covering startup, screen and keyboard routines, graphics, the Monitor and a BASIC interpreter. An entire computing personality with a remarkably modest luggage allowance.\nMara: It's independently written from public documentation and measured behavior, under the MIT license. An emulator developer or retrocomputing learner could use OpenII to study firmware routines, tracing bytes back to source lines.\nLiam: What makes replacing that firmware difficult?\nMara: Old software calls routines at fixed addresses. Some programs even inspect particular bytes to identify the machine. OpenII has to preserve those interfaces. The project records behavior as contracts: initial registers and memory, the entry being called, and the expected result.\nJohn: Which makes a lovely little lesson. Pick the routine that prints a character and follow the promise from entry to screen. The project limits compatibility claims to what it has tested.\nLiam: Start in an emulator with one familiar program, then investigate a difference. OpenII replaces the motherboard image; keyboard, character-generator and card ROMs are separate work.\nJohn: There we are. A Saturday project where getting one letter onto the screen can reasonably count as progress.",
+      "why_now": "Show HN introduced OpenII December 17, 2026 at 14:31:16+00:00. It had 64 points and 18 comments at 2026-12-19T08:00:06.340701+00:00. The primary page documents an independently written MIT-licensed replacement for the enhanced Apple IIe's motherboard firmware.",
+      "why_early": "The fresh public introduction offers a 16 KiB replacement image, source-linked byte exploration and behavioral contracts checked against reference measurements. The submission's 99% compatibility headline is not treated as universal compatibility: the project explicitly limits claims to tested behavior. Keyboard, character-generator and card ROM replacements remain later milestones; physical-board success is not established by the excerpt.",
+      "watch_next": "Independent emulator trials publishing exact software and contract denominators, followed by documented physical-board tests.",
+      "id": "story-e299d0d08e0a",
+      "number": 7,
+      "category": "Offbeat retrocomputing",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://openii.gs",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50936289",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-17T14:31:16+00:00",
+          "observed_at": "2026-12-19T08:00:06.340701+00:00",
+          "url": "https://openii.gs",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 64,
+            "comments": 18,
+            "url": "https://news.ycombinator.com/item?id=50936289"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-19T08:00:06.340701+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 3,
+    "title": "Thanks to Intelligrit",
+    "script": "Mara: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. We'll return with a button worth testing. Explore intelligrit dot com."
+  }
+}

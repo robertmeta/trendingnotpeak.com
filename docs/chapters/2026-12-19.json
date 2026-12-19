@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 20.816,
+      "title": "Put a multimodal coding agent on your own machine"
+    },
+    {
+      "startTime": 102.619,
+      "title": "Let an assistant query a database through a bounded interface"
+    },
+    {
+      "startTime": 187.224,
+      "title": "Pair larger proofs with sharper specification review"
+    },
+    {
+      "startTime": 290.017,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 300.025,
+      "title": "Test what happens after the consent button"
+    },
+    {
+      "startTime": 375.78,
+      "title": "Find the companion model for speculative decoding"
+    },
+    {
+      "startTime": 420.93,
+      "title": "Study robot movement with the rest of the body attached"
+    },
+    {
+      "startTime": 502.431,
+      "title": "Give an Apple IIe a newly written memory"
+    },
+    {
+      "startTime": 586.488,
+      "title": "Closing"
+    }
+  ]
+}
