@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 22.498,
+      "title": "Put a queryable database inside a webpage"
+    },
+    {
+      "startTime": 102.779,
+      "title": "See where coding agents spend their time"
+    },
+    {
+      "startTime": 169.043,
+      "title": "Find Ruby's memory savings in the objects"
+    },
+    {
+      "startTime": 242.198,
+      "title": "Explore reasoning-model training on one GPU"
+    },
+    {
+      "startTime": 315.392,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 326.504,
+      "title": "Understand a boundary on deterministic dictionaries"
+    },
+    {
+      "startTime": 402.309,
+      "title": "Give portable Rust vector code more room"
+    },
+    {
+      "startTime": 480.237,
+      "title": "Inspect the gates before an agent skill ships"
+    },
+    {
+      "startTime": 559.713,
+      "title": "Mix a color, then challenge someone else's eyes"
+    },
+    {
+      "startTime": 627.719,
+      "title": "Closing"
+    }
+  ]
+}

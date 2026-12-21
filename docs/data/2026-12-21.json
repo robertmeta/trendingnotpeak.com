@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-21",
+  "title": "TNP - 2026-12-21",
+  "intro": "John: Put a database inside a webpage, then let readers ask their own questions. It's Trending Not Peak for Monday, December 21. I'm John, with our host Liam and Mara. AI helped write this episode; our voices are synthetic. Explore the stories at trending not peak dot com.",
+  "outro": "Liam: Explore Datasette Lite to embed queryable data, Patchbay to inspect agent sessions, and Fearless SIMD to vectorize Rust calculations. Pick a question you can answer with something small and inspectable. Today's projects and sources are at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. Leave the paint where someone else can mix it.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-21-panel-v2.mp3",
+    "duration_seconds": 652.010385,
+    "bytes": 10434134,
+    "embedded_chapters": 11,
+    "sha256": "1d4ce5f6979ca7e97fc8b54cb6f4befdf7f21ea36e067f7a645029171add1d88"
+  },
+  "stories": [
+    {
+      "title": "Put a queryable database inside a webpage",
+      "script": "Mara: First up, Datasette Lite can now sit inside an ordinary webpage as a custom HTML element. Readers can browse tables and run SQL right there. Simon Willison's new demonstration also loads CSV written directly into the page.\nLiam: Suppose I'm publishing a neighborhood survey. What could readers do that a chart wouldn't give them?\nMara: Ask a question you didn't anticipate. Datasette Lite runs the Python application in the browser through WebAssembly and Pyodide. A publisher could use Datasette Lite to embed queryable data beside an explanation, with a hosted SQLite database or an inline CSV table.\nJohn: How much machinery arrives before my little table? Running Python in the browser sounds like bringing the workshop to hang a picture.\nMara: That's worth timing. I'd begin with one small public dataset and measure the first load. What interests me is the JavaScript interface: the surrounding page can submit a SQL query and receive JSON. You could build a simple control beside the full database browser.\nLiam: Would that control help people who don't know SQL?\nMara: Potentially. Give them a neighborhood selector connected to a known query, then leave the table available for deeper exploration. Compare whether readers can answer one concrete question.\nJohn: All right. One table, one question, and a stopwatch before we invite the entire municipal archive.",
+      "why_now": "Simon Willison introduced the Datasette Lite web component December 20, 2026 at 18:15:35-05:00. At 2026-12-21T08:00:05.893478+00:00, the announcement had 105 likes, 97 replies and 18205 views. This is one interest observation, not measured acceleration. The primary transcript demonstrates the newly added embedding interface.",
+      "why_early": "The meaningful addition packages an existing browser-based Python application as a custom HTML element, with database loading, inline CSV and a JavaScript query interface. The demonstration establishes a concrete integration path; independent loading costs, large-dataset behavior and cross-browser reliability remain unestablished.",
+      "watch_next": "Independent embedded examples measuring initial loading, dataset size limits and reliable JavaScript query results.",
+      "id": "story-8b774569a352",
+      "number": 1,
+      "category": "Data developer tools",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://datasette.io/videos/day-20-datasette-lite-web-component",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/simonw/status/2134789843771420990",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-20T18:15:35-05:00",
+          "observed_at": "2026-12-21T08:00:05.893478+00:00",
+          "url": "https://datasette.io/videos/day-20-datasette-lite-web-component",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 105,
+            "comments": 97,
+            "views": 18205,
+            "url": "https://x.com/simonw/status/2134789843771420990"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-21T08:00:05.893478+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "See where coding agents spend their time",
+      "script": "Liam: Next, Patchbay maps what your coding agents are doing: sessions, helpers they started, commands they're running and what they're waiting for. Could this explain why a seemingly small assignment keeps taking the afternoon?\nMara: A developer could use Patchbay to inspect agent sessions and replay a prompt as an animation. It also looks for work repeated across sessions. That's a concrete place to investigate whether your assistant keeps rediscovering the same project facts.\nJohn: Does opening the dashboard give it another opportunity to start doing things?\nMara: The project says it never starts, stops or changes an agent. It reads local Claude Code and Codex transcripts, and uses the OpenCode CLI to read sessions from its local service. Its one action brings a Claude Code terminal forward on macOS.\nJohn: Good. I'd replay a session I already understand. If the picture matches the commands, then I'd investigate the expensive mystery.\nLiam: It requires Node twenty or later and has no npm dependencies. For someone building agent interfaces, there's an inspectable example of turning a transcript into a view of ongoing work.",
+      "why_now": "Show HN introduced Patchbay December 19, 2026 at 12:36:07+00:00. It had 28 points and 9 comments at 2026-12-21T08:00:05.893478+00:00. The retrieved repository displayed 104 stars, 10 forks and 13 commits. These observations indicate interest, not adoption.",
+      "why_early": "The fresh introduction documents an MIT-licensed local viewer for Claude Code, Codex and OpenCode activity, including subagents and replay. The project says it does not change agents and keeps information on the machine. Independent transcript compatibility, activity attribution and usefulness in finding repeated work remain unestablished.",
+      "watch_next": "Trials comparing the displayed activity and repeated-work findings with known agent transcripts.",
+      "id": "story-8060b9edecb1",
+      "number": 2,
+      "category": "AI developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/ktataa/patchbay",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50964416",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-19T12:36:07+00:00",
+          "observed_at": "2026-12-21T08:00:05.893478+00:00",
+          "url": "https://github.com/ktataa/patchbay",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 28,
+            "comments": 9,
+            "url": "https://news.ycombinator.com/item?id=50964416"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-21T08:00:05.893478+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Find Ruby's memory savings in the objects",
+      "script": "John: Over in runtime engineering, Ruby four point one preview two is using less memory in Peter Zhu's benchmarks. On railsbench, he reports ninety-six megabytes, saving eighteen point four megabytes against Ruby four point zero.\nMara: The explanation is useful even outside Ruby. More allocation sizes mean an object can occupy a slot closer to its actual size. One example needs forty-one bytes including metadata: Ruby four point zero gives it eighty bytes, while four point one uses sixty-four.\nLiam: Does tidier allocation explain most of the saving?\nMara: No. Zhu attributes thirteen megabytes of the railsbench reduction to smaller instruction sequences. Finer garbage-collector slots account for one point five megabytes. There are also changes to small hashes and call caches for cold methods.\nJohn: That's why I'd bring an actual application. A service with lots of loaded code may have a different opportunity from one holding enormous strings.\nLiam: For a Ruby maintainer, this preview offers a bounded capacity experiment: load the same application, run the same requests, and compare memory alongside throughput. The article gives you specific structures to investigate when the result changes.",
+      "why_now": "Peter Zhu published the Ruby memory analysis December 19, 2026. Its Lobsters submission had 35 points and 11 comments at 2026-12-21T08:00:05.893478+00:00. The article reports measurements for Ruby 4.1.0-preview2, including 96 MB on railsbench and 18.4 MB saved compared with Ruby 4.0.",
+      "why_early": "The concrete development is memory reduction in a preview runtime, explained through allocation sizes, hashes, instruction sequences and cold-method call caches. Measurements are author-reported on specified benchmarks; application-specific savings and stable-release behavior remain open.",
+      "watch_next": "Application-level comparisons measuring memory, throughput and compatibility under Ruby 4.1 previews.",
+      "id": "story-9d27de4af175",
+      "number": 3,
+      "category": "Programming runtimes",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-19T23:42:33.240-06:00",
+          "observed_at": "2026-12-21T08:00:05.893478+00:00",
+          "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 35,
+            "comments": 11,
+            "url": "https://lobste.rs/s/scp6wz/ruby_4_1_is_most_memory_efficient_version"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-21T08:00:05.893478+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Explore reasoning-model training on one GPU",
+      "script": "Mara: Turning to model training, AMD has highlighted an AI Academy workshop using GRPO and Unsloth to fine-tune a base model into an R-one-style reasoning model. The workflow is designed for one AMD MI-three-hundred GPU.\nJohn: One GPU is an admirably compact sentence for a substantial piece of equipment. What should a learner hope to learn beyond producing longer answers?\nMara: How the training objective changes behavior. I'd follow the documented exercise, then compare answers on held-out problems. Correctness should earn the attention before the explanation's length does.\nLiam: Does showing more work mean we're seeing a faithful account of how the model reached its answer?\nMara: That doesn't follow. This is a training exercise, and the advertised workflow doesn't establish that property. For a developer learning post-training, the useful experiment is whether a measured behavior improves on examples outside the training set.\nJohn: Then record GPU time and failed answers too. I'd like the lesson to include what the extra training bought.\nLiam: Access goes through an AMD account and its AI Developer Program. Someone with suitable compute gets a guided route into the experiment, rather than having to assemble the entire workflow first.",
+      "why_now": "AMD highlighted its GRPO and Unsloth workshop December 20, 2026 at 14:53:11-05:00. The post had 50 likes, 1 reply and 2563 views at 2026-12-21T08:00:05.893478+00:00. This is a fresh workshop discovery, not evidence that the underlying techniques were newly invented.",
+      "why_early": "AMD describes a hands-on workflow designed for one MI300 GPU to fine-tune a base model into an R1-style reasoning model. The Academy page establishes account and Developer Program access requirements. The excerpt does not establish the exact model, training budget, reward design or independent learning outcomes.",
+      "watch_next": "Workshop reproductions documenting the base model, reward function, GPU time and held-out answer quality.",
+      "id": "story-582f704d93d2",
+      "number": 4,
+      "category": "AI training education",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://developer.amd.com/amd-ai-academy",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/aiatamd/status/2134738904431358311",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-20T14:53:11-05:00",
+          "observed_at": "2026-12-21T08:00:05.893478+00:00",
+          "url": "https://developer.amd.com/amd-ai-academy",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 50,
+            "comments": 1,
+            "views": 2563,
+            "url": "https://x.com/aiatamd/status/2134738904431358311"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-21T08:00:05.893478+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Understand a boundary on deterministic dictionaries",
+      "script": "Liam: Back from the break, Constant-Time Dynamic Dictionaries Need Randomness asks a surprisingly practical theoretical question. Can a changing dictionary promise constant-time insertions and lookups without randomness?\nMara: Sorrachai Yingchareonthawornchai and Goran Zuzic prove a limit under specific assumptions. For N keys drawn from a universe of N squared, a deterministic structure using linear memory cannot maintain constant time per insertion and lookup, even averaged across operations.\nJohn: Before anyone replaces their map implementation: what does time mean in that proof?\nMara: Memory accesses. The cell-probe model charges for reading or writing memory while treating computation as free. Their adversary can inspect memory before choosing the next operation. Those conditions belong with the result.\nLiam: Who can use that boundary?\nMara: Data-structure researchers and students deciding which promises can coexist. The authors report that all main results are formally verified in Lean. A useful reading exercise is to list the assumptions, then ask which one a proposed dictionary changes.\nJohn: That can save an ambitious implementation project from pursuing an impossible bargain. It doesn't tell you which ordinary hash table will be fastest on Tuesday.",
+      "why_now": "Constant-Time Dynamic Dictionaries Need Randomness was submitted December 9, 2026 and highlighted December 20 at 00:29:00-05:00. The discovery post had 168 likes, 6 replies and 7544 views at 2026-12-21T08:00:05.893478+00:00. The paper page displayed 7 saves. These are interest observations.",
+      "why_early": "Recent primary research states a lower bound for deterministic dynamic dictionaries in the cell-probe model and reports formal Lean verification of all main results. Its scope depends on memory, key-universe and adversary assumptions. The discovery post's claim about automated AI proof generation is not established by the primary excerpt and is not used.",
+      "watch_next": "Technical scrutiny of the formal artifacts and explanations connecting the model's assumptions to practical dictionary designs.",
+      "id": "story-072a916e713e",
+      "number": 5,
+      "category": "Computer science research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://alphaxiv.org/abs/2612.15100",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/askalphaxiv/status/2134521426585481527",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-20T00:29:00-05:00",
+          "observed_at": "2026-12-21T08:00:05.893478+00:00",
+          "url": "https://alphaxiv.org/abs/2612.15100",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 168,
+            "comments": 6,
+            "views": 7544,
+            "url": "https://x.com/askalphaxiv/status/2134521426585481527"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-21T08:00:05.893478+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give portable Rust vector code more room",
+      "script": "Mara: Closer to running code, Fearless SIMD has expanded from version one point zero to one point three. The Rust crate helps process several values in parallel, with portable operations and access to platform-specific instructions.\nJohn: What calculation can I express now that was awkward before?\nMara: There are widening integer operations, including pairwise dot products, and a more complete API for masks, which select particular lanes. Float classification and scalar-compatible rounding have also expanded. A numerical-tool developer could use Fearless SIMD to vectorize Rust calculations while preserving a portable implementation.\nLiam: Where would you check the promise of preserving behavior?\nMara: A small existing kernel with known outputs. Include unusual floating-point values when they matter. The project reports faster accurate fused multiply-add on SSE-two and WebAssembly, so someone targeting browsers has a specific operation to compare.\nJohn: And compare on the machine you ship to. A benchmark on your newest processor won't speak for the elderly laptop quietly doing the actual work.\nLiam: The progress account connects several improvements to concrete compiler and library behavior. Follow the operation your application spends time on; it gives you a much smaller investigation than rewriting the whole calculation.",
+      "why_now": "Shnatsel published the Fearless SIMD progress account December 17, 2026, covering changes from v1.0 to v1.3. Its December 19 Lobsters submission had 22 points and 1 comment at 2026-12-21T08:00:05.893478+00:00. The project reports 150 direct and 2700 total dependents, compared with 30 direct dependents before v1.0; these are project-reported dependency counts.",
+      "why_early": "The meaningful changes include broader mask operations, float classification, widening integer operations and improvements on SSE2 and WebAssembly. This is an extension of an existing library, not a new SIMD technique. Performance and portability for a particular kernel still require workload-specific checks.",
+      "watch_next": "Independent kernels comparing scalar-equivalent behavior and performance across WebAssembly and supported CPU instruction sets.",
+      "id": "story-e1c2250e5689",
+      "number": 6,
+      "category": "Developer libraries",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-19T07:32:48.208-06:00",
+          "observed_at": "2026-12-21T08:00:05.893478+00:00",
+          "url": "https://linebender.org/blog/progress-since-fearless-simd-1-0",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 22,
+            "comments": 1,
+            "url": "https://lobste.rs/s/jlmio2/progress_on_fearless_simd_since_v1_0"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-21T08:00:05.893478+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Inspect the gates before an agent skill ships",
+      "script": "John: At the contribution desk, AI Templates has documented how agent skills reach its catalog. That's useful reading for anyone turning community-written instructions into something other people's agents will execute.\nMara: The workflow separates checks with different jobs. Claude's plugin validator can block a merge. NVIDIA SkillSpector runs static checks without an LLM. A compatibility check reports whether different agents load, rewrite or drop parts of a skill, but doesn't block.\nLiam: What stops an external skill changing after review?\nMara: External components are pinned to a full commit identifier with an allowed license. Moving that pin requires another pull request and another pass through the checks. That's a design a small catalog maintainer could study and adapt.\nJohn: The interesting choice is what earns a red light. A compatibility comment and a security gate shouldn't quietly become the same thing.\nMara: Agreed. Their static scan blocks a changed skill when its score rises above fifty and exceeds its score on the main branch. That rule is specific enough to examine, including what happens when an existing problem remains unchanged.\nLiam: A maintainer could walk one harmless sample contribution through their own pipeline and explain every gate. This account offers concrete decisions to compare, while leaving human review visibly in the process.",
+      "why_now": "Daniel Avila highlighted the AI Templates review and scanning workflow December 20, 2026 at 09:50:34-05:00. The post had 11 likes, 19 replies and 1492 views at 2026-12-21T08:00:05.893478+00:00. He reports 1695 PRs in the twelve months through December 14, compared with 92 in the preceding twelve months.",
+      "why_early": "The fresh engineering account documents concrete merge gates, static scanning, compatibility reporting and commit-pinned external components. These controls are inspectable examples, not evidence that every malicious contribution is detected. The maintainer's expectation of predominantly agent-written future PRs remains a forecast.",
+      "watch_next": "Documented cases showing missed issues, false positives and how maintainer decisions change the automated gates.",
+      "id": "story-07e33299d36c",
+      "number": 7,
+      "category": "AI software supply chain",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.aitmpl.com/security",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/dani_avila7/status/2134662751624499303",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-20T09:50:34-05:00",
+          "observed_at": "2026-12-21T08:00:05.893478+00:00",
+          "url": "https://www.aitmpl.com/security",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 11,
+            "comments": 19,
+            "views": 1492,
+            "url": "https://x.com/dani_avila7/status/2134662751624499303"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-21T08:00:05.893478+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Mix a color, then challenge someone else's eyes",
+      "script": "John: And finally, Color Matching Game hands you digital paint and asks you to match a target by eye. No sign-up, no download. Just a quiet opportunity to discover how many wrong versions of purple you can make.\nMara: Tap to add paint, then drag a palette knife through the drops. Check match gives a score. You can undo, start again, or remove half the mixture without changing its color so the next drop has a larger effect.\nLiam: That last control makes proportion visible. Who might find more than a diversion here?\nMara: An interface designer exploring direct manipulation, or a teacher asking students to predict how an adjustment will change a mixture. This is digital paint; the score doesn't establish how physical pigments would behave.\nJohn: I'd use Create mode. Mix a color, name it, and challenge a friend. Then compare which adjustment each of you thought would fix it.\nLiam: You can also enter a specific hexadecimal color as the target. That turns a familiar design swatch into a small exercise in looking carefully.\nJohn: Mine's called Almost the Right Purple. I expect a large collection.",
+      "why_now": "Show HN introduced Color Matching Game December 20, 2026 at 02:41:07+00:00. It had 16 points and 10 comments at 2026-12-21T08:00:05.893478+00:00. The primary page was updated December 20 and documents free play, daily challenges and creating a named color challenge.",
+      "why_early": "The fresh introduction provides a concrete browser interaction for blending digital paints and comparing the result with a target. Its numerical score is an application measure; the excerpt does not establish physical pigment simulation, display calibration or a validated perceptual test.",
+      "watch_next": "Small user trials comparing how people adjust mixtures and understand the score across different screens.",
+      "id": "story-3098b63f923a",
+      "number": 8,
+      "category": "Offbeat browser play",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://colormatchinggame.app",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50972852",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-20T02:41:07+00:00",
+          "observed_at": "2026-12-21T08:00:05.893478+00:00",
+          "url": "https://colormatchinggame.app",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 16,
+            "comments": 10,
+            "url": "https://news.ycombinator.com/item?id=50972852"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-21T08:00:05.893478+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "Mara: Thanks to Intelligrit, this episode's sponsor, for supporting these practical explorations. There's more to investigate after the break. Find out more at intelligrit dot com."
+  }
+}
