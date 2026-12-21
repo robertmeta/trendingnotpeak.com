@@ -1,595 +1,685 @@
 WEBVTT
 
-00:00.000 --> 00:04.619
-John: We closed a show with a mountain. Turns out we
+00:00.000 --> 00:04.870
+John: This is Trending Not Peak, Week in Review for Sunday,
 
-00:04.619 --> 00:09.237
-John: buried the lead. I'm John, with Liam and Mara. This
+00:04.870 --> 00:09.740
+John: December 20. I'm John, with Liam and Mara. We checked
 
-00:09.237 --> 00:13.856
-John: is Trending Not Peak, Week in Review for Sunday, December
+00:09.740 --> 00:14.611
+John: back on this week's picks. Which ones kept people talking?
 
-00:13.856 --> 00:18.475
-John: 20. AI helped write this. Our voices are synthetic. Sources
+00:14.611 --> 00:19.481
+John: AI helped write the show. Our voices are synthetic. Sources
 
-00:18.475 --> 00:21.246
+00:19.481 --> 00:22.403
 John: at trending not peak dot com.
 
-00:21.246 --> 00:24.320
-Liam: We covered the Welsh mountains on Friday, and by Saturday
+00:22.403 --> 00:25.736
+Liam: On Monday we talked about Open Water. It's a short
 
-00:24.320 --> 00:27.395
-Liam: the post picked up more than half again as many
+00:25.736 --> 00:29.069
+Liam: film where you follow a humpback whale down past a
 
-00:27.395 --> 00:29.854
-Liam: likes. Why did we save that for last?
+00:29.069 --> 00:32.401
+Liam: reef to a shipwreck. The whole time you're watching, your
 
-00:29.854 --> 00:33.283
-Mara: Because it sounded like a joke. Could you fit the
+00:32.401 --> 00:34.068
+Liam: browser is drawing the ocean.
 
-00:33.283 --> 00:36.712
-Mara: Brecon Beacons inside the Grand Canyon? Then I hear myself
+00:34.068 --> 00:37.710
+John: On Monday I joked about rebuilding the ocean before lunch.
 
-00:36.712 --> 00:38.084
-Mara: asking, which way up?
+00:37.710 --> 00:41.353
+John: Turns out the people who made the film have a
 
-00:38.084 --> 00:43.030
-John: Exactly. The mountains earned a better spot. You could join
+00:41.353 --> 00:44.995
+John: challenge on their project page that's pretty close to that.
 
-00:43.030 --> 00:45.997
-John: that argument halfway through a sentence.
+00:44.995 --> 00:47.670
+Mara: They give you a shot list. You hand it to
 
-00:45.997 --> 00:49.354
-Mara: Before we give the mountain the whole show, remember the
+00:47.670 --> 00:50.345
+Mara: a coding assistant, keep the original pictures and code out
 
-00:49.354 --> 00:52.711
-Mara: whale? We covered Open Water on Monday. By Tuesday the
+00:50.345 --> 00:53.021
+Mara: of sight, and see what it comes up with. There
 
-00:52.711 --> 00:55.732
-Mara: announcement picked up over half as many likes again.
+00:53.021 --> 00:55.696
+Mara: are eight points in the film where you can put
 
-00:55.732 --> 00:59.485
-John: I remember the shipwreck. It took me a second to
+00:55.696 --> 00:57.301
+Mara: the two versions side by side.
 
-00:59.485 --> 01:03.237
-John: remember why we had a whale on a developer show.
+00:57.301 --> 01:00.911
+John: Now I'm wondering how many different ways a computer can
 
-01:03.237 --> 01:06.237
-Liam: The ocean was being drawn in real time in a
+01:00.911 --> 01:02.356
+John: get a whale wrong.
 
-01:06.237 --> 01:09.237
-Liam: browser. And you could read the code behind the scene.
+01:02.356 --> 01:05.512
+Liam: We spent Monday talking about how the film was made
 
-01:09.237 --> 01:13.310
-Mara: That's two scenic detours that kept drawing attention. Maybe we
+01:05.512 --> 01:08.668
+Liam: and completely missed that challenge. By Tuesday the film was
 
-01:13.310 --> 01:16.975
-Mara: keep filing the easiest stories to understand under dessert.
+01:08.668 --> 01:11.824
+Liam: catching up with our lead in likes. We had it
 
-01:16.975 --> 01:20.786
-John: There's a reason dessert gets its own menu. That whale
+01:11.824 --> 01:14.033
+Liam: all the way down at number six.
 
-01:20.786 --> 01:24.597
-John: got more of a second look than our Monday lead
+01:14.033 --> 01:15.942
+Mara: What did we put first on Monday?
 
-01:24.597 --> 01:24.978
-John: did.
+01:15.942 --> 01:20.431
+John: We opened with a research paper called Action Decision Models.
 
-01:24.978 --> 01:29.103
-Mara: We covered Undertone on Thursday. Two phones sending messages through
+01:20.431 --> 01:24.919
+John: Imagine you're watching an AI use a website. It opens
 
-01:29.103 --> 01:33.228
-Mara: sound. The thread had already taken off, and the discussion
+01:24.919 --> 01:29.408
+John: a menu, goes back, opens another menu, and it's no
 
-01:33.228 --> 01:34.879
-Mara: barely moved after that.
+01:29.408 --> 01:32.102
+John: closer to doing what you asked.
 
-01:34.879 --> 01:37.945
-John: We got to the party just in time to help
+01:32.102 --> 01:35.371
+Mara: During training, the system could look a few steps ahead
 
-01:37.945 --> 01:38.865
-John: with the chairs.
+01:35.371 --> 01:38.640
+Mara: and compare where different clicks led. They used those examples
 
-01:38.865 --> 01:43.017
-Liam: Undertone caught us late. I still like the story. Giving
+01:38.640 --> 01:41.909
+Mara: to teach the AI to choose. I can see why
 
-01:43.017 --> 01:46.754
-Liam: ourselves credit for spotting it early would be generous.
+01:41.909 --> 01:45.179
+Mara: we started there. When we chose it, the post about
 
-01:46.754 --> 01:50.030
-Liam: Here's one where we gave it top billing. We covered
+01:45.179 --> 01:48.121
+Mara: that paper was already well ahead of the film.
 
-01:50.030 --> 01:53.305
-Liam: Sakana Code on Wednesday and the repository added stars on
+01:48.121 --> 01:51.558
+Liam: By Tuesday the response to the research post had barely
 
-01:53.305 --> 01:56.581
-Liam: both of the next two days. That's the coding agent
+01:51.558 --> 01:54.994
+Liam: changed. Open Water had made up most of the difference.
 
-01:56.581 --> 01:57.891
-Liam: with the interchangeable parts.
+01:54.994 --> 01:58.692
+John: We were looking at how big the crowd was when
 
-01:57.891 --> 02:01.913
-John: I'll give you the win with a deduction. The biggest
+01:58.692 --> 02:02.020
+John: we got there. I'd swap those two stories now.
 
-02:01.913 --> 02:04.728
-John: jump in our readings came before Wednesday.
+02:02.020 --> 02:05.238
+Mara: Here's another one from Monday's show. Someone opened up an
 
-02:04.728 --> 02:08.394
-Mara: True. But we caught a second day of growth and
+02:05.238 --> 02:08.455
+Mara: IKEA air monitor and wired in a little circuit board
 
-02:08.394 --> 02:11.327
-Mara: then a third. Less each time, still moving.
+02:08.455 --> 02:11.673
+Mara: to correct the temperature reading. The person who built it
 
-02:11.327 --> 02:14.767
-Liam: That's the difference between seeing something first and catching it
+02:11.673 --> 02:14.247
+Mara: said they'd wrecked one monitor along the way.
 
-02:14.767 --> 02:18.207
-Liam: while there's still something happening. We did the second one.
+02:14.247 --> 02:18.426
+John: Which makes the obvious question pretty urgent. Do you have
 
-02:18.207 --> 02:21.690
-John: Put it down as a win. And please write down
+02:18.426 --> 02:19.679
+John: to open it?
 
-02:21.690 --> 02:25.173
-John: the day we got there. Otherwise every chart starts to
+02:19.679 --> 02:23.503
+Mara: Exactly. Somebody on Hacker News asked whether you could just
 
-02:25.173 --> 02:26.915
-John: look like a victory lap.
+02:23.503 --> 02:27.327
+Mara: use the wireless connection the monitor already has. On Tuesday
 
-02:26.915 --> 02:31.100
-John: Compare that with the browser research we covered first on
+02:27.327 --> 02:31.151
+Mara: evening the person who posted the project explained why that
 
-02:31.100 --> 02:35.285
-John: Monday. The one about an agent clicking perfectly reasonable buttons
+02:31.151 --> 02:34.975
+Mara: wouldn't solve the calibration problem. IKEA would have to let
 
-02:35.285 --> 02:39.469
-John: and getting nowhere. It came in with a lot of
+02:34.975 --> 02:36.887
+Mara: you change that setting wirelessly.
 
-02:39.469 --> 02:42.817
-John: attention and the post barely budged by Tuesday.
+02:36.887 --> 02:39.785
+Liam: Oh, I see. You can get a reading out of
 
-02:42.817 --> 02:47.030
-Liam: Action Decision Models. That was almost impossible to resist as
+02:39.785 --> 02:42.683
+Liam: the thing and still have no way of telling it
 
-02:47.030 --> 02:51.244
-Liam: an opening. Everybody knows the feeling of watching a computer
+02:42.683 --> 02:43.553
+Liam: the reading's wrong.
 
-02:51.244 --> 02:53.350
-Liam: make a mistake very deliberately.
+02:43.553 --> 02:47.314
+John: That's what we missed on Monday. We spent time on
 
-02:53.350 --> 02:56.612
-Mara: I think we fell for the size of the crowd
+02:47.314 --> 02:51.076
+John: where to attach the wires. Now I get why someone
 
-02:56.612 --> 02:59.873
-Mara: that was already there. Good explanation of a familiar problem.
+02:51.076 --> 02:53.709
+John: was willing to risk a second monitor.
 
-02:59.873 --> 03:02.156
-Mara: Weak call on where attention was heading.
+02:53.709 --> 02:57.137
+Mara: By Thursday there was another setting in the code. You
 
-03:02.156 --> 03:05.602
-Liam: And there's our Monday running order again. We led with
+02:57.137 --> 03:00.565
+Mara: could even set how often the sensor cleans its fan.
 
-03:05.602 --> 03:09.049
-Liam: the bigger number. The whale had the better day after.
+03:00.565 --> 03:04.639
+John: Tuesday's closer was Clackety. You type on a perfectly quiet
 
-03:09.049 --> 03:13.201
-John: When we covered shot-scraper video Monday, the pitch was simple.
+03:04.639 --> 03:08.713
+John: keyboard and this website plays the sound of an old
 
-03:13.201 --> 03:17.354
-John: An agent could leave you a recording of the browser
+03:08.713 --> 03:12.787
+John: mechanical keyboard. Or a duck, if that's the sort of
 
-03:17.354 --> 03:21.506
-John: doing the job. On that announcement, likes nearly doubled by
+03:12.787 --> 03:14.416
+John: office you work in.
 
-03:21.506 --> 03:21.922
-John: Tuesday.
+03:14.416 --> 03:17.465
+Liam: The first question I saw on Hacker News was where
 
-03:21.922 --> 03:25.721
-Mara: Good call. The demo was the whole pitch. You could
+03:17.465 --> 03:20.515
+Liam: the sounds came from. Then somebody pointed out that the
 
-03:25.721 --> 03:29.520
-Mara: see the difference between a working button and a very
+03:20.515 --> 03:23.564
+Liam: whole pleasure of a mechanical keyboard is the feel of
 
-03:29.520 --> 03:31.420
-Mara: confident paragraph about a button.
+03:23.564 --> 03:24.174
+Liam: the keys.
 
-03:31.420 --> 03:34.606
-Mara: We covered the VS Code handoff on Wednesday. Leave your
+03:24.174 --> 03:27.859
+Mara: And someone who actually owns one was playing with Clackety
 
-03:34.606 --> 03:37.792
-Mara: desk, pick up the same agent session on your phone.
+03:27.859 --> 03:31.544
+Mara: anyway. Their complaint was that the space bar sounded too
 
-03:37.792 --> 03:40.979
-Mara: By Thursday the release post gained more than half again
+03:31.544 --> 03:31.913
+Mara: loud.
 
-03:40.979 --> 03:41.935
-Mara: as many likes.
+03:31.913 --> 03:35.775
+John: See, I love that. There's a person with the real
 
-03:41.935 --> 03:45.098
-Liam: I went back to the release notes. There's a patch
+03:35.775 --> 03:39.638
+John: thing, listening closely enough to have an opinion about the
 
-03:45.098 --> 03:48.261
-Liam: listed there now, one point one fifty-one point one. That
+03:39.638 --> 03:40.796
+John: fake space bar.
 
-03:48.261 --> 03:48.894
-Liam: came later.
+03:40.796 --> 03:43.956
+Liam: We mentioned a preview of the Chrome extension on Tuesday.
 
-03:48.894 --> 03:52.481
-John: So the patch gets no credit for Thursday. And for
+03:43.956 --> 03:47.116
+Liam: Later that morning the creator posted a new address and
 
-03:52.481 --> 03:56.068
-John: all we know people were excited about something else in
+03:47.116 --> 03:50.276
+Liam: explained how to use those sounds on other sites. At
 
-03:56.068 --> 03:56.785
-John: the release.
+03:50.276 --> 03:53.436
+Liam: the time, the extension was still waiting for store approval.
 
-03:56.785 --> 04:00.189
-Mara: Fair. I'd give us the release. I'll give you the
+03:53.436 --> 03:56.650
+Mara: The thread barely grew after our show. I'd still put
 
-04:00.189 --> 04:01.550
-Mara: asterisk on the phone.
+03:56.650 --> 03:59.865
+Mara: Clackety last. It gave us a good ending. We'd have
 
-04:01.550 --> 04:05.378
-Liam: Then there's the duck. We covered Clackety on Tuesday, the
+03:59.865 --> 04:03.079
+Mara: been wrong to call it the start of a trend.
 
-04:05.378 --> 04:09.206
-Liam: website that lets a quiet keyboard sound mechanical. Or, for
+04:03.079 --> 04:06.177
+Liam: Wednesday's lead was Sakana Code. It's a coding assistant you
 
-04:09.206 --> 04:13.035
-Liam: reasons I respect, like a duck. On Hacker News the
+04:06.177 --> 04:09.274
+Liam: can take apart. If you like the way it writes
 
-04:13.035 --> 04:16.097
-Liam: thread gained just a little ground by Wednesday.
+04:09.274 --> 04:12.372
+Liam: code but prefer your own tools, you can swap those
 
-04:16.097 --> 04:20.375
-John: If we're keeping score, that's a miss. I remember the
+04:12.372 --> 04:15.469
+Liam: in. People kept starring the project on GitHub for the
 
-04:20.375 --> 04:24.653
-John: duck better than half the things we gave ten times
+04:15.469 --> 04:16.398
+Liam: next two days.
 
-04:24.653 --> 04:25.508
-John: the explanation.
+04:16.398 --> 04:19.676
+Mara: The biggest jump came before our show. I still think
 
-04:25.508 --> 04:28.136
-Mara: You just made the case for putting it at the
+04:19.676 --> 04:22.954
+Mara: we got there in time, because later that night someone
 
-04:28.136 --> 04:30.764
-Mara: end of the show. I thought the whole point of
+04:22.954 --> 04:26.232
+Mara: filed a report about two everyday tools that couldn't do
 
-04:30.764 --> 04:33.391
-Mara: that slot was giving somebody a story to retell at
+04:26.232 --> 04:29.509
+Mara: their jobs. The GitHub command line and Docker would both
 
-04:33.391 --> 04:33.654
-Mara: lunch.
+04:29.509 --> 04:31.476
+Mara: quit before they even got started.
 
-04:33.654 --> 04:38.163
-John: Absolutely. I'd put it there again. I'd also take the
+04:31.476 --> 04:33.070
+John: What stopped them?
 
-04:38.163 --> 04:39.966
-John: loss on the trend.
+04:33.070 --> 04:36.148
+Mara: Sakana keeps the assistant in a restricted part of the
 
-04:39.966 --> 04:43.963
-Mara: One more quiet one. We covered the IKEA air monitor
+04:36.148 --> 04:39.227
+Mara: computer. Those tools were trying to read their own sign-in
 
-04:43.963 --> 04:47.960
-Mara: modification on Monday. The headline for us was fixing the
+04:39.227 --> 04:41.381
+Mara: information, and they couldn't get to it.
 
-04:47.960 --> 04:51.958
-Mara: temperature reading. By Wednesday the discussion gained less ground each
+04:41.381 --> 04:44.477
+Liam: On Friday a contributor proposed making an exception for a
 
-04:51.958 --> 04:52.357
-Mara: day.
+04:44.477 --> 04:47.573
+Liam: short list of commands. I wouldn't count that as a
 
-04:52.357 --> 04:54.439
-Liam: And when we went back to the project?
+04:47.573 --> 04:49.741
+Liam: fix people have in their hands yet.
 
-04:54.439 --> 04:57.777
-Mara: Thursday's code added a setting for how often the fan
+04:49.741 --> 04:53.863
+John: On Wednesday I asked if I'd wind up spending my
 
-04:57.777 --> 05:01.114
-Mara: gets cleaned. That detail made me laugh. We left this
+04:53.863 --> 04:57.986
+John: weekends maintaining the thing. I'd say we picked a pretty
 
-05:01.114 --> 05:04.452
-Mara: thing on the workbench and somebody was already thinking about
+04:57.986 --> 04:58.810
+John: good question.
 
-05:04.452 --> 05:04.786
-Mara: maintenance.
+04:58.810 --> 05:03.047
+Liam: Thanks to Intelligrit for sponsoring Trending Not Peak. You can
 
-05:04.786 --> 05:08.525
-John: That's a much better defense of the pick than the
+05:03.047 --> 05:07.284
+Liam: find them at intelligrit dot com. Now, back to Wednesday's
 
-05:08.525 --> 05:12.265
-John: size of the thread. A very specific problem with somebody
+05:07.284 --> 05:07.708
+Liam: show.
 
-05:12.265 --> 05:16.005
-John: still working on it. The discussion had slowed down by
+05:07.708 --> 05:10.688
+Mara: Remember the update to VS Code, the editor we talked
 
-05:16.005 --> 05:18.997
-John: the time the fan got its own schedule.
+05:10.688 --> 05:13.667
+Mara: about on Wednesday? You could start a coding job at
 
-05:18.997 --> 05:23.468
-Liam: Thanks to Intelligrit, our sponsor, for backing Trending Not Peak.
+05:13.667 --> 05:16.647
+Mara: your desk, head out, and pick up the conversation on
 
-05:23.468 --> 05:27.939
-Liam: Find them at intelligrit dot com. Now, the one that
+05:16.647 --> 05:18.136
+Mara: your phone through GitHub Mobile.
 
-05:27.939 --> 05:29.280
-Liam: split the room.
+05:18.136 --> 05:23.126
+John: With one important detail. Leave the computer on. It's still
 
-05:29.280 --> 05:32.887
-Liam: We covered LocalGPT on Thursday. A phone front end for
+05:23.126 --> 05:24.622
+John: doing the work.
 
-05:32.887 --> 05:36.495
-Liam: a model on your computer. On Hacker News the thread
+05:24.622 --> 05:27.905
+Liam: The release announcement kept getting attention into Thursday. How much
 
-05:36.495 --> 05:39.381
-Liam: score was flat the next morning. Bad pick?
+05:27.905 --> 05:30.530
+Liam: of that was down to the phone feature?
 
-05:39.381 --> 05:42.125
-John: For momentum? Yes.
+05:30.530 --> 05:33.471
+Mara: That's a tough one. Have you seen the length of
 
-05:42.125 --> 05:45.644
-Mara: Hang on. We went back to the repository. By Saturday
+05:33.471 --> 05:34.353
+Mara: those release notes?
 
-05:45.644 --> 05:49.162
-Mara: the project had added tools for the model to read
+05:34.353 --> 05:37.816
+Liam: Fair point. And by Saturday Microsoft added a security update
 
-05:49.162 --> 05:49.866
-Mara: past chats.
+05:37.816 --> 05:41.279
+Liam: to the release notes. If you read the page today,
 
-05:49.866 --> 05:55.037
-Liam: LocalGPT split the room. We caught a project moving, but
+05:41.279 --> 05:44.742
+Liam: that's right at the top. It came too late to
 
-05:55.037 --> 05:56.588
-Liam: the conversation stalled.
+05:44.742 --> 05:45.781
+Liam: explain Thursday's response.
 
-05:56.588 --> 05:59.940
-Liam: On Thursday we covered Raven One. It grades the whole
+05:45.781 --> 05:49.818
+John: I'll give us credit for spotting a release people cared
 
-05:59.940 --> 06:03.293
-Liam: trail of things an agent did, right down to the
+05:49.818 --> 05:53.855
+John: about. Which part they cared about is still a guess.
 
-06:03.293 --> 06:06.645
-Liam: tools it called. By Friday likes on the announcement rose
+05:53.855 --> 05:57.027
+Liam: On Thursday we talked about another way to take your
 
-06:06.645 --> 06:09.998
-Liam: by more than half. That goes in the win column.
+05:57.027 --> 06:00.199
+Liam: computer with you. LocalGPT lets you chat on your phone
 
-06:09.998 --> 06:13.955
-John: Read the small print on our win. What did it
+06:00.199 --> 06:03.371
+Liam: with an AI model running on your own machine at
 
-06:13.955 --> 06:15.142
-John: cost to use?
+06:03.371 --> 06:03.689
+Liam: home.
 
-06:15.142 --> 06:18.171
-Mara: Free through the end of December was the offer. And
+06:03.689 --> 06:06.648
+Mara: The part that had people comparing notes early on was
 
-06:18.171 --> 06:20.593
-Mara: yes, that was right there in the announcement.
+06:06.648 --> 06:09.607
+Mara: how you connect the two. One reader wanted to know
 
-06:20.593 --> 06:24.578
-John: The offer got a good slot in our story too.
+06:09.607 --> 06:12.567
+Mara: why there was an extra program in the middle when
 
-06:24.578 --> 06:28.563
-John: I still think it counts. I just wouldn't award us
+06:12.567 --> 06:14.935
+Mara: some apps can talk straight to the computer.
 
-06:28.563 --> 06:32.150
-John: a medal for discovering that people like free things.
+06:14.935 --> 06:18.670
+John: Later on Thursday, someone who already uses a phone to
 
-06:32.150 --> 06:36.159
-Mara: That makes Thursday's actual lead interesting. We covered the small
+06:18.670 --> 06:22.406
+John: work with a coding assistant brought up sending files straight
 
-06:36.159 --> 06:40.168
-Mara: version of MolmoWeb first. An agent that runs in a
+06:22.406 --> 06:26.142
+John: from the phone. You've got a photo or a document
 
-06:40.168 --> 06:44.177
-Mara: browser with eight gigabytes of graphics memory. By Friday the
+06:26.142 --> 06:29.877
+John: right there on the phone. Why go back to your
 
-06:44.177 --> 06:46.983
-Mara: announcement grew much more slowly than Raven’s.
+06:29.877 --> 06:31.371
+John: desk to send it?
 
-06:46.983 --> 06:50.289
-Liam: I remember the eight gigabytes. A listener could hear that
+06:31.371 --> 06:34.207
+Liam: Yet the score on Hacker News was the same on
 
-06:50.289 --> 06:53.594
-Liam: and immediately know whether their computer was in the running.
+06:34.207 --> 06:37.042
+Liam: Friday morning as it was on Thursday. Did we get
 
-06:53.594 --> 06:57.235
-John: Which is a perfectly good reason to lead with it.
+06:37.042 --> 06:37.893
+Liam: there too late?
 
-06:57.235 --> 07:00.876
-John: We just gave the bigger headline to the smaller move.
+06:37.893 --> 06:41.190
+Mara: To that discussion, probably. But the code kept changing. By
 
-07:00.876 --> 07:04.119
-Liam: Two for two on rising posts, then. Half credit for
+06:41.190 --> 06:44.488
+Mara: Saturday the project had added tools for the model to
 
-07:04.119 --> 07:05.416
-Liam: how we ordered them.
+06:44.488 --> 06:47.785
+Mara: find and read earlier chats. So now there's a way
 
-07:05.416 --> 07:09.917
-John: Tuesday we covered MiniMax Code. Same model, eight different ways
+06:47.785 --> 06:51.082
+Mara: for it to look up that conversation where you worked
 
-07:09.917 --> 07:14.418
-John: of running it. By Wednesday the research post added about
+06:51.082 --> 06:52.401
+Mara: something out last week.
 
-07:14.418 --> 07:18.920
-John: a quarter more likes. I'm calling that a solid pick.
+06:52.401 --> 06:55.910
+John: I'd have marked that one down as a miss on
 
-07:18.920 --> 07:21.886
-Mara: The line I remember is that the best scores were
+06:55.910 --> 06:59.068
+John: Friday. I'm glad we went back to the code.
 
-07:21.886 --> 07:24.852
-Mara: close and the amount of text the systems chewed through
+06:59.068 --> 07:02.301
+Mara: We closed Thursday's show with Undertone. It lets two phones
 
-07:24.852 --> 07:26.335
-Mara: was all over the place.
+07:02.301 --> 07:05.535
+Mara: trade messages when you're out of cell range. One phone
 
-07:26.335 --> 07:29.491
-Liam: We could've turned that into a horse race. Which setup
+07:05.535 --> 07:08.768
+Mara: plays a sound and the microphone on the other picks
 
-07:29.491 --> 07:29.807
-Liam: won?
+07:08.768 --> 07:09.415
+Mara: it up.
 
-07:29.807 --> 07:34.140
-John: Yes, and I'd have forgotten the answer by breakfast. The
+07:09.415 --> 07:13.021
+John: The thing I remember from Thursday is how slowly you
 
-07:34.140 --> 07:38.474
-John: possibility of paying very different bills for similar scores is
+07:13.021 --> 07:15.184
+John: can send a message that way.
 
-07:38.474 --> 07:40.207
-John: the bit that stuck.
+07:15.184 --> 07:18.064
+Mara: That came up early in the discussion too. Someone asked
 
-07:40.207 --> 07:43.929
-Mara: Same morning, we covered the change to LangSmith Chat. Give
+07:18.064 --> 07:20.944
+Mara: if you could get devices around the house talking to
 
-07:43.929 --> 07:47.650
-Mara: it a continuing assignment instead of asking a question once.
+07:20.944 --> 07:23.825
+Mara: each other like that. The developer pointed out how slow
 
-07:47.650 --> 07:51.372
-Mara: In likes, the announcement gained about a quarter by Wednesday.
+07:23.825 --> 07:26.705
+Mara: it was and said you could still hear some of
 
-07:51.372 --> 07:54.515
-Liam: Pretty much the same relative move as MiniMax. Why do
+07:26.705 --> 07:27.569
+Mara: those high sounds.
 
-07:54.515 --> 07:57.029
-Liam: I remember the first one so much better?
+07:27.569 --> 07:30.767
+Liam: Then on Saturday someone planning a trip asked whether traffic
 
-07:57.029 --> 08:01.164
-John: Because on a week like this, saying the assistant can
+07:30.767 --> 07:33.965
+Liam: noise would drown out a message. The developer said they'd
 
-08:01.164 --> 08:04.472
-John: keep working practically counts as the weather report.
+07:33.965 --> 07:37.163
+Liam: tried to filter it out and thought it held up
 
-08:04.472 --> 08:07.975
-Mara: Fair criticism of our lineup. A respectable call on interest.
+07:37.163 --> 07:37.802
+Liam: pretty well.
 
-08:07.975 --> 08:11.478
-Mara: We also gave people a lot of very similar names
+07:37.802 --> 07:41.774
+John: I'd be interested to hear how that trip went. So
 
-08:11.478 --> 08:13.230
-Mara: to hold in their heads.
+07:41.774 --> 07:44.157
+John: far we've got the developer's impression.
 
-08:13.230 --> 08:16.573
-Mara: We covered Whiteboard on Friday. By Saturday the comment count
+07:44.157 --> 07:46.965
+Mara: And I think that travel question makes the case for
 
-08:16.573 --> 08:19.916
-Mara: grew faster than the score on Hacker News. Remember the
+07:46.965 --> 07:49.774
+Mara: picking this story. You can explain sound waves all day.
 
-08:19.916 --> 08:22.925
-Mara: question about that guided tour of a code change?
+07:49.774 --> 07:52.582
+Mara: What I want to know is whether the person next
 
-08:22.925 --> 08:26.028
-John: Who shows you the bit the tour guide left out?
+07:52.582 --> 07:55.390
+Mara: to me can get my message when neither of us
 
-08:26.028 --> 08:30.399
-Mara: Right. Good pick because that question works even if you
+07:55.390 --> 07:56.233
+Mara: has a signal.
 
-08:30.399 --> 08:33.895
-Mara: never open Whiteboard. Every reviewer knows that feeling.
+07:56.233 --> 07:59.456
+Liam: We came to Undertone late. Most of the rush on
 
-08:33.895 --> 08:37.161
-Liam: One that broke through for me was the audit paper
+07:59.456 --> 08:02.680
+Liam: Hacker News was over by Thursday. If we'd stopped at
 
-08:37.161 --> 08:40.427
-Liam: we covered Wednesday. By Thursday the post picked up more
+08:02.680 --> 08:05.904
+Liam: the score, we'd have missed the best part of that
 
-08:40.427 --> 08:43.693
-Liam: than half again as many likes. This was the proposal
+08:05.904 --> 08:06.226
+Liam: conversation.
 
-08:43.693 --> 08:46.959
-Liam: for an outside auditor's agent working inside an AI company.
+08:06.226 --> 08:09.123
+Liam: On Friday's show we talked about Whiteboard. Say a coworker
 
-08:46.959 --> 08:50.688
-Mara: The outsider gets to ask the questions. The company still
+08:09.123 --> 08:12.021
+Liam: sends you a big code change to review. They give
 
-08:50.688 --> 08:54.417
-Mara: controls the building. You can hear the tension in that
+08:12.021 --> 08:14.918
+Liam: you a diagram of how it works, and you can
 
-08:54.417 --> 08:56.655
-Mara: before anybody says the word infrastructure.
+08:14.918 --> 08:17.815
+Liam: click on a box to see the exact lines of
 
-08:56.655 --> 09:00.921
-John: Good call. And I'm glad we described it as a
+08:17.815 --> 08:18.974
+Liam: code they're talking about.
 
-09:00.921 --> 09:05.187
-John: proposal. An interesting argument can catch on well before anybody
+08:18.974 --> 08:22.498
+John: I liked the diagram. I had a problem with the
 
-09:05.187 --> 09:07.320
-John: agrees to live by it.
+08:22.498 --> 08:26.021
+John: tour guide. If my coworker picks every stop on that
 
-09:07.320 --> 09:11.197
-Mara: Also on Wednesday we covered Liquid's model for little decisions,
+08:26.021 --> 08:29.544
+John: tour, how do I find the part they left out?
 
-09:11.197 --> 09:15.074
-Mara: like which department gets a message. By Thursday the announcement
+08:29.544 --> 08:33.105
+Mara: That was our question on Friday. One of the first
 
-09:15.074 --> 09:17.788
-Mara: gained nearly half again as many likes.
+08:33.105 --> 08:36.665
+Mara: replies on Hacker News was about how nice the diagrams
 
-09:17.788 --> 09:23.003
-John: I know the one. An inexpensive wrong department is still
+08:36.665 --> 08:40.226
+Mara: looked. As more people joined in, the conversation turned to
 
-09:23.003 --> 09:24.568
-John: the wrong department.
+08:40.226 --> 08:43.786
+Mara: the headline. It promised help reviewing ten thousand lines of
 
-09:24.568 --> 09:27.249
-Liam: You got your line back in. Can you remember the
+08:43.786 --> 08:47.347
+Mara: code. Why was anyone being asked to read that much
 
-09:27.249 --> 09:28.322
-Liam: name of the model?
+08:47.347 --> 08:48.415
+Mara: in one sitting?
 
-09:28.322 --> 09:31.219
-John: I'm going to exercise my right to look at the
+08:48.415 --> 08:51.670
+John: I'd be asking why you didn't send me the first
 
-09:31.219 --> 09:31.799
-John: running order.
+08:51.670 --> 08:53.298
+John: hundred lines a week ago.
 
-09:31.799 --> 09:35.611
-Mara: D one point three. That's a win on the direction
+08:53.298 --> 08:56.742
+Mara: On Friday afternoon a founder explained how teams can split
 
-09:35.611 --> 09:39.423
-Mara: of travel. And a useful reminder that sometimes the example
+08:56.742 --> 09:00.185
+Mara: a big feature into smaller reviews. You get one diagram
 
-09:39.423 --> 09:42.472
-Mara: gets remembered long after the name goes missing.
+09:00.185 --> 09:03.629
+Mara: of the whole thing and then go through the pieces
 
-09:42.472 --> 09:47.387
-John: It was Wednesday. I stand by the department. I withdraw
+09:03.629 --> 09:03.973
+Mara: separately.
 
-09:47.387 --> 09:51.318
-John: any claim to have remembered a decimal point.
+09:03.973 --> 09:06.954
+Liam: Oh, that's the part I wish we'd put in the
 
-09:51.318 --> 09:54.966
-Liam: Last one. We covered Molmo 3 at the top of
+09:06.954 --> 09:09.935
+Liam: show. If I get six small changes from you, I
 
-09:54.966 --> 09:58.614
-Liam: Friday’s show. By Saturday the announcement got a modest lift.
+09:09.935 --> 09:12.916
+Liam: can read each one and still have no idea how
 
-09:58.614 --> 10:02.262
-Liam: The mountain post started behind it on likes and finished
+09:12.916 --> 09:13.810
+Liam: they fit together.
 
-10:02.262 --> 10:02.627
-Liam: ahead.
+09:13.810 --> 09:17.438
+John: And somebody asked what happens when a box in the
 
-10:02.627 --> 10:06.475
-John: We spent our best slot on fine-tuning and hid a
+09:17.438 --> 09:21.066
+John: diagram needs to point at several different files. The founder
 
-10:06.475 --> 10:08.399
-John: whole mountain at the back.
+09:21.066 --> 09:23.243
+John: said it can do that too.
 
-10:08.399 --> 10:12.129
-Mara: I stand by covering the model. I’m giving our running
+09:23.243 --> 09:26.164
+Mara: That was a good pick. I think the readers did
 
-10:12.129 --> 10:13.248
-Mara: order a C.
+09:26.164 --> 09:29.085
+Mara: a better job than we did of explaining who'd use
 
-10:13.248 --> 10:17.325
-Mara: The mountains earned a better spot. Undertone caught us late.
+09:29.085 --> 09:29.377
+Mara: it.
 
-10:17.325 --> 10:21.402
-Mara: LocalGPT split the room. My grade for us? Pretty good
+09:29.377 --> 09:32.923
+John: Now, what was big enough to get the first spot
 
-10:21.402 --> 10:25.479
-Mara: taste, questionable timing. That's Trending Not Peak. The stories and
+09:32.923 --> 09:33.632
+John: on Friday?
 
-10:25.479 --> 10:29.556
-Mara: our original calls are at trending not peak dot com.
+09:33.632 --> 09:36.530
+Mara: We led with Molmo 3. It's an AI model that
+
+09:36.530 --> 09:39.427
+Mara: can point to part of a picture. The news was
+
+09:39.427 --> 09:42.325
+Mara: that the team had put out code to teach it
+
+09:42.325 --> 09:45.222
+Mara: with your own examples. Say you have a pile of
+
+09:45.222 --> 09:48.120
+Mara: inspection photos and you want it to pick out a
+
+09:48.120 --> 09:49.568
+Mara: particular part in each one.
+
+09:49.568 --> 09:53.073
+Liam: The post did get some more attention. When we checked
+
+09:53.073 --> 09:55.877
+Liam: on Saturday, though, something else had overtaken it.
+
+09:55.877 --> 09:58.987
+John: Please tell me it was the mountains.
+
+09:58.987 --> 10:02.062
+Liam: It was. We closed Friday's show with a question from
+
+10:02.062 --> 10:05.137
+Liam: Simon Willison. Could you fit the Brecon Beacons, a mountain
+
+10:05.137 --> 10:08.212
+Liam: range in Wales, inside the Grand Canyon? He made a
+
+10:08.212 --> 10:11.287
+Liam: map where you can pick up the mountains and turn
+
+10:11.287 --> 10:13.439
+Liam: them around to see if they'll fit.
+
+10:13.439 --> 10:15.795
+Mara: You can even turn them upside down.
+
+10:15.795 --> 10:19.700
+John: On Friday I was quite firm about starting right side
+
+10:19.700 --> 10:21.652
+John: up. I take it back.
+
+10:21.652 --> 10:24.868
+Liam: The Molmo announcement had more likes when we checked on
+
+10:24.868 --> 10:28.084
+Liam: Friday. But the mountain post had passed it by Saturday.
+
+10:28.084 --> 10:30.743
+Mara: I think we made the same mistake we made on
+
+10:30.743 --> 10:33.403
+Mara: Monday with the whale. We treated the thing you could
+
+10:33.403 --> 10:36.063
+Mara: picture right away as a little treat for people who
+
+10:36.063 --> 10:37.127
+Mara: stayed to the end.
+
+10:37.127 --> 10:40.906
+John: Imagine if we'd opened Friday with, "Which way up would
+
+10:40.906 --> 10:44.685
+John: you put the Brecon Beacons in the Grand Canyon?" I'd
+
+10:44.685 --> 10:46.196
+John: stay for the answer.
+
+10:46.196 --> 10:49.865
+Mara: The whale deserved a better spot. We got to Undertone
+
+10:49.865 --> 10:53.534
+Mara: late. And with Whiteboard, the readers asked the better question.
+
+10:53.534 --> 10:57.202
+Mara: That's Trending Not Peak. You can find each day's stories
+
+10:57.202 --> 11:00.871
+Mara: at trending not peak dot com. Thanks for catching up
+
+11:00.871 --> 11:01.605
+Mara: with us.

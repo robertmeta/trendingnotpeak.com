@@ -67,7 +67,7 @@ def validate_chapters(data, episode):
         raise ValueError('The first chapter must start at zero')
 
 
-def episode_description(episode, url):
+def episode_description(episode, url, *, video_url=None, originals=None):
     """Keep both RSS fields within YouTube's limit, including markup and URLs."""
     for story in episode['stories']:
         for source in story['sources']:
@@ -79,12 +79,17 @@ def episode_description(episode, url):
     titles = [story['title'] for story in episode['stories']]
 
     def notes():
-        links = ''.join(
-            f'<li><a href="{escape(url + "#" + str(number), quote=True)}">'
-            f'{number:02d} · {escape(title)}</a></li>'
-            for number, title in enumerate(titles, 1))
-        return (f'<p>{len(titles)} stories. Tap one for its transcript, why we picked it, and source links:</p>'
-                f'<ul>{links}</ul>'
+        links = []
+        for number, title in enumerate(titles, 1):
+            original = (originals or {}).get(number)
+            extra = (f' <span>· <a href="{escape(original, quote=True)}">Original story</a></span>'
+                     if original else '')
+            links.append(f'<li><a href="{escape(url + "#" + str(number), quote=True)}">'
+                         f'{number:02d} · {escape(title)}</a>{extra}</li>')
+        watch = (f'<p><a href="{escape(video_url, quote=True)}">Watch the video edition</a> '
+                 '(MP4 with AI presenters)</p>' if video_url else '')
+        return (watch + f'<p>{len(titles)} stories. Tap one for its transcript, why we picked it, and source links:</p>'
+                f'<ul>{"".join(links)}</ul>'
                 f'<p><a href="{escape(transcript_url, quote=True)}">Full transcript</a> · '
                 f'<a href="{escape(url, quote=True)}">All story details and sources</a></p>')
 
@@ -105,7 +110,7 @@ def episode_description(episode, url):
     raise ValueError('Shortened episode notes still exceed the YouTube description limit')
 
 
-def build_feed(site, podcast, episodes, chapter_dates):
+def build_feed(site, podcast, episodes, chapter_dates, *, video_lengths=None):
     """Build RSS with stable episode GUIDs and the actual hosted enclosures."""
     base = https_url(site['base_url'].rstrip('/'))
     cover = https_url(base + '/' + podcast['cover'])
@@ -150,6 +155,7 @@ def build_feed(site, podcast, episodes, chapter_dates):
         tag(image, name, value)
     seen = set()
     cdata = {}
+    archive = {(ep['date'], story.get('id')) for ep in episodes for story in ep['stories']}
     for episode in playable:
         day, audio = episode['date'], episode['audio']
         enclosure_url = https_url(audio['url'])
@@ -166,12 +172,27 @@ def build_feed(site, podcast, episodes, chapter_dates):
         tag(item, 'guid', 'urn:uuid:' + str(uuid.uuid5(uuid.NAMESPACE_URL, podcast['id'] + '/' + day)), isPermaLink='false')
         tag(item, 'pubDate', format_datetime(published(podcast['publications'][day])))
         # Some directories import content:encoded in preference to description.
-        value = episode_description(episode, episode_url)
+        video_bytes = (video_lengths or {}).get(day)
+        video_url = None
+        originals = {}
+        if video_bytes is not None:
+            if type(video_bytes) is not int or video_bytes <= 0:
+                raise ValueError('Video must have a positive byte count')
+            video_url = https_url(f'{base}/video/{day}.mp4')
+            for number, story in enumerate(episode['stories'], 1):
+                prior = story.get('follow_up', {}).get('previous_date')
+                if prior and story.get('id') and (prior, story['id']) in archive:
+                    originals[number] = base + '/' + prior.replace('-', '/') + '/#' + story['id']
+        value = episode_description(episode, episode_url, video_url=video_url, originals=originals)
         for name in ('description', f'{{{CONTENT}}}encoded'):
             marker = f'TNP_CDATA_{len(cdata)}_END'
             cdata[marker] = value
             tag(item, name, marker)
         tag(item, 'enclosure', url=enclosure_url, length=str(audio['bytes']), type='audio/mpeg')
+        if video_url:
+            alternate = tag(item, f'{{{PODCAST}}}alternateEnclosure', type='video/mp4',
+                            length=str(video_bytes), title='Video edition')
+            tag(alternate, f'{{{PODCAST}}}source', uri=video_url)
         tag(item, f'{{{ITUNES}}}duration', round(audio['duration_seconds']))
         tag(item, f'{{{ITUNES}}}explicit', str(podcast['explicit']).lower())
         tag(item, f'{{{ITUNES}}}episodeType', 'full')

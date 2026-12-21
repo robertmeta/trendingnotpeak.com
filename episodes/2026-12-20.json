@@ -1,123 +1,525 @@
 {
   "date": "2026-12-20",
   "title": "TNP - Week in Review - 2026-12-20",
-  "intro": "John: Which of this week's ideas deserves another afternoon? I'm John, with our host Liam and Mara. This is Trending Not Peak, Week in Review for Sunday, December 20. AI helped write this episode, and our voices are synthetic. Explore the stories at trending not peak dot com.",
-  "outro": "Mara: Explore Molmo 3 to adapt visual grounding, Whiteboard to review linked code changes, and DeepSeek Harness plugins to rerun YAML workflows. Next week, look for an example you can inspect and a result you can repeat. I'm Mara, with Liam and John. Thanks for listening to Trending Not Peak. The projects and sources are at trending not peak dot com.",
+  "intro": "John: This is Trending Not Peak, Week in Review for Sunday, December 20. I'm John, with Liam and Mara. We checked back on this week's picks. Which ones kept people talking? AI helped write the show. Our voices are synthetic. Sources at trending not peak dot com.",
+  "outro": "Mara: The whale deserved a better spot. We got to Undertone late. And with Whiteboard, the readers asked the better question. That's Trending Not Peak. You can find each day's stories at trending not peak dot com. Thanks for catching up with us.",
   "schema_version": 1,
   "audio": {
-    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-20-panel-v2.mp3",
-    "duration_seconds": 740.769433,
-    "bytes": 11854364,
-    "embedded_chapters": 11,
-    "sha256": "5922af6a6f0cb99e1b36bf398caede732877a845df4db3620a027e50806567c9"
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-20-report-card-v3.mp3",
+    "duration_seconds": 673.504762,
+    "bytes": 10778438,
+    "embedded_chapters": 14,
+    "sha256": "9f002b5ee77cfc4a7ad24d88aaeba1bea5cb45cd9bc8ad34b892552d346deb77"
   },
   "stories": [
     {
-      "title": "Give a vision model a task worth adapting",
-      "script": "Mara: First up, Molmo 3. We previously covered Molmo 3 on December 18, when we proposed locating components in equipment photographs. Interest in the fine-tuning announcement grew; independent adaptation results remain an open question.\nLiam: Our earlier bet was that a narrow visual task makes adaptation useful. Would you change that bet after looking back?\nMara: I'd make the acceptance condition sharper. Molmo 3 produces points and masks through dedicated heads. Ai2 has released fine-tuning code for the four-billion- and eight-billion-parameter models. An inspection-tool builder can adapt visual grounding, but the experiment should end with the region displayed correctly in the actual application.\nJohn: Friday's determined pointer still bothers me. If every training photograph contains the component, we've taught it that pointing somewhere is always a respectable answer.\nMara: Then tomorrow's experiment includes photographs where the component is absent, alongside held-out viewpoints. Compare the original and adapted model on the same images. Record misplaced regions and false detections separately.\nLiam: That's a more demanding test than a handful of attractive masks. What would persuade someone to keep using it?\nJohn: Less correction on their recurring photographs. Include the time spent preparing examples. Drawing masks for a week to save a minute deserves a fairly long payback calculation.\nMara: Fair. I'd start with a task that already repeats. Molmo 3 gives us an implementation to change, and a point or mask gives us an output we can inspect. Next week, I'd like to see someone publish both the improvement and the cases where adaptation made things worse.",
-      "why_now": "Ai2 announced fine-tuning code December 17, 2026. Announcement likes increased from 115 at 2026-12-18T08:00:05.941224+00:00 to 129 at 2026-12-19T08:00:06.340701+00:00, a gain of 14 in approximately 24 hours. Replies increased from 6 to 8 and views from 4343 to 5509. These measure attention to the announcement, not model usage. Two observations establish net change, not acceleration.",
-      "why_early": "Fine-tuning code is available for the 4B and 8B models, but independent adaptation results, training requirements and serving reliability remain unresolved. The full dataset release remains pending. No new capability release or independent evaluation is documented after Friday's coverage.",
-      "watch_next": "An external adaptation example reporting held-out pointing and segmentation results, including absent targets and unfamiliar viewpoints.",
-      "id": "story-34991e0aa722",
+      "title": "Monday · Open Water",
+      "script": "Liam: On Monday we talked about Open Water. It's a short film where you follow a humpback whale down past a reef to a shipwreck. The whole time you're watching, your browser is drawing the ocean.\nJohn: On Monday I joked about rebuilding the ocean before lunch. Turns out the people who made the film have a challenge on their project page that's pretty close to that.\nMara: They give you a shot list. You hand it to a coding assistant, keep the original pictures and code out of sight, and see what it comes up with. There are eight points in the film where you can put the two versions side by side.\nJohn: Now I'm wondering how many different ways a computer can get a whale wrong.\nLiam: We spent Monday talking about how the film was made and completely missed that challenge. By Tuesday the film was catching up with our lead in likes. We had it all the way down at number six.",
+      "why_now": "Dec 14–15. The announcement rose from 123 to 208 likes.",
+      "why_early": "The project also invites coding assistants to make their own version from a shot list. Eight checkpoints let viewers compare the results.",
+      "watch_next": "We gave a film with a clear technical hook too little space.",
+      "id": "story-50c9a86d7037",
       "number": 1,
-      "category": "Open multimodal AI",
+      "category": "Creative programming",
       "role": "anchor",
       "sources": [
         {
-          "url": "https://github.com/allenai/molmo3",
+          "url": "https://github.com/ivanfioravanti/open-water-webgpu",
           "kind": "source"
         },
         {
-          "url": "https://x.com/allen_ai/status/2133640478297845912",
-          "kind": "source"
+          "url": "https://x.com/ivanfioravanti/status/2132211056885788833",
+          "kind": "announcement"
         }
       ],
       "observations": [
         {
           "kind": "x",
-          "published_at": "2026-12-17T14:08:25-05:00",
-          "observed_at": "2026-12-19T08:00:06.340701+00:00",
-          "url": "https://github.com/allenai/molmo3",
+          "published_at": "2026-12-13T15:28:25-05:00",
+          "observed_at": "2026-12-14T08:00:02.701064+00:00",
+          "url": "https://x.com/ivanfioravanti/status/2132211056885788833",
           "metrics": {},
           "community": {
             "family": "x",
-            "score": 129,
-            "comments": 8,
-            "views": 5509,
-            "url": "https://x.com/allen_ai/status/2133640478297845912"
-          },
-          "momentum": {
-            "type": "measured_community_growth",
-            "hours": 24.0,
-            "baseline_at": "2026-12-18T08:00:05.941224+00:00",
-            "observed_at": "2026-12-19T08:00:06.340701+00:00",
-            "caveat": "Change in interest on one discussion. No inference of adoption."
+            "score": 123,
+            "comments": 11,
+            "views": 6006,
+            "url": "https://x.com/ivanfioravanti/status/2132211056885788833"
+          }
+        },
+        {
+          "kind": "x",
+          "published_at": "2026-12-13T15:28:25-05:00",
+          "observed_at": "2026-12-15T08:00:06.287307+00:00",
+          "url": "https://x.com/ivanfioravanti/status/2132211056885788833",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 208,
+            "comments": 14,
+            "views": 9893,
+            "url": "https://x.com/ivanfioravanti/status/2132211056885788833"
           }
         }
       ],
       "follow_up": {
-        "previous_date": "2026-12-18",
-        "what_changed": "Interest in the fine-tuning announcement grew; independent adaptation results remain an open question.",
-        "why_revisit": "The available code offers a concrete experiment, while increased attention warrants revisiting the distinction between adapting a model and improving a useful task."
+        "previous_date": "2026-12-14",
+        "what_changed": "the film was catching up with our lead",
+        "why_revisit": "We gave a film with a clear technical hook too little space."
       }
     },
     {
-      "title": "Can a review map survive leaving the guided tour?",
-      "script": "Liam: Next, Whiteboard brings us back to the enormous pull request. We previously covered Whiteboard on December 18, when we liked its links from diagrams into code and questioned what a walkthrough leaves out. The discussion grew, while review effectiveness remains unmeasured.\nJohn: My objection survives the weekend. A diagram can explain the happy path beautifully while the error handling quietly takes a holiday.\nMara: And the useful capability survives it too. Whiteboard turns a pull request into an interactive walkthrough. Diagrams link to underlying code; requirements and design decisions link to sources. Reviewers can comment on diagrams, pages or code lines and inspect agent traces.\nLiam: You both sound unchanged. Give me a test that could change somebody's mind.\nMara: Use a familiar change with a consequential error path. Have a reviewer use Whiteboard to review linked code changes, then ask a question the walkthrough didn't anticipate. Can they follow that question into the implementation?\nJohn: Let them choose the question. If the author supplies the diagram and the examination, we're mostly measuring hospitality.\nMara: Agreed. And compare what they discover with the complete diff. My bet is that the map helps someone begin investigating an unfamiliar change. I'd withdraw that bet if they stop investigating once the explanation feels coherent.\nJohn: That earns a narrower concession. I can see this helping a maintainer orient themselves, provided leaving the tour is easy.\nLiam: Next week's useful evidence would show the route a reviewer took to an unexpected finding. That would tell us more than another polished walkthrough.",
-      "why_now": "Whiteboard's December 17 Show HN discussion increased from 49 points and 19 comments at 2026-12-18T08:00:05.941224+00:00 to 62 points and 33 comments at 2026-12-19T08:00:06.340701+00:00. The approximately 24-hour gains were 13 points and 14 comments. This is discussion interest, not adoption or evidence of better reviews.",
-      "why_early": "The product remains beta. Linked explanations do not establish completeness or measured review effectiveness. Main-source publication is planned after security hardening, and self-hosting is alpha; the separate desktop component is described as open source.",
-      "watch_next": "A reviewer comparison testing whether an unfamiliar error path is found through the walkthrough and underlying diff.",
-      "id": "story-b652ad9178cd",
+      "title": "Monday · Action Decision Models",
+      "script": "Mara: What did we put first on Monday?\nJohn: We opened with a research paper called Action Decision Models. Imagine you're watching an AI use a website. It opens a menu, goes back, opens another menu, and it's no closer to doing what you asked.\nMara: During training, the system could look a few steps ahead and compare where different clicks led. They used those examples to teach the AI to choose. I can see why we started there. When we chose it, the post about that paper was already well ahead of the film.\nLiam: By Tuesday the response to the research post had barely changed. Open Water had made up most of the difference.\nJohn: We were looking at how big the crowd was when we got there. I'd swap those two stories now.",
+      "why_now": "Dec 14–15. The discovery post moved from 249 likes to 262.",
+      "why_early": "The whale film narrowed the gap with our opening story on choosing the next click in a browser.",
+      "watch_next": "We confused the size of the initial audience with room to grow.",
+      "id": "story-67e11641a481",
       "number": 2,
-      "category": "Code review tools",
+      "category": "AI agent research",
       "role": "story",
       "sources": [
         {
-          "url": "https://whiteboard.build",
+          "url": "https://www.alphaxiv.org/abs/2612.11711",
           "kind": "source"
         },
         {
-          "url": "https://news.ycombinator.com/item?id=50941287",
+          "url": "https://x.com/askalphaxiv/status/2132045070593618370",
+          "kind": "announcement"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-13T04:28:50-05:00",
+          "observed_at": "2026-12-14T08:00:02.701064+00:00",
+          "url": "https://x.com/askalphaxiv/status/2132045070593618370",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 249,
+            "comments": 10,
+            "views": 11213,
+            "url": "https://x.com/askalphaxiv/status/2132045070593618370"
+          }
+        },
+        {
+          "kind": "x",
+          "published_at": "2026-12-13T04:28:50-05:00",
+          "observed_at": "2026-12-15T08:00:06.287307+00:00",
+          "url": "https://x.com/askalphaxiv/status/2132045070593618370",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 262,
+            "comments": 11,
+            "views": 12652,
+            "url": "https://x.com/askalphaxiv/status/2132045070593618370"
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-14",
+        "what_changed": "the response to the research post had barely changed",
+        "why_revisit": "We confused the size of the initial audience with room to grow."
+      }
+    },
+    {
+      "title": "Monday · IKEA’s air monitor",
+      "script": "Mara: Here's another one from Monday's show. Someone opened up an IKEA air monitor and wired in a little circuit board to correct the temperature reading. The person who built it said they'd wrecked one monitor along the way.\nJohn: Which makes the obvious question pretty urgent. Do you have to open it?\nMara: Exactly. Somebody on Hacker News asked whether you could just use the wireless connection the monitor already has. On Tuesday evening the person who posted the project explained why that wouldn't solve the calibration problem. IKEA would have to let you change that setting wirelessly.\nLiam: Oh, I see. You can get a reading out of the thing and still have no way of telling it the reading's wrong.\nJohn: That's what we missed on Monday. We spent time on where to attach the wires. Now I get why someone was willing to risk a second monitor.\nMara: By Thursday there was another setting in the code. You could even set how often the sensor cleans its fan.",
+      "why_now": "Dec 14–16. Hacker News points were 126, 133 and 137. A Dec 17 commit added fan cleaning controls.",
+      "why_early": "The project author explained why wireless access alone would not let owners adjust calibration. A later change added a fan cleaning schedule.",
+      "watch_next": "The follow-up explained why the hardware modification mattered.",
+      "id": "story-3b4a005225e6",
+      "number": 3,
+      "category": "Hardware tinkering",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/tuct/alpstuga-esphome",
           "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50868134",
+          "kind": "original discussion"
+        },
+        {
+          "url": "https://github.com/tuct/alpstuga-esphome/commit/0224ef6a9279629f372889012260933c87f7422d",
+          "kind": "project update"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50870629",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50913016",
+          "kind": "reply"
         }
       ],
       "observations": [
         {
           "kind": "hacker_news",
-          "published_at": "2026-12-17T19:35:30+00:00",
-          "observed_at": "2026-12-19T08:00:06.340701+00:00",
-          "url": "https://whiteboard.build",
+          "published_at": "2026-12-12T18:35:46+00:00",
+          "observed_at": "2026-12-14T08:00:02.701064+00:00",
+          "url": "https://github.com/tuct/alpstuga-esphome",
           "metrics": {},
           "community": {
             "family": "hacker_news",
-            "score": 62,
-            "comments": 33,
-            "url": "https://news.ycombinator.com/item?id=50941287"
-          },
-          "momentum": {
-            "type": "measured_community_growth",
-            "hours": 24.0,
-            "baseline_at": "2026-12-18T08:00:05.941224+00:00",
-            "observed_at": "2026-12-19T08:00:06.340701+00:00",
-            "caveat": "Change in interest on one discussion. No inference of adoption."
+            "score": 126,
+            "comments": 48,
+            "url": "https://news.ycombinator.com/item?id=50868134"
+          }
+        },
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-12T18:35:46+00:00",
+          "observed_at": "2026-12-15T08:00:06.287307+00:00",
+          "url": "https://github.com/tuct/alpstuga-esphome",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 133,
+            "comments": 51,
+            "url": "https://news.ycombinator.com/item?id=50868134"
+          }
+        },
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-12T18:35:46+00:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://github.com/tuct/alpstuga-esphome",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 137,
+            "comments": 53,
+            "url": "https://news.ycombinator.com/item?id=50868134"
           }
         }
       ],
       "follow_up": {
-        "previous_date": "2026-12-18",
-        "what_changed": "The discussion grew, while review effectiveness remains unmeasured.",
-        "why_revisit": "The growing discussion gives a reason to refine Friday's proposed test of linked explanations against omitted behavior."
+        "previous_date": "2026-12-14",
+        "what_changed": "the person who posted the project explained why that wouldn't solve the calibration problem",
+        "why_revisit": "The follow-up explained why the hardware modification mattered."
       }
     },
     {
-      "title": "Give acoustic messaging an ordinary room",
-      "script": "John: Turning to sound, the phones are still allowed to talk. We previously covered Undertone on December 17, introducing its phone-to-phone messages through sound. Attention continued to grow, though the latest interval added much less than the earlier one.\nLiam: We proposed comparing a quiet room with ordinary conversation nearby. What makes that more than a party trick?\nMara: For a teacher or communication-tool developer, it makes the channel tangible. Open Undertone on two phones, allow microphone access and leave the app open. Public posts can pass between nearby devices without Wi-Fi or mobile data. Other phones can read and relay them.\nJohn: The word public is doing useful work there. I'd send invented text and concentrate on whether it arrives.\nMara: Exactly. The interface lists modes from one point five bytes per second for its longest-reach setting to about a hundred five with phones side by side. Some require stationary phones. There's also an audible melody mode.\nLiam: Would you start with the fastest?\nMara: I'd start with one short post and hold the mode fixed while changing distance. Then repeat with conversation nearby. After that, compare modes. Otherwise a successful delivery won't tell us which change helped.\nJohn: And repeat on a different pair of phones before designing the classroom around it. The speaker is part of the experiment, however sophisticated the software looks.\nMara: Yes. The next interesting contribution could be a simple delivery table that another classroom can reproduce. A small acoustic modem gives students something they can hear, move and measure.",
-      "why_now": "The Undertone Hacker News discussion rose from 36 points at 2026-12-16T08:00:05.726722+00:00 to 125 at 2026-12-19T08:00:06.340701+00:00, a net gain of 89 over approximately 72 hours. The recent interval rose only from 123 at 2026-12-18T08:00:05.941224+00:00 to 125 the next day. Thursday's coverage recorded 122 points and 33 comments at 2026-12-17T08:00:06.619618+00:00; the latest reading has 34 comments. Attention growth slowed across these observed intervals; this does not establish usage or a global peak.",
-      "why_early": "Independent range, delivery reliability and cross-device behavior remain unresolved. Public posts are readable and relayable. The available evidence does not establish the security of private messaging.",
-      "watch_next": "Two-phone public-message trials reporting delivery across distance, background noise and different speaker and microphone combinations.",
+      "title": "Tuesday · Clackety",
+      "script": "John: Tuesday's closer was Clackety. You type on a perfectly quiet keyboard and this website plays the sound of an old mechanical keyboard. Or a duck, if that's the sort of office you work in.\nLiam: The first question I saw on Hacker News was where the sounds came from. Then somebody pointed out that the whole pleasure of a mechanical keyboard is the feel of the keys.\nMara: And someone who actually owns one was playing with Clackety anyway. Their complaint was that the space bar sounded too loud.\nJohn: See, I love that. There's a person with the real thing, listening closely enough to have an opinion about the fake space bar.\nLiam: We mentioned a preview of the Chrome extension on Tuesday. Later that morning the creator posted a new address and explained how to use those sounds on other sites. At the time, the extension was still waiting for store approval.\nMara: The thread barely grew after our show. I'd still put Clackety last. It gave us a good ending. We'd have been wrong to call it the start of a trend.",
+      "why_now": "Dec 15–16. Hacker News points moved from 47 to 49.",
+      "why_early": "The discussion turned from the sound library to how individual keys sound. The developer shared a Chrome extension while store approval was pending.",
+      "watch_next": "A memorable closer even though the thread barely grew.",
+      "id": "story-57ef85c83f0b",
+      "number": 4,
+      "category": "Offbeat web audio",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://clackety.hunvreus.workers.dev",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50888820",
+          "kind": "original discussion"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50889425",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50891172",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50898876",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50898994",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50902840",
+          "kind": "reply"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-14T12:19:32+00:00",
+          "observed_at": "2026-12-15T08:00:06.287307+00:00",
+          "url": "https://clackety.hunvreus.workers.dev",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 47,
+            "comments": 24,
+            "url": "https://news.ycombinator.com/item?id=50888820"
+          }
+        },
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-14T12:19:32+00:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://clackety.hunvreus.workers.dev",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 49,
+            "comments": 25,
+            "url": "https://news.ycombinator.com/item?id=50888820"
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-15",
+        "what_changed": "the creator posted a new address and explained how to use those sounds on other sites",
+        "why_revisit": "A memorable closer even though the thread barely grew."
+      }
+    },
+    {
+      "title": "Wednesday · Sakana Code",
+      "script": "Liam: Wednesday's lead was Sakana Code. It's a coding assistant you can take apart. If you like the way it writes code but prefer your own tools, you can swap those in. People kept starring the project on GitHub for the next two days.\nMara: The biggest jump came before our show. I still think we got there in time, because later that night someone filed a report about two everyday tools that couldn't do their jobs. The GitHub command line and Docker would both quit before they even got started.\nJohn: What stopped them?\nMara: Sakana keeps the assistant in a restricted part of the computer. Those tools were trying to read their own sign-in information, and they couldn't get to it.\nLiam: On Friday a contributor proposed making an exception for a short list of commands. I wouldn't count that as a fix people have in their hands yet.\nJohn: On Wednesday I asked if I'd wind up spending my weekends maintaining the thing. I'd say we picked a pretty good question.",
+      "why_now": "Dec 15–18. Repository stars went from 48 to 194, 257 and 279.",
+      "why_early": "A user reported that the GitHub command line and Docker could not read their settings. A contributor proposed exceptions for specific commands.",
+      "watch_next": "We caught continued interest but missed the friction of combining tools.",
+      "id": "story-28977ac08ecd",
+      "number": 5,
+      "category": "Open AI developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://sakana.ai/sakana-code-release",
+          "kind": "source"
+        },
+        {
+          "url": "https://github.com/SakanaAI/SakanaCode",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/sakanaailabs/status/2132852932701991311",
+          "kind": "announcement"
+        },
+        {
+          "url": "https://github.com/SakanaAI/SakanaCode/issues/44",
+          "kind": "issue"
+        },
+        {
+          "url": "https://github.com/SakanaAI/SakanaCode/pull/58",
+          "kind": "proposal"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "github",
+          "published_at": "2026-12-15T07:45:43Z",
+          "observed_at": "2026-12-15T08:00:06.287307+00:00",
+          "url": "https://github.com/SakanaAI/SakanaCode",
+          "metrics": {
+            "stars": 48,
+            "forks": 6
+          }
+        },
+        {
+          "kind": "x",
+          "published_at": "2026-12-15T09:59:00-05:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://x.com/sakanaailabs/status/2132852932701991311",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 176,
+            "comments": 20,
+            "views": 18781,
+            "url": "https://x.com/sakanaailabs/status/2132852932701991311"
+          }
+        },
+        {
+          "kind": "github",
+          "published_at": "2026-12-16T06:53:10Z",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://github.com/SakanaAI/SakanaCode",
+          "metrics": {
+            "stars": 194,
+            "forks": 18
+          }
+        },
+        {
+          "kind": "x",
+          "published_at": "2026-12-15T09:59:00-05:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://x.com/sakanaailabs/status/2132852932701991311",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 203,
+            "comments": 22,
+            "views": 25231,
+            "url": "https://x.com/sakanaailabs/status/2132852932701991311"
+          }
+        },
+        {
+          "kind": "github",
+          "published_at": "2026-12-17T07:40:07Z",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://github.com/SakanaAI/SakanaCode",
+          "metrics": {
+            "stars": 257,
+            "forks": 26
+          }
+        },
+        {
+          "kind": "github",
+          "published_at": "2026-12-18T06:46:57Z",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://github.com/SakanaAI/SakanaCode",
+          "metrics": {
+            "stars": 279,
+            "forks": 33
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-16",
+        "what_changed": "someone filed a report about two everyday tools that couldn't do their jobs",
+        "why_revisit": "We caught continued interest but missed the friction of combining tools."
+      }
+    },
+    {
+      "title": "Wednesday · VS Code",
+      "script": "Mara: Remember the update to VS Code, the editor we talked about on Wednesday? You could start a coding job at your desk, head out, and pick up the conversation on your phone through GitHub Mobile.\nJohn: With one important detail. Leave the computer on. It's still doing the work.\nLiam: The release announcement kept getting attention into Thursday. How much of that was down to the phone feature?\nMara: That's a tough one. Have you seen the length of those release notes?\nLiam: Fair point. And by Saturday Microsoft added a security update to the release notes. If you read the page today, that's right at the top. It came too late to explain Thursday's response.\nJohn: I'll give us credit for spotting a release people cared about. Which part they cared about is still a guess.",
+      "why_now": "Dec 16–17. Announcement likes rose from 231 to 365. The release notes gained a 1.151.1 update by Dec 19.",
+      "why_early": "Microsoft added a security update to the notes after the increase in attention we saw on Thursday.",
+      "watch_next": "Interest in the release alone could not tell us which feature people liked.",
+      "id": "story-d2e6bb13f6aa",
+      "number": 6,
+      "category": "Developer environments",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://aka.ms/VSCode/151",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/code/status/2132935026455331041",
+          "kind": "announcement"
+        },
+        {
+          "url": "https://github.com/microsoft/vscode/releases/tag/1.151.1",
+          "kind": "project update"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-15T15:25:12-05:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://x.com/code/status/2132935026455331041",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 231,
+            "comments": 9,
+            "views": 19874,
+            "url": "https://x.com/code/status/2132935026455331041"
+          }
+        },
+        {
+          "kind": "x",
+          "published_at": "2026-12-15T15:25:12-05:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://x.com/code/status/2132935026455331041",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 365,
+            "comments": 12,
+            "views": 28516,
+            "url": "https://x.com/code/status/2132935026455331041"
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-16",
+        "what_changed": "Microsoft added a security update to the release notes",
+        "why_revisit": "Interest in the release alone could not tell us which feature people liked."
+      }
+    },
+    {
+      "title": "Thursday · LocalGPT",
+      "script": "Liam: On Thursday we talked about another way to take your computer with you. LocalGPT lets you chat on your phone with an AI model running on your own machine at home.\nMara: The part that had people comparing notes early on was how you connect the two. One reader wanted to know why there was an extra program in the middle when some apps can talk straight to the computer.\nJohn: Later on Thursday, someone who already uses a phone to work with a coding assistant brought up sending files straight from the phone. You've got a photo or a document right there on the phone. Why go back to your desk to send it?\nLiam: Yet the score on Hacker News was the same on Friday morning as it was on Thursday. Did we get there too late?\nMara: To that discussion, probably. But the code kept changing. By Saturday the project had added tools for the model to find and read earlier chats. So now there's a way for it to look up that conversation where you worked something out last week.\nJohn: I'd have marked that one down as a miss on Friday. I'm glad we went back to the code.",
+      "why_now": "Dec 17–18. The Show HN score stayed at 41. A Dec 19 UTC commit added tools to read and list past chats.",
+      "why_early": "People compared connection options and one reader brought up file uploads. The project separately added a way to retrieve previous chats.",
+      "watch_next": "We were late to the discussion. The project itself was still changing.",
+      "id": "story-b4df39cab1b6",
+      "number": 7,
+      "category": "Local AI tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/yazinsai/localgpt",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50914919",
+          "kind": "original discussion"
+        },
+        {
+          "url": "https://github.com/yazinsai/localgpt/commit/d71003821a12d51da131335b313a95acedc6baa9",
+          "kind": "project update"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50917602",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50940160",
+          "kind": "reply"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-16T04:35:52+00:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://github.com/yazinsai/localgpt",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 41,
+            "comments": 13,
+            "url": "https://news.ycombinator.com/item?id=50914919"
+          }
+        },
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-16T04:35:52+00:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://github.com/yazinsai/localgpt",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 41,
+            "comments": 14,
+            "url": "https://news.ycombinator.com/item?id=50914919"
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-17",
+        "what_changed": "the project had added tools for the model to find and read earlier chats",
+        "why_revisit": "We missed a quiet thread but caught ongoing work."
+      }
+    },
+    {
+      "title": "Thursday · Undertone",
+      "script": "Mara: We closed Thursday's show with Undertone. It lets two phones trade messages when you're out of cell range. One phone plays a sound and the microphone on the other picks it up.\nJohn: The thing I remember from Thursday is how slowly you can send a message that way.\nMara: That came up early in the discussion too. Someone asked if you could get devices around the house talking to each other like that. The developer pointed out how slow it was and said you could still hear some of those high sounds.\nLiam: Then on Saturday someone planning a trip asked whether traffic noise would drown out a message. The developer said they'd tried to filter it out and thought it held up pretty well.\nJohn: I'd be interested to hear how that trip went. So far we've got the developer's impression.\nMara: And I think that travel question makes the case for picking this story. You can explain sound waves all day. What I want to know is whether the person next to me can get my message when neither of us has a signal.\nLiam: We came to Undertone late. Most of the rush on Hacker News was over by Thursday. If we'd stopped at the score, we'd have missed the best part of that conversation.",
+      "why_now": "Hacker News points Dec 16–19 were 36, 122, 123, 125. Most of the measured rise preceded the Thursday episode.",
+      "why_early": "An early question about connecting household devices gave way to a traveler asking how traffic noise affects a message.",
+      "watch_next": "We arrived late to the initial rush and still found a revealing exchange.",
       "id": "story-28a9a7785aa1",
-      "number": 3,
-      "category": "Experimental communication",
+      "number": 8,
+      "category": "Offbeat communication tools",
       "role": "story",
       "sources": [
         {
@@ -126,10 +528,65 @@
         },
         {
           "url": "https://news.ycombinator.com/item?id=50914988",
-          "kind": "source"
+          "kind": "original discussion"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50915551",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50915594",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50964480",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50964616",
+          "kind": "reply"
         }
       ],
       "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-16T04:43:43+00:00",
+          "observed_at": "2026-12-16T08:00:05.726722+00:00",
+          "url": "https://sparkyniner.github.io/undertone",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 36,
+            "comments": 10,
+            "url": "https://news.ycombinator.com/item?id=50914988"
+          }
+        },
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-16T04:43:43+00:00",
+          "observed_at": "2026-12-17T08:00:06.619618+00:00",
+          "url": "https://sparkyniner.github.io/undertone",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 122,
+            "comments": 33,
+            "url": "https://news.ycombinator.com/item?id=50914988"
+          }
+        },
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-16T04:43:43+00:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://sparkyniner.github.io/undertone",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 123,
+            "comments": 34,
+            "url": "https://news.ycombinator.com/item?id=50914988"
+          }
+        },
         {
           "kind": "hacker_news",
           "published_at": "2026-12-16T04:43:43+00:00",
@@ -141,32 +598,181 @@
             "score": 125,
             "comments": 34,
             "url": "https://news.ycombinator.com/item?id=50914988"
-          },
-          "momentum": {
-            "type": "measured_community_growth",
-            "hours": 72.0,
-            "baseline_at": "2026-12-16T08:00:05.726722+00:00",
-            "observed_at": "2026-12-19T08:00:06.340701+00:00",
-            "caveat": "Change in interest on one discussion. No inference of adoption."
           }
         }
       ],
       "follow_up": {
         "previous_date": "2026-12-17",
-        "what_changed": "Attention continued to grow, though the latest interval added much less than the earlier one.",
-        "why_revisit": "The contrast between early and recent attention supports a restrained revisit centered on delivery experiments rather than adoption claims."
+        "what_changed": "someone planning a trip asked whether traffic noise would drown out a message",
+        "why_revisit": "We arrived late to the initial rush and still found a revealing exchange."
       }
     },
     {
-      "title": "Make the mountain experiment explain its geometry",
-      "script": "Liam: For a change of scale, UK mountains in the Grand Canyon. We previously covered UK mountains in the Grand Canyon on December 18, asking whether Welsh mountains fit inside it. The terrain experiment attracted more attention; its geometric assumptions remain the same.\nJohn: I requested that Wales remain upright until everyone understood the cross-section. I stand by this modest planning condition.\nMara: The cross-section is exactly where I'd begin with a geography class. The browser tool lets you move and rotate ten UK ranges, compare placements and inspect whether terrain intersects canyon rock or rises above the selected rim.\nLiam: What stands out about the design rather than the scenery?\nMara: How much the definition of the object matters. Each range has a flat base below its lowest sampled point. Only terrain above that cut moves. A gap underneath is allowed. Balance and stability aren't part of the test.\nJohn: Which changes the classroom question. Before dragging anything, ask students to draw what they think we're moving. They may be imagining a rather different mountain.\nMara: Yes. Then compare true scale with exaggerated relief and ask whether their prediction changes. A browser-graphics learner could build a smaller version of that exercise around a familiar local landscape.\nLiam: So the useful pattern is a question, an explicit model and controls that let someone challenge it.\nJohn: I'll concede this is a better scale lesson than my initial geographical storage joke allowed. Pick a placement with a narrow clearance, read the method and decide whether the terrain uncertainty could change the answer.",
-      "why_now": "Simon Willison's December 17 announcement increased from 96 likes, 65 replies and 14182 views at 2026-12-18T08:00:05.941224+00:00 to 154 likes, 96 replies and 23224 views at 2026-12-19T08:00:06.340701+00:00. The approximately 24-hour net changes were 58 likes, 31 replies and 9042 views. These are attention measurements for one post, not usage or evidence of acceleration.",
-      "why_early": "Geometric results depend on sampled terrain, mapped outlines, flat cuts and tested placements. Balance and stability are excluded. Small clearances may fall within terrain-data uncertainty; no new physical validation is documented.",
-      "watch_next": "Independent checks of near-clearance placements and teaching examples comparing true scale, exaggerated relief and cross-sections.",
-      "id": "story-aae99c535f15",
-      "number": 4,
-      "category": "Creative developer tools",
+      "title": "Friday · Whiteboard",
+      "script": "Liam: On Friday's show we talked about Whiteboard. Say a coworker sends you a big code change to review. They give you a diagram of how it works, and you can click on a box to see the exact lines of code they're talking about.\nJohn: I liked the diagram. I had a problem with the tour guide. If my coworker picks every stop on that tour, how do I find the part they left out?\nMara: That was our question on Friday. One of the first replies on Hacker News was about how nice the diagrams looked. As more people joined in, the conversation turned to the headline. It promised help reviewing ten thousand lines of code. Why was anyone being asked to read that much in one sitting?\nJohn: I'd be asking why you didn't send me the first hundred lines a week ago.\nMara: On Friday afternoon a founder explained how teams can split a big feature into smaller reviews. You get one diagram of the whole thing and then go through the pieces separately.\nLiam: Oh, that's the part I wish we'd put in the show. If I get six small changes from you, I can read each one and still have no idea how they fit together.\nJohn: And somebody asked what happens when a box in the diagram needs to point at several different files. The founder said it can do that too.\nMara: That was a good pick. I think the readers did a better job than we did of explaining who'd use it.",
+      "why_now": "Dec 18–19. Whiteboard discussion points rose from 49 to 62 and comments from 19 to 33. Its page describes links into diffs.",
+      "why_early": "Readers questioned the size of the proposed review. A founder clarified that teams can split a large feature into smaller reviews under one overview.",
+      "watch_next": "The discussion changed how we understood the problem.",
+      "id": "story-b652ad9178cd",
+      "number": 9,
+      "category": "Code review tools",
       "role": "story",
+      "sources": [
+        {
+          "url": "https://whiteboard.build",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50941287",
+          "kind": "original discussion"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50941962",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50949682",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50950437",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50955598",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50957003",
+          "kind": "reply"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50960030",
+          "kind": "reply"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-17T19:35:30+00:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://whiteboard.build",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 49,
+            "comments": 19,
+            "url": "https://news.ycombinator.com/item?id=50941287"
+          }
+        },
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-17T19:35:30+00:00",
+          "observed_at": "2026-12-19T08:00:06.340701+00:00",
+          "url": "https://whiteboard.build",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 62,
+            "comments": 33,
+            "url": "https://news.ycombinator.com/item?id=50941287"
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-18",
+        "what_changed": "a founder explained how teams can split a big feature into smaller reviews",
+        "why_revisit": "The discussion changed how we understood the problem."
+      }
+    },
+    {
+      "title": "Friday · Molmo 3",
+      "script": "John: Now, what was big enough to get the first spot on Friday?\nMara: We led with Molmo 3. It's an AI model that can point to part of a picture. The news was that the team had put out code to teach it with your own examples. Say you have a pile of inspection photos and you want it to pick out a particular part in each one.\nLiam: The post did get some more attention. When we checked on Saturday, though, something else had overtaken it.\nJohn: Please tell me it was the mountains.",
+      "why_now": "Dec 18–19. The fine-tuning announcement went from 115 to 129 likes. Compare with 96 to 154 for the terrain post over the same interval.",
+      "why_early": "By Saturday the tool for fitting mountains into the Grand Canyon had overtaken the Molmo 3 announcement in likes.",
+      "watch_next": "The release was useful but the closing story drew more fresh attention.",
+      "id": "story-34991e0aa722",
+      "number": 10,
+      "category": "Open multimodal AI",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/allenai/molmo3",
+          "kind": "source"
+        },
+        {
+          "url": "https://allenai.org/blog/molmo3-vllm",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/allen_ai/status/2133640478297845912",
+          "kind": "announcement"
+        },
+        {
+          "url": "https://x.com/allen_ai/status/2133645230477869121",
+          "kind": "announcement"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-17T14:08:25-05:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://x.com/allen_ai/status/2133640478297845912",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 115,
+            "comments": 6,
+            "views": 4343,
+            "url": "https://x.com/allen_ai/status/2133640478297845912"
+          }
+        },
+        {
+          "kind": "x",
+          "published_at": "2026-12-17T14:27:18-05:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://x.com/allen_ai/status/2133645230477869121",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 88,
+            "comments": 7,
+            "views": 3821,
+            "url": "https://x.com/allen_ai/status/2133645230477869121"
+          }
+        },
+        {
+          "kind": "x",
+          "published_at": "2026-12-17T14:08:25-05:00",
+          "observed_at": "2026-12-19T08:00:06.340701+00:00",
+          "url": "https://x.com/allen_ai/status/2133640478297845912",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 129,
+            "comments": 8,
+            "views": 5509,
+            "url": "https://x.com/allen_ai/status/2133640478297845912"
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-18",
+        "what_changed": "something else had overtaken it",
+        "why_revisit": "The release was useful but the closing story drew more fresh attention."
+      }
+    },
+    {
+      "title": "Friday · The Welsh mountains",
+      "script": "Liam: It was. We closed Friday's show with a question from Simon Willison. Could you fit the Brecon Beacons, a mountain range in Wales, inside the Grand Canyon? He made a map where you can pick up the mountains and turn them around to see if they'll fit.\nMara: You can even turn them upside down.\nJohn: On Friday I was quite firm about starting right side up. I take it back.\nLiam: The Molmo announcement had more likes when we checked on Friday. But the mountain post had passed it by Saturday.\nMara: I think we made the same mistake we made on Monday with the whale. We treated the thing you could picture right away as a little treat for people who stayed to the end.\nJohn: Imagine if we'd opened Friday with, \"Which way up would you put the Brecon Beacons in the Grand Canyon?\" I'd stay for the answer.",
+      "why_now": "Dec 18–19. The same announcement went from 96 to 154 likes. The terrain tool describes both orientations.",
+      "why_early": "The terrain experiment we saved for last on Friday passed the announcement we put first.",
+      "watch_next": "We underestimated how much the question would draw people in.",
+      "id": "story-aae99c535f15",
+      "number": 11,
+      "category": "Offbeat browser experiments",
+      "role": "closer",
       "sources": [
         {
           "url": "https://tools.simonwillison.net/fits-in-grand-canyon",
@@ -174,15 +780,29 @@
         },
         {
           "url": "https://x.com/simonw/status/2133702879563465154",
-          "kind": "source"
+          "kind": "announcement"
         }
       ],
       "observations": [
         {
           "kind": "x",
           "published_at": "2026-12-17T18:16:23-05:00",
+          "observed_at": "2026-12-18T08:00:05.941224+00:00",
+          "url": "https://x.com/simonw/status/2133702879563465154",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 96,
+            "comments": 65,
+            "views": 14182,
+            "url": "https://x.com/simonw/status/2133702879563465154"
+          }
+        },
+        {
+          "kind": "x",
+          "published_at": "2026-12-17T18:16:23-05:00",
           "observed_at": "2026-12-19T08:00:06.340701+00:00",
-          "url": "https://tools.simonwillison.net/fits-in-grand-canyon",
+          "url": "https://x.com/simonw/status/2133702879563465154",
           "metrics": {},
           "community": {
             "family": "x",
@@ -190,201 +810,19 @@
             "comments": 96,
             "views": 23224,
             "url": "https://x.com/simonw/status/2133702879563465154"
-          },
-          "momentum": {
-            "type": "measured_community_growth",
-            "hours": 24.0,
-            "baseline_at": "2026-12-18T08:00:05.941224+00:00",
-            "observed_at": "2026-12-19T08:00:06.340701+00:00",
-            "caveat": "Change in interest on one discussion. No inference of adoption."
           }
         }
       ],
       "follow_up": {
         "previous_date": "2026-12-18",
-        "what_changed": "The terrain experiment attracted more attention; its geometric assumptions remain the same.",
-        "why_revisit": "Strong measured attention growth supports revisiting an unusually accessible example of turning a playful question into an inspectable model."
+        "what_changed": "the mountain post had passed it by Saturday",
+        "why_revisit": "We underestimated how much the question would draw people in."
       }
-    },
-    {
-      "title": "Choose where an M4 request runs",
-      "script": "Liam: Back from the break, MiniMax M4 has a hosting option we passed over: M4 and M4 Highspeed are available on U.S. infrastructure through partners. It deserves a look because deployment location can decide whether a team can test a model at all.\nMara: MiniMax documents a dedicated U.S. endpoint. It says requests are decrypted in the United States and routed exclusively to inference infrastructure there, with zero data retention enabled by default. Application teams evaluating regional hosting get another concrete option.\nJohn: Those are useful provider commitments to inspect. What's the speed option cost?\nMara: The announcement lists M4 at a dollar twenty per million input tokens and four dollars sixty-five per million output tokens. Highspeed doubles those rates and advertises roughly two to three times faster output generation. Both U.S. offerings are pay-as-you-go.\nLiam: I'd compare one known application request across the two. Output generation speed leaves the rest of the wait to measure.\nJohn: And compare the complete bill. Tuesday's harness discussion still applies: model pricing doesn't tell you how much repeated context your application sends.",
-      "why_now": "MiniMax announced partner-operated U.S. hosting December 18, 2026 at 02:18:49-05:00. Announcement likes rose from 41 at 2026-12-18T08:00:05.941224+00:00 to 122 at 2026-12-19T08:00:06.340701+00:00, a gain of 81 over approximately 24 hours. The latest post had 18 replies and 11464 views. Two readings show net attention growth, not adoption or acceleration.",
-      "why_early": "This is a hosting option for existing models, distinct from prior MiniMax Code harness coverage. U.S. routing and default zero data retention are provider statements. Workload latency, partner operations and application-specific contractual requirements remain to be checked.",
-      "watch_next": "Integration reports comparing request behavior, complete latency and costs between standard M4 and Highspeed on the U.S. endpoint.",
-      "id": "story-b311b417853b",
-      "number": 5,
-      "category": "AI infrastructure",
-      "role": "story",
-      "sources": [
-        {
-          "url": "https://platform.minimax.io/docs/guides/models-intro",
-          "kind": "source"
-        },
-        {
-          "url": "https://x.com/minimax_ai/status/2133824289829015707",
-          "kind": "source"
-        }
-      ],
-      "observations": [
-        {
-          "kind": "x",
-          "published_at": "2026-12-18T02:18:49-05:00",
-          "observed_at": "2026-12-19T08:00:06.340701+00:00",
-          "url": "https://platform.minimax.io/docs/guides/models-intro",
-          "metrics": {},
-          "community": {
-            "family": "x",
-            "score": 122,
-            "comments": 18,
-            "views": 11464,
-            "url": "https://x.com/minimax_ai/status/2133824289829015707"
-          },
-          "momentum": {
-            "type": "measured_community_growth",
-            "hours": 24.0,
-            "baseline_at": "2026-12-18T08:00:05.941224+00:00",
-            "observed_at": "2026-12-19T08:00:06.340701+00:00",
-            "caveat": "Change in interest on one discussion. No inference of adoption."
-          }
-        }
-      ]
-    },
-    {
-      "title": "Keep agent training from waiting on environments",
-      "script": "Mara: Inside training infrastructure, Agent Substrate on Google Kubernetes Engine tackles an expensive pause: accelerators waiting while agent environments get ready. We passed over this expansion, and its practical bottleneck deserves another look.\nJohn: What's actually being timed?\nMara: Google reports launching a million concurrent sandboxes in under twenty-eight seconds, with zero failures, on one GKE cluster. That's a burst launch benchmark. The expansion also introduces env-rl, an open-source rollout stack built on Substrate, with image streaming aimed at large software-training environments.\nLiam: Who benefits before they need a million anything?\nMara: A team training or evaluating coding agents whose rollouts wait for isolated environments. They could first measure how much of each attempt is environment setup, then examine whether this architecture addresses that delay.\nJohn: Measure through to a useful test result. A million rooms with the lights on doesn't mean a million jobs have finished.\nMara: Agreed. Next week's interesting result would sustain repeated environment creation and image loading while reporting completed rollouts and cost. That connects the infrastructure improvement to accelerator time somebody can actually recover.",
-      "why_now": "Google Cloud published its Agent Substrate expansion December 17, 2026. Announcement likes increased from 78 at 2026-12-18T08:00:05.941224+00:00 to 154 at 2026-12-19T08:00:06.340701+00:00, a gain of 76 in approximately 24 hours. The latest reading had 4 replies and 15835 views. These measure post interest. The launch benchmark is separately a vendor-reported performance measurement.",
-      "why_early": "Google reports one million concurrent sandbox launches in under 28 seconds with zero failures on a single GKE cluster. That burst measurement does not establish complete rollout throughput, sustained churn, reward quality or total operating cost.",
-      "watch_next": "Sustained workload measurements separating environment readiness, image streaming, useful rollout throughput, tail latency and cost.",
-      "id": "story-8e74ae25795a",
-      "number": 6,
-      "category": "AI training infrastructure",
-      "role": "story",
-      "sources": [
-        {
-          "url": "https://goo.gle/4a3ivNl",
-          "kind": "source"
-        },
-        {
-          "url": "https://x.com/googlecloudtech/status/2133624565964165470",
-          "kind": "source"
-        }
-      ],
-      "observations": [
-        {
-          "kind": "x",
-          "published_at": "2026-12-17T13:05:12-05:00",
-          "observed_at": "2026-12-19T08:00:06.340701+00:00",
-          "url": "https://goo.gle/4a3ivNl",
-          "metrics": {},
-          "community": {
-            "family": "x",
-            "score": 154,
-            "comments": 4,
-            "views": 15835,
-            "url": "https://x.com/googlecloudtech/status/2133624565964165470"
-          },
-          "momentum": {
-            "type": "measured_community_growth",
-            "hours": 24.0,
-            "baseline_at": "2026-12-18T08:00:05.941224+00:00",
-            "observed_at": "2026-12-19T08:00:06.340701+00:00",
-            "caveat": "Change in interest on one discussion. No inference of adoption."
-          }
-        }
-      ]
-    },
-    {
-      "title": "Train robot perception and action together",
-      "script": "Liam: At the robot table, pi-one, written as the Greek letter pi followed by one, is Physical Intelligence's action-native model. We passed over the paper this week. It deserves attention for how it joins perception, reasoning and movement.\nMara: The authors start from a pretrained language-only model, add their own vision encoder and train vision and action jointly. Their abstract describes tasks including putting away laundry according to preferences, preparing dishes and assembling wire harnesses.\nJohn: Long tasks are where a small error gets time to acquire consequences. What should a robotics researcher examine?\nMara: How the model carries progress between subtasks and connects a plan to the next motion. The authors report longer autonomous execution than prior models. I'd choose one multi-step task and record where intervention becomes necessary, separating a planning mistake from a failed physical action.\nLiam: Would that change how someone designs training?\nMara: It gives them a reason to investigate learning visual and action representations together. That's a research direction they can study now. This paper doesn't put a household robot on general sale.\nJohn: Next week, show us the interrupted attempts alongside the completed sequence. Recovery is part of the task I'd want to understand.",
-      "why_now": "Physical Intelligence's π1 paper was submitted December 17, 2026. The discovery post increased from 63 likes at 2026-12-18T08:00:05.941224+00:00 to 149 at 2026-12-19T08:00:06.340701+00:00, a gain of 86 over approximately 24 hours. The latest reading had 5 replies and 6496 views. This establishes net discussion attention growth, not adoption or exponential progress.",
-      "why_early": "The primary abstract describes joint vision-action training and longer autonomous execution on complex tasks. Independent reproduction, broad deployment availability and transfer to unfamiliar setups remain unresolved. Detailed horizon comparisons in the discovery commentary are not treated as independently verified measurements.",
-      "watch_next": "Evaluations specifying task-horizon definitions, interventions, task distributions and performance on unfamiliar physical setups.",
-      "id": "story-18edca4465e8",
-      "number": 7,
-      "category": "Robotics research",
-      "role": "story",
-      "sources": [
-        {
-          "url": "https://www.alphaxiv.org/abs/2612.action-native-robot-reasoning-control",
-          "kind": "source"
-        },
-        {
-          "url": "https://x.com/askalphaxiv/status/2133735901201391912",
-          "kind": "source"
-        }
-      ],
-      "observations": [
-        {
-          "kind": "x",
-          "published_at": "2026-12-17T20:27:36-05:00",
-          "observed_at": "2026-12-19T08:00:06.340701+00:00",
-          "url": "https://www.alphaxiv.org/abs/2612.action-native-robot-reasoning-control",
-          "metrics": {},
-          "community": {
-            "family": "x",
-            "score": 149,
-            "comments": 5,
-            "views": 6496,
-            "url": "https://x.com/askalphaxiv/status/2133735901201391912"
-          },
-          "momentum": {
-            "type": "measured_community_growth",
-            "hours": 24.0,
-            "baseline_at": "2026-12-18T08:00:05.941224+00:00",
-            "observed_at": "2026-12-19T08:00:06.340701+00:00",
-            "caveat": "Change in interest on one discussion. No inference of adoption."
-          }
-        }
-      ]
-    },
-    {
-      "title": "Make agent routines easier to repeat",
-      "script": "John: And finally, DeepSeek Harness plugins offers a pleasantly concrete discovery we passed over: a Kanban board, session handoffs, git review and repeatable YAML workflows. Someone has noticed that operating the agents is also work.\nMara: The MIT-licensed collection includes a workspace for focused sessions and a sidecar showing a session's goal, current request and problems. You can review a presented commit and quote lines back to the agent.\nLiam: Which piece would you actually keep open tomorrow?\nMara: I'd use DeepSeek Harness plugins to rerun YAML workflows. Take one maintenance routine with clear steps and a review point, encode it, and repeat it on another small change. Then examine which steps still require improvisation.\nJohn: I'd inspect the handoff too. Continuing a long session in a fresh one with a brief sounds useful, provided the brief carries the unresolved problem rather than just the agent's confidence.\nMara: That's a good companion test. Ask the fresh session to identify the next action and the uncertainty before it edits anything. The guide also documents scheduled scripts for background polling without spending model tokens.\nLiam: That gives next week a manageable assignment: repeat a familiar routine and inspect what survives the handoff. Keep a record of where a person still has to step in.",
-      "why_now": "The DeepSeek Harness plugins Show HN submission appeared December 17, 2026 at 22:30:17+00:00. Its discussion increased from 62 points at 2026-12-18T08:00:05.941224+00:00 to 81 at 2026-12-19T08:00:06.340701+00:00, a net gain of 19 in approximately 24 hours. The latest reading had 15 comments. This measures discussion interest, not workflow adoption.",
-      "why_early": "The MIT-licensed user guide documents session handoff, git review, YAML workflows and scheduled scripts. Independent handoff fidelity, compatibility and reductions in supervision remain unmeasured.",
-      "watch_next": "A reproducible workflow showing its YAML, review points, failure behavior and the information preserved during a fresh-session handoff.",
-      "id": "story-e73f5084281b",
-      "number": 8,
-      "category": "Developer workflows",
-      "role": "closer",
-      "sources": [
-        {
-          "url": "https://lukstei.com/dsh-plugins",
-          "kind": "source"
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=50943885",
-          "kind": "source"
-        }
-      ],
-      "observations": [
-        {
-          "kind": "hacker_news",
-          "published_at": "2026-12-17T22:30:17+00:00",
-          "observed_at": "2026-12-19T08:00:06.340701+00:00",
-          "url": "https://lukstei.com/dsh-plugins",
-          "metrics": {},
-          "community": {
-            "family": "hacker_news",
-            "score": 81,
-            "comments": 15,
-            "url": "https://news.ycombinator.com/item?id=50943885"
-          },
-          "momentum": {
-            "type": "measured_community_growth",
-            "hours": 24.0,
-            "baseline_at": "2026-12-18T08:00:05.941224+00:00",
-            "observed_at": "2026-12-19T08:00:06.340701+00:00",
-            "caveat": "Change in interest on one discussion. No inference of adoption."
-          }
-        }
-      ]
     }
   ],
   "interlude": {
-    "after_story": 4,
+    "after_story": 5,
     "title": "Thanks to Intelligrit",
-    "script": "Liam: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. More practical possibilities after the break. Take a look at intelligrit dot com."
+    "script": "Liam: Thanks to Intelligrit for sponsoring Trending Not Peak. You can find them at intelligrit dot com. Now, back to Wednesday's show."
   }
 }

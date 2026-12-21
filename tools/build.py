@@ -105,7 +105,7 @@ def observations_html(rows):
     return '<ul class="observations">' + ''.join(items) + '</ul>'
 
 
-def card(story, prefix):
+def card(story, prefix, *, review=False):
     role = {'anchor': 'The lead · hottest, not peak', 'closer': 'One for the road'}.get(story['role'], story['category'])
     desk = ' editors-desk' if story.get('editors_desk') else ''
     if desk:
@@ -113,16 +113,21 @@ def card(story, prefix):
 
     sources = ''.join(f'<li><a href="{link(source["url"])}">{escape(urlsplit(source["url"]).hostname)} <span class="fine">/ {escape(source["kind"].replace("_", " "))}</span> ↗</a></li>' for source in story['sources'])
     followup = ''
+    if review:
+        role = story['category']
     if story.get('follow_up'):
         follow = story['follow_up']
         old_day = date.fromisoformat(follow['previous_date']).isoformat()
         followup = f'<p class="follow-up">Following our <a href="{prefix}{episode_path(old_day)}">{label(old_day)} edition</a>: {escape(follow["what_changed"])} {escape(follow["why_revisit"])}</p>'
+        if review:
+            followup = (f'<p class="follow-up"><a href="{prefix}{episode_path(old_day)}#{story["id"]}">'
+                        f'Original story · {label(old_day)} ↗</a></p>')
     return f'''<article class="story {escape(story['role'])}{desk}" id="{story['number']}" data-story-id="{escape(story['id'])}" data-category="{escape(story['category'], quote=True)}">
 <span class="legacy-anchor" id="{escape(story['id'])}" aria-hidden="true"></span>
 <div class="story-top"><span class="eyebrow">{escape(role)}</span><a class="number" href="#{story['number']}" aria-label="Permalink to story {story['number']}">#{story['number']:02d} ↗</a></div>
 <h2>{escape(story['title'])}</h2><h3 class="transcript-label">Story transcript</h3><p class="script">{escape(story['script'])}</p>{followup}
 <dl class="selection"><div><dt>Why picked</dt><dd>{escape(story['why_now'])}</dd></div>
-<div><dt>Why early</dt><dd>{escape(story['why_early'])}</dd></div><div><dt>Watch next</dt><dd>{escape(story['watch_next'])}</dd></div></dl>
+<div><dt>{'What changed' if review else 'Why early'}</dt><dd>{escape(story['why_early'])}</dd></div><div><dt>{'Our grade' if review else 'Watch next'}</dt><dd>{escape(story['watch_next'])}</dd></div></dl>
 <h3 class="transcript-label">Sources &amp; further reading</h3>
 <ul class="sources" aria-label="Sources for {escape(story['title'], quote=True)}">{sources}</ul>
 <details><summary>Dated signal snapshots <span aria-hidden="true">+</span></summary><div class="evidence">
@@ -164,20 +169,28 @@ def listen_html(config, prefix, section_id=''):
     return f'''<section class="subscribe"{identifier} aria-labelledby="subscribe-title"><div class="subscribe-heading"><p class="eyebrow">Keep it coming</p><h2 id="subscribe-title">Listen your way.</h2><p>Choose an app to follow the show. New editions land every morning.</p></div><div class="listen-options">{''.join(cards)}</div></section>'''
 
 
-def episode_page(episode, config, prefix='../../../'):
+def episode_page(episode, config, prefix='../../../', *, video=False):
     day = episode['date']
     categories = sorted({story['category'] for story in episode['stories']})
     options = ''.join(f'<option>{escape(category)}</option>' for category in categories)
     contents = ''.join(f'<li><a href="#{story["number"]}"><span>{story["number"]:02d}</span>{escape(story["title"])}</a></li>' for story in episode['stories'])
+    review = video and 'Week in Review' in episode['title']
     story_cards = []
     for story in episode['stories']:
-        story_cards.append(card(story, prefix))
+        story_cards.append(card(story, prefix, review=review))
         interlude = episode.get('interlude')
         if interlude and story['number'] == interlude['after_story']:
             story_cards.append(f'<aside class="sponsor-note"><p>{escape(interlude["script"])}</p></aside>')
+    if review:
+        heading = 'Week in<br>Review'
+        summary = ('Which picks kept people talking? We followed the replies and checked what changed '
+                   'after each show. <a href="' + prefix + 'video/' + day + '.mp4">Watch the video ↗</a>')
+    else:
+        heading = 'Things worth<br>a closer look'
+        summary = 'The strongest signal first. A little weirdness at the end. Everything you need to follow the threads in between.'
     body = f'''<section class="edition-heading"><a class="back" href="{prefix}">← All editions</a><p class="eyebrow">The daily field notes · {label(day)}</p>
-<h1>Things worth<br>a closer look<span class="accent">.</span></h1>
-<p class="dek">The strongest signal first. A little weirdness at the end. Everything you need to follow the threads in between.</p>
+<h1>{heading}<span class="accent">.</span></h1>
+<p class="dek">{summary}</p>
 <div class="edition-meta"><span>{len(episode['stories'])} stories</span><span>AI + development</span><a href="{prefix}data/{day}.json">Story data ↗</a><a href="{prefix}transcripts/{day}.txt">Transcript ↗</a></div>
 {audio_html(episode)}</section>
 {listen_html(config, prefix)}
@@ -307,7 +320,14 @@ def build():
             data = json.loads(chapter_path.read_text())
             validate_chapters(data, episode)
             chapters[episode['date']] = data
-    feed = build_feed(config, podcast, episodes, chapters)
+    # Only dated media can outlive a change to the homepage feature.
+    videos = {}
+    for episode in episodes:
+        day = date.fromisoformat(episode['date']).isoformat()
+        video = OUT / 'video' / f'{day}.mp4'
+        if video.is_file() and not video.is_symlink():
+            videos[day] = video.stat().st_size
+    feed = build_feed(config, podcast, episodes, chapters, video_lengths=videos)
     for episode in episodes:
         day = episode['date']
         if date.fromisoformat(day).isoformat() != day or episode['schema_version'] != 1:
@@ -317,9 +337,9 @@ def build():
             raise ValueError('Story IDs must be unique stable anchors')
         if [story['number'] for story in episode['stories']] != list(range(1, len(ids) + 1)):
             raise ValueError('Story numbers must match their order, starting at one')
-        write(OUT / episode_path(day) / 'index.html', episode_page(episode, config))
+        write(OUT / episode_path(day) / 'index.html', episode_page(episode, config, video=day in videos))
         # Keep existing public URLs and hashed fragments usable; canonical points to the calendar URL.
-        write(OUT / 'episodes' / day / 'index.html', episode_page(episode, config, prefix='../../'))
+        write(OUT / 'episodes' / day / 'index.html', episode_page(episode, config, prefix='../../', video=day in videos))
         write(OUT / 'data' / f'{day}.json', json.dumps(episode, ensure_ascii=False, indent=2) + '\n')
         text = [episode['title'], episode['intro']]
         for number, story in enumerate(episode['stories'], 1):

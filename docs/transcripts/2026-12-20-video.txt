@@ -1,113 +1,95 @@
 Opening
-John: We closed a show with a mountain. Turns out we buried the lead. I'm John, with Liam and Mara. This is Trending Not Peak, Week in Review for Sunday, December 20. AI helped write this. Our voices are synthetic. Sources at trending not peak dot com.
+John: This is Trending Not Peak, Week in Review for Sunday, December 20. I'm John, with Liam and Mara. We checked back on this week's picks. Which ones kept people talking? AI helped write the show. Our voices are synthetic. Sources at trending not peak dot com.
 
-Good pick, wrong spot
-Liam: We covered the Welsh mountains on Friday, and by Saturday the post picked up more than half again as many likes. Why did we save that for last?
-Mara: Because it sounded like a joke. Could you fit the Brecon Beacons inside the Grand Canyon? Then I hear myself asking, which way up?
-John: Exactly. The mountains earned a better spot. You could join that argument halfway through a sentence.
+Monday · Open Water
+Liam: On Monday we talked about Open Water. It's a short film where you follow a humpback whale down past a reef to a shipwreck. The whole time you're watching, your browser is drawing the ocean.
+John: On Monday I joked about rebuilding the ocean before lunch. Turns out the people who made the film have a challenge on their project page that's pretty close to that.
+Mara: They give you a shot list. You hand it to a coding assistant, keep the original pictures and code out of sight, and see what it comes up with. There are eight points in the film where you can put the two versions side by side.
+John: Now I'm wondering how many different ways a computer can get a whale wrong.
+Liam: We spent Monday talking about how the film was made and completely missed that challenge. By Tuesday the film was catching up with our lead in likes. We had it all the way down at number six.
 
-A whale did it first
-Mara: Before we give the mountain the whole show, remember the whale? We covered Open Water on Monday. By Tuesday the announcement picked up over half as many likes again.
-John: I remember the shipwreck. It took me a second to remember why we had a whale on a developer show.
-Liam: The ocean was being drawn in real time in a browser. And you could read the code behind the scene.
-Mara: That's two scenic detours that kept drawing attention. Maybe we keep filing the easiest stories to understand under dessert.
-John: There's a reason dessert gets its own menu. That whale got more of a second look than our Monday lead did.
+Monday · Action Decision Models
+Mara: What did we put first on Monday?
+John: We opened with a research paper called Action Decision Models. Imagine you're watching an AI use a website. It opens a menu, goes back, opens another menu, and it's no closer to doing what you asked.
+Mara: During training, the system could look a few steps ahead and compare where different clicks led. They used those examples to teach the AI to choose. I can see why we started there. When we chose it, the post about that paper was already well ahead of the film.
+Liam: By Tuesday the response to the research post had barely changed. Open Water had made up most of the difference.
+John: We were looking at how big the crowd was when we got there. I'd swap those two stories now.
 
-We caught the tail of the conversation
-Mara: We covered Undertone on Thursday. Two phones sending messages through sound. The thread had already taken off, and the discussion barely moved after that.
-John: We got to the party just in time to help with the chairs.
-Liam: Undertone caught us late. I still like the story. Giving ourselves credit for spotting it early would be generous.
+Monday · IKEA’s air monitor
+Mara: Here's another one from Monday's show. Someone opened up an IKEA air monitor and wired in a little circuit board to correct the temperature reading. The person who built it said they'd wrecked one monitor along the way.
+John: Which makes the obvious question pretty urgent. Do you have to open it?
+Mara: Exactly. Somebody on Hacker News asked whether you could just use the wireless connection the monitor already has. On Tuesday evening the person who posted the project explained why that wouldn't solve the calibration problem. IKEA would have to let you change that setting wirelessly.
+Liam: Oh, I see. You can get a reading out of the thing and still have no way of telling it the reading's wrong.
+John: That's what we missed on Monday. We spent time on where to attach the wires. Now I get why someone was willing to risk a second monitor.
+Mara: By Thursday there was another setting in the code. You could even set how often the sensor cleans its fan.
 
-Sakana kept climbing
-Liam: Here's one where we gave it top billing. We covered Sakana Code on Wednesday and the repository added stars on both of the next two days. That's the coding agent with the interchangeable parts.
-John: I'll give you the win with a deduction. The biggest jump in our readings came before Wednesday.
-Mara: True. But we caught a second day of growth and then a third. Less each time, still moving.
-Liam: That's the difference between seeing something first and catching it while there's still something happening. We did the second one.
-John: Put it down as a win. And please write down the day we got there. Otherwise every chart starts to look like a victory lap.
+Tuesday · Clackety
+John: Tuesday's closer was Clackety. You type on a perfectly quiet keyboard and this website plays the sound of an old mechanical keyboard. Or a duck, if that's the sort of office you work in.
+Liam: The first question I saw on Hacker News was where the sounds came from. Then somebody pointed out that the whole pleasure of a mechanical keyboard is the feel of the keys.
+Mara: And someone who actually owns one was playing with Clackety anyway. Their complaint was that the space bar sounded too loud.
+John: See, I love that. There's a person with the real thing, listening closely enough to have an opinion about the fake space bar.
+Liam: We mentioned a preview of the Chrome extension on Tuesday. Later that morning the creator posted a new address and explained how to use those sounds on other sites. At the time, the extension was still waiting for store approval.
+Mara: The thread barely grew after our show. I'd still put Clackety last. It gave us a good ending. We'd have been wrong to call it the start of a trend.
 
-A big opening can fool us
-John: Compare that with the browser research we covered first on Monday. The one about an agent clicking perfectly reasonable buttons and getting nowhere. It came in with a lot of attention and the post barely budged by Tuesday.
-Liam: Action Decision Models. That was almost impossible to resist as an opening. Everybody knows the feeling of watching a computer make a mistake very deliberately.
-Mara: I think we fell for the size of the crowd that was already there. Good explanation of a familiar problem. Weak call on where attention was heading.
-Liam: And there's our Monday running order again. We led with the bigger number. The whale had the better day after.
-
-The demo was the pitch
-John: When we covered shot-scraper video Monday, the pitch was simple. An agent could leave you a recording of the browser doing the job. On that announcement, likes nearly doubled by Tuesday.
-Mara: Good call. The demo was the whole pitch. You could see the difference between a working button and a very confident paragraph about a button.
-
-The handoff had legs
-Mara: We covered the VS Code handoff on Wednesday. Leave your desk, pick up the same agent session on your phone. By Thursday the release post gained more than half again as many likes.
-Liam: I went back to the release notes. There's a patch listed there now, one point one fifty-one point one. That came later.
-John: So the patch gets no credit for Thursday. And for all we know people were excited about something else in the release.
-Mara: Fair. I'd give us the release. I'll give you the asterisk on the phone.
-
-The duck was a weak signal
-Liam: Then there's the duck. We covered Clackety on Tuesday, the website that lets a quiet keyboard sound mechanical. Or, for reasons I respect, like a duck. On Hacker News the thread gained just a little ground by Wednesday.
-John: If we're keeping score, that's a miss. I remember the duck better than half the things we gave ten times the explanation.
-Mara: You just made the case for putting it at the end of the show. I thought the whole point of that slot was giving somebody a story to retell at lunch.
-John: Absolutely. I'd put it there again. I'd also take the loss on the trend.
-
-The thread slowed, the work continued
-Mara: One more quiet one. We covered the IKEA air monitor modification on Monday. The headline for us was fixing the temperature reading. By Wednesday the discussion gained less ground each day.
-Liam: And when we went back to the project?
-Mara: Thursday's code added a setting for how often the fan gets cleaned. That detail made me laugh. We left this thing on the workbench and somebody was already thinking about maintenance.
-John: That's a much better defense of the pick than the size of the thread. A very specific problem with somebody still working on it. The discussion had slowed down by the time the fan got its own schedule.
+Wednesday · Sakana Code
+Liam: Wednesday's lead was Sakana Code. It's a coding assistant you can take apart. If you like the way it writes code but prefer your own tools, you can swap those in. People kept starring the project on GitHub for the next two days.
+Mara: The biggest jump came before our show. I still think we got there in time, because later that night someone filed a report about two everyday tools that couldn't do their jobs. The GitHub command line and Docker would both quit before they even got started.
+John: What stopped them?
+Mara: Sakana keeps the assistant in a restricted part of the computer. Those tools were trying to read their own sign-in information, and they couldn't get to it.
+Liam: On Friday a contributor proposed making an exception for a short list of commands. I wouldn't count that as a fix people have in their hands yet.
+John: On Wednesday I asked if I'd wind up spending my weekends maintaining the thing. I'd say we picked a pretty good question.
 
 Thanks to Intelligrit
-Liam: Thanks to Intelligrit, our sponsor, for backing Trending Not Peak. Find them at intelligrit dot com. Now, the one that split the room.
+Liam: Thanks to Intelligrit for sponsoring Trending Not Peak. You can find them at intelligrit dot com. Now, back to Wednesday's show.
 
-A quiet thread and a moving project
-Liam: We covered LocalGPT on Thursday. A phone front end for a model on your computer. On Hacker News the thread score was flat the next morning. Bad pick?
-John: For momentum? Yes.
-Mara: Hang on. We went back to the repository. By Saturday the project had added tools for the model to read past chats.
-Liam: LocalGPT split the room. We caught a project moving, but the conversation stalled.
+Wednesday · VS Code
+Mara: Remember the update to VS Code, the editor we talked about on Wednesday? You could start a coding job at your desk, head out, and pick up the conversation on your phone through GitHub Mobile.
+John: With one important detail. Leave the computer on. It's still doing the work.
+Liam: The release announcement kept getting attention into Thursday. How much of that was down to the phone feature?
+Mara: That's a tough one. Have you seen the length of those release notes?
+Liam: Fair point. And by Saturday Microsoft added a security update to the release notes. If you read the page today, that's right at the top. It came too late to explain Thursday's response.
+John: I'll give us credit for spotting a release people cared about. Which part they cared about is still a guess.
 
-A strong call with a free offer attached
-Liam: On Thursday we covered Raven One. It grades the whole trail of things an agent did, right down to the tools it called. By Friday likes on the announcement rose by more than half. That goes in the win column.
-John: Read the small print on our win. What did it cost to use?
-Mara: Free through the end of December was the offer. And yes, that was right there in the announcement.
-John: The offer got a good slot in our story too. I still think it counts. I just wouldn't award us a medal for discovering that people like free things.
+Thursday · LocalGPT
+Liam: On Thursday we talked about another way to take your computer with you. LocalGPT lets you chat on your phone with an AI model running on your own machine at home.
+Mara: The part that had people comparing notes early on was how you connect the two. One reader wanted to know why there was an extra program in the middle when some apps can talk straight to the computer.
+John: Later on Thursday, someone who already uses a phone to work with a coding assistant brought up sending files straight from the phone. You've got a photo or a document right there on the phone. Why go back to your desk to send it?
+Liam: Yet the score on Hacker News was the same on Friday morning as it was on Thursday. Did we get there too late?
+Mara: To that discussion, probably. But the code kept changing. By Saturday the project had added tools for the model to find and read earlier chats. So now there's a way for it to look up that conversation where you worked something out last week.
+John: I'd have marked that one down as a miss on Friday. I'm glad we went back to the code.
 
-Our lead lost the comparison
-Mara: That makes Thursday's actual lead interesting. We covered the small version of MolmoWeb first. An agent that runs in a browser with eight gigabytes of graphics memory. By Friday the announcement grew much more slowly than Raven’s.
-Liam: I remember the eight gigabytes. A listener could hear that and immediately know whether their computer was in the running.
-John: Which is a perfectly good reason to lead with it. We just gave the bigger headline to the smaller move.
-Liam: Two for two on rising posts, then. Half credit for how we ordered them.
+Thursday · Undertone
+Mara: We closed Thursday's show with Undertone. It lets two phones trade messages when you're out of cell range. One phone plays a sound and the microphone on the other picks it up.
+John: The thing I remember from Thursday is how slowly you can send a message that way.
+Mara: That came up early in the discussion too. Someone asked if you could get devices around the house talking to each other like that. The developer pointed out how slow it was and said you could still hear some of those high sounds.
+Liam: Then on Saturday someone planning a trip asked whether traffic noise would drown out a message. The developer said they'd tried to filter it out and thought it held up pretty well.
+John: I'd be interested to hear how that trip went. So far we've got the developer's impression.
+Mara: And I think that travel question makes the case for picking this story. You can explain sound waves all day. What I want to know is whether the person next to me can get my message when neither of us has a signal.
+Liam: We came to Undertone late. Most of the rush on Hacker News was over by Thursday. If we'd stopped at the score, we'd have missed the best part of that conversation.
 
-The bill was the hook
-John: Tuesday we covered MiniMax Code. Same model, eight different ways of running it. By Wednesday the research post added about a quarter more likes. I'm calling that a solid pick.
-Mara: The line I remember is that the best scores were close and the amount of text the systems chewed through was all over the place.
-Liam: We could've turned that into a horse race. Which setup won?
-John: Yes, and I'd have forgotten the answer by breakfast. The possibility of paying very different bills for similar scores is the bit that stuck.
+Friday · Whiteboard
+Liam: On Friday's show we talked about Whiteboard. Say a coworker sends you a big code change to review. They give you a diagram of how it works, and you can click on a box to see the exact lines of code they're talking about.
+John: I liked the diagram. I had a problem with the tour guide. If my coworker picks every stop on that tour, how do I find the part they left out?
+Mara: That was our question on Friday. One of the first replies on Hacker News was about how nice the diagrams looked. As more people joined in, the conversation turned to the headline. It promised help reviewing ten thousand lines of code. Why was anyone being asked to read that much in one sitting?
+John: I'd be asking why you didn't send me the first hundred lines a week ago.
+Mara: On Friday afternoon a founder explained how teams can split a big feature into smaller reviews. You get one diagram of the whole thing and then go through the pieces separately.
+Liam: Oh, that's the part I wish we'd put in the show. If I get six small changes from you, I can read each one and still have no idea how they fit together.
+John: And somebody asked what happens when a box in the diagram needs to point at several different files. The founder said it can do that too.
+Mara: That was a good pick. I think the readers did a better job than we did of explaining who'd use it.
 
-When every story sounds like an agent story
-Mara: Same morning, we covered the change to LangSmith Chat. Give it a continuing assignment instead of asking a question once. In likes, the announcement gained about a quarter by Wednesday.
-Liam: Pretty much the same relative move as MiniMax. Why do I remember the first one so much better?
-John: Because on a week like this, saying the assistant can keep working practically counts as the weather report.
-Mara: Fair criticism of our lineup. A respectable call on interest. We also gave people a lot of very similar names to hold in their heads.
+Friday · Molmo 3
+John: Now, what was big enough to get the first spot on Friday?
+Mara: We led with Molmo 3. It's an AI model that can point to part of a picture. The news was that the team had put out code to teach it with your own examples. Say you have a pile of inspection photos and you want it to pick out a particular part in each one.
+Liam: The post did get some more attention. When we checked on Saturday, though, something else had overtaken it.
+John: Please tell me it was the mountains.
 
-The question held up
-Mara: We covered Whiteboard on Friday. By Saturday the comment count grew faster than the score on Hacker News. Remember the question about that guided tour of a code change?
-John: Who shows you the bit the tour guide left out?
-Mara: Right. Good pick because that question works even if you never open Whiteboard. Every reviewer knows that feeling.
-
-The outsider made it memorable
-Liam: One that broke through for me was the audit paper we covered Wednesday. By Thursday the post picked up more than half again as many likes. This was the proposal for an outside auditor's agent working inside an AI company.
-Mara: The outsider gets to ask the questions. The company still controls the building. You can hear the tension in that before anybody says the word infrastructure.
-John: Good call. And I'm glad we described it as a proposal. An interesting argument can catch on well before anybody agrees to live by it.
-
-The line we remembered
-Mara: Also on Wednesday we covered Liquid's model for little decisions, like which department gets a message. By Thursday the announcement gained nearly half again as many likes.
-John: I know the one. An inexpensive wrong department is still the wrong department.
-Liam: You got your line back in. Can you remember the name of the model?
-John: I'm going to exercise my right to look at the running order.
-Mara: D one point three. That's a win on the direction of travel. And a useful reminder that sometimes the example gets remembered long after the name goes missing.
-John: It was Wednesday. I stand by the department. I withdraw any claim to have remembered a decimal point.
-
-A modest finish for our lead
-Liam: Last one. We covered Molmo 3 at the top of Friday’s show. By Saturday the announcement got a modest lift. The mountain post started behind it on likes and finished ahead.
-John: We spent our best slot on fine-tuning and hid a whole mountain at the back.
-Mara: I stand by covering the model. I’m giving our running order a C.
+Friday · The Welsh mountains
+Liam: It was. We closed Friday's show with a question from Simon Willison. Could you fit the Brecon Beacons, a mountain range in Wales, inside the Grand Canyon? He made a map where you can pick up the mountains and turn them around to see if they'll fit.
+Mara: You can even turn them upside down.
+John: On Friday I was quite firm about starting right side up. I take it back.
+Liam: The Molmo announcement had more likes when we checked on Friday. But the mountain post had passed it by Saturday.
+Mara: I think we made the same mistake we made on Monday with the whale. We treated the thing you could picture right away as a little treat for people who stayed to the end.
+John: Imagine if we'd opened Friday with, "Which way up would you put the Brecon Beacons in the Grand Canyon?" I'd stay for the answer.
 
 Closing
-Mara: The mountains earned a better spot. Undertone caught us late. LocalGPT split the room. My grade for us? Pretty good taste, questionable timing. That's Trending Not Peak. The stories and our original calls are at trending not peak dot com.
+Mara: The whale deserved a better spot. We got to Undertone late. And with Whiteboard, the readers asked the better question. That's Trending Not Peak. You can find each day's stories at trending not peak dot com. Thanks for catching up with us.

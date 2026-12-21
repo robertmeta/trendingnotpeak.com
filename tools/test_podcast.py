@@ -22,6 +22,25 @@ class Podcast(unittest.TestCase):
         return ET.fromstring(build_feed(site or self.site, podcast or self.podcast,
                                        episodes or [self.episode], {'2026-10-29'}))
 
+    def test_video_is_an_alternative_on_the_existing_item(self):
+        day = self.episode['date']
+        previous = self.feed().find('channel/item')
+        root = ET.fromstring(build_feed(self.site, self.podcast, [self.episode], {day},
+                                        video_lengths={day: 12345}))
+        item, = root.findall('channel/item')
+        for name in ('guid', 'pubDate'):
+            self.assertEqual(previous.findtext(name), item.findtext(name))
+        self.assertEqual(previous.find('enclosure').attrib, item.find('enclosure').attrib)
+        alternate = item.find(f'{{{PODCAST}}}alternateEnclosure')
+        self.assertEqual('video/mp4', alternate.get('type'))
+        self.assertEqual('12345', alternate.get('length'))
+        url = alternate.find(f'{{{PODCAST}}}source').get('uri')
+        self.assertEqual(f'https://trendingnotpeak.com/video/{day}.mp4', url)
+        self.assertIn(url, item.findtext('description'))
+        self.assertIsNone(previous.find(f'{{{PODCAST}}}alternateEnclosure'))
+        with self.assertRaisesRegex(ValueError, 'positive byte count'):
+            build_feed(self.site, self.podcast, [self.episode], {day}, video_lengths={day: 0})
+
     def test_published_feed_has_real_resources_and_contact(self):
         root = ET.parse(OUT / 'feed.xml').getroot()
         channel = root.find('channel')
