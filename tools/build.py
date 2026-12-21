@@ -47,7 +47,7 @@ def write(path, content):
     path.write_text(content, encoding='utf-8')
 
 
-def shell(title, body, prefix, canonical, config):
+def shell(title, body, prefix, canonical, config, *, video=False):
     def asset(name, absolute=False):
         version = hashlib.sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:12]
         root = config['base_url'] + '/' if absolute else prefix
@@ -56,6 +56,7 @@ def shell(title, body, prefix, canonical, config):
     page_title = f'{title} · Trending Not Peak'
     share_image = link(asset('share-card.png', absolute=True))
     description = escape(config['description'], quote=True)
+    video_style = f'<link rel="stylesheet" href="{asset("weekly.css")}">' if video else ''
 
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -71,7 +72,7 @@ def shell(title, body, prefix, canonical, config):
 <meta name="theme-color" content="#15182f"><link rel="preload" href="{prefix}assets/fonts/PixelifySans.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="{asset('style.css')}"><script src="{asset('site.js')}" defer></script>
 <link rel="stylesheet" href="{asset('cassette.css')}"><script src="{asset('cassette.js')}" defer></script>
-</head><body><a class="skip" href="#main">Skip to content</a>
+{video_style}</head><body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="{prefix}" aria-label="Trending Not Peak home"><img src="{asset('mark.svg')}" width="48" height="48" alt="">trending<span>not</span>peak<span class="brand-dot">.</span></a>
 <nav aria-label="Main navigation"><a href="{prefix}#listen">Listen</a><a href="{prefix}#archive">Editions</a><a href="{prefix}#method">How we pick</a><a href="{prefix}feed.xml">Podcast RSS</a><a href="{link(config['repository'])}">Source</a></nav></header>
 <main id="main">{body}</main>
@@ -190,7 +191,37 @@ def episode_page(episode, config, prefix='../../../'):
     return shell(label(day), body, prefix, config['base_url'] + '/' + episode_path(day), config)
 
 
+def weekly_feature(episodes, folder):
+    """The video has its own edition date, independent of the latest daily show."""
+    marker = folder / 'week-in-review.json'
+    if not marker.is_file():
+        return ''
+    day = json.loads(marker.read_text())['date']
+    episode = next((e for e in episodes if e['date'] == day), None)
+    if not episode or date.fromisoformat(day).weekday() != 6 or 'Week in Review' not in episode['title']:
+        raise ValueError('The weekly video must match a Sunday Week in Review episode')
+    for suffix in ('mp4', 'jpg', 'vtt'):
+        path = folder / f'week-in-review.{suffix}'
+        if path.is_symlink() or not path.is_file() or not path.stat().st_size:
+            raise ValueError(f'Missing weekly video asset: {suffix}')
+    route = episode_path(day)
+    links = ''.join(f'<li><a href="{route}#{s["number"]}">{escape(s["title"])}</a></li>'
+                    for s in episode['stories'][:3])
+    return f'''<section id="watch" class="weekly" aria-labelledby="weekly-title">
+<div class="weekly-copy"><p class="eyebrow">Sunday video · <time datetime="{day}">{label(day)}</time></p>
+<h2 id="weekly-title">Week in Review<span class="accent">.</span></h2>
+<ul>{links}</ul>
+<a class="weekly-notes" href="{route}">All {len(episode['stories'])} stories ↗</a>
+<a class="weekly-notes" href="./transcripts/{day}.txt">Transcript ↗</a></div>
+<video aria-labelledby="weekly-title" controls playsinline preload="none" width="1280" height="720"
+ poster="./video/week-in-review.jpg?v={day}" src="./video/week-in-review.mp4?v={day}">
+<track kind="captions" label="English" srclang="en" src="./video/week-in-review.vtt?v={day}" default>
+<a href="./video/week-in-review.mp4?v={day}">Watch the video</a></video></section>'''
+
+
 def home(episodes, config):
+    video = weekly_feature(episodes, OUT / 'video')
+    watch = '<a class="watch-link" href="#watch">▶ Watch Week in Review</a>' if video else ''
     latest = episodes[-1]
     lead = latest['stories'][0]
     day = latest['date']
@@ -198,10 +229,10 @@ def home(episodes, config):
     editions = ''.join(f'<li><a href="{episode_path(episode["date"])}"><time datetime="{episode["date"]}">{label(episode["date"])}</time><span>{escape(episode["stories"][0]["title"])}</span><span class="archive-count">{len(episode["stories"])} stories ↗</span></a></li>' for episode in reversed(episodes))
     body = f'''<section class="hero"><div class="hero-copy"><p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> AI &amp; development · Before the peak</p>
 <h1>Early signals.<br>Useful details<span class="accent">.</span></h1><p class="dek">Liam, Mara and John debate the AI and developer tools gaining ground, what they would try, and where they disagree. Most episodes run 9–15 minutes.</p>
-<a class="button" href="{route}">Explore the latest edition <span aria-hidden="true">↗</span></a><p class="fine">{label(day)} · {len(latest['stories'])} stories · {'Audio + field notes' if latest.get('audio') else 'Reading edition available'}</p></div>
+<a class="button" href="{route}">Explore the latest edition <span aria-hidden="true">↗</span></a><p class="fine">{label(day)} · {len(latest['stories'])} stories · {'Audio + field notes' if latest.get('audio') else 'Reading edition available'}</p>{watch}</div>
 <a class="lead-panel" href="{route}#1"><div class="panel-top"><span class="eyebrow">Today's strongest signal</span><span>01 / {len(latest['stories']):02d}</span></div><img class="signal-art" src="./assets/signal-landscape.svg" width="576" height="336" alt="">
 <p class="eyebrow">{escape(lead['category'])}</p><h2>{escape(lead['title'])}</h2><p>{escape(lead['script'].split('. ')[0])}.</p><span class="panel-cta">Follow this thread ↗</span></a></section>
-{listen_html(config, './', 'listen')}
+{video}{listen_html(config, './', 'listen')}
 <section id="why" class="hero" aria-labelledby="why-title" style="padding: 0 0 3rem; row-gap: 0">
 <div class="section-heading"><div><p class="eyebrow">A note from Robert Melton</p>
 <h2 id="why-title">Why another<br>AI-generated podcast?</h2></div></div>
@@ -211,7 +242,7 @@ def home(episodes, config):
 </section>
 <section class="archive" id="archive"><div class="section-heading"><div><p class="eyebrow">Miss something?</p><h2>It's all here.</h2></div><span class="fine">The story archive</span></div><ul>{editions}</ul></section>
 <section class="method" id="method"><p class="eyebrow">How we pick</p><h2>Interesting is a start.<br>Evidence gets it in.</h2><div class="method-grid"><div><span>01 / Find the signal</span><p>We look across project activity, developer communities, research and curated public posts. GitHub is one source, not the whole map.</p></div><div><span>02 / Follow the source</span><p>Posts lead us to work we can inspect: a paper, a release, a working project. Big claims stay attributed. Limitations stay visible.</p></div><div><span>03 / Show the receipts</span><p>Every story links its sources and explains why it made the cut. Dated counts are clues, not a prediction that something will take off.</p></div></div><p class="fine">We keep a coverage history. When a topic returns, we explain what changed. These are editorial picks from a bounded source sample, not a claim to have measured the entire internet.</p></section>'''
-    return shell('Early signals in AI & development', body, './', config['base_url'] + '/', config)
+    return shell('Early signals in AI & development', body, './', config['base_url'] + '/', config, video=bool(video))
 
 
 def discovery_files(episodes, config):

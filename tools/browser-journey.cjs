@@ -13,6 +13,21 @@ const ARTIFACTS = process.env.TNP_TEST_ARTIFACTS || path.resolve('.cache/browser
   const browser = await chromium.launch({ headless: false, args: ['--mute-audio'] });
   const page = await browser.newPage({ viewport: { width: 1380, height: 980 } });
   const errors = [];
+  async function watchSunday() {
+    const video = page.locator('#watch video');
+    if (!await video.count()) return;
+    await page.locator('.watch-link').click();
+    await video.scrollIntoViewIfNeeded();
+    assert.ok(await video.evaluate(v => v.paused && v.controls && v.playsInline));
+    await video.focus();
+    await page.keyboard.press('Space');
+    await page.waitForFunction(() => {
+      const v = document.querySelector('#watch video');
+      return v.currentTime > 0.2 && v.videoWidth && v.textTracks[0]?.cues?.length;
+    }, null, { timeout: 15000 });
+    await video.evaluate(v => v.pause());
+    await page.locator('#watch').screenshot({ path: path.join(ARTIFACTS, `watch-${page.viewportSize().width}.png`) });
+  }
   page.on('pageerror', error => errors.push(error.message));
   try {
     await page.goto(TARGET_URL);
@@ -22,6 +37,7 @@ const ARTIFACTS = process.env.TNP_TEST_ARTIFACTS || path.resolve('.cache/browser
     await page.evaluate(() => document.fonts.ready);
     assert.ok(await page.evaluate(() => [...document.fonts].some(font => font.family.includes('Pixelify Sans') && font.status === 'loaded')));
     await page.screenshot({ path: path.join(ARTIFACTS, 'home-desktop.png'), fullPage: true });
+    await watchSunday();
     await page.locator('.archive').getByRole('link', { name: /October 29, 2026/ }).click();
     await page.getByRole('search', { name: 'Search this episode', exact: true }).waitFor({ timeout: 5000 });
     const episodeSearch = page.getByRole('searchbox', { name: 'Search this episode', exact: true });
@@ -196,6 +212,7 @@ const ARTIFACTS = process.env.TNP_TEST_ARTIFACTS || path.resolve('.cache/browser
       await page.goto(TARGET_URL);
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
       await page.screenshot({ path: path.join(ARTIFACTS, `home-${width}.png`), fullPage: true });
+      if (width === 390) await watchSunday();
       await page.locator('.archive').getByRole('link', { name: /October 29, 2026/ }).click();
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
       await page.getByRole('button', { name: 'Play episode', exact: true }).click();

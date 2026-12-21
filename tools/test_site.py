@@ -3,13 +3,14 @@
 import json
 import re
 import struct
+import tempfile
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree as ET
 
-from build import ROOT, OUT, card, episode_path, link, shell
+from build import ROOT, OUT, card, episode_path, link, shell, weekly_feature
 
 
 class Links(HTMLParser):
@@ -34,6 +35,31 @@ class Links(HTMLParser):
 
 
 class Archive(unittest.TestCase):
+    def test_weekly_video_follows_the_finished_sunday(self):
+        episodes = [dict(date=day, title='TNP - Week in Review - ' + day,
+                         stories=[dict(number=1, title='Tools & <ideas>')])
+                    for day in ('2026-12-20', '2026-12-21', '2026-12-27')]
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            self.assertEqual('', weekly_feature(episodes, folder))
+            marker = folder / 'week-in-review.json'
+            marker.write_text('{"date":"2026-12-20"}')
+            with self.assertRaises(ValueError):
+                weekly_feature(episodes, folder)
+            for suffix in ('mp4', 'vtt', 'jpg'):
+                (folder / f'week-in-review.{suffix}').write_bytes(b'fixture')
+            page = weekly_feature(episodes, folder)
+            self.assertIn('week-in-review.mp4?v=2026-12-20', page)
+            self.assertIn('Tools &amp; &lt;ideas&gt;', page)
+            self.assertIn('href="2026/12/20/#1"', page)
+            self.assertIn('kind="captions"', page)
+            self.assertNotIn('autoplay', page)
+            marker.write_text('{"date":"2026-12-21"}')
+            with self.assertRaises(ValueError):
+                weekly_feature(episodes, folder)
+            marker.write_text('{"date":"2026-12-27"}')
+            self.assertIn('week-in-review.mp4?v=2026-12-27', weekly_feature(episodes, folder))
+
     def test_share_metadata_icons_and_license_on_all_pages(self):
         config = json.loads((ROOT / 'site.json').read_text())
         image = (ROOT / 'assets/share-card.png').read_bytes()

@@ -1,0 +1,649 @@
+WEBVTT
+
+00:00.000 --> 00:04.367
+John: Which of this week's ideas deserves another afternoon? I'm John,
+
+00:04.367 --> 00:08.734
+John: with our host Liam and Mara. This is Trending Not
+
+00:08.734 --> 00:13.102
+John: Peak, Week in Review for Sunday, December 20. AI helped
+
+00:13.102 --> 00:17.469
+John: write this episode, and our voices are synthetic. Explore the
+
+00:17.469 --> 00:20.526
+John: stories at trending not peak dot com.
+
+00:20.526 --> 00:24.931
+Mara: First up, Molmo 3. We previously covered Molmo 3 on
+
+00:24.931 --> 00:29.336
+Mara: December 18, when we proposed locating components in equipment photographs.
+
+00:29.336 --> 00:33.740
+Mara: Interest in the fine-tuning announcement grew; independent adaptation results remain
+
+00:33.740 --> 00:35.062
+Mara: an open question.
+
+00:35.062 --> 00:38.240
+Liam: Our earlier bet was that a narrow visual task makes
+
+00:38.240 --> 00:41.418
+Liam: adaptation useful. Would you change that bet after looking back?
+
+00:41.418 --> 00:45.432
+Mara: I'd make the acceptance condition sharper. Molmo 3 produces points
+
+00:45.432 --> 00:49.447
+Mara: and masks through dedicated heads. Ai2 has released fine-tuning code
+
+00:49.447 --> 00:53.461
+Mara: for the four-billion- and eight-billion-parameter models. An inspection-tool builder can
+
+00:53.461 --> 00:57.476
+Mara: adapt visual grounding, but the experiment should end with the
+
+00:57.476 --> 01:00.286
+Mara: region displayed correctly in the actual application.
+
+01:00.286 --> 01:05.118
+John: Friday's determined pointer still bothers me. If every training photograph
+
+01:05.118 --> 01:09.951
+John: contains the component, we've taught it that pointing somewhere is
+
+01:09.951 --> 01:11.884
+John: always a respectable answer.
+
+01:11.884 --> 01:16.201
+Mara: Then tomorrow's experiment includes photographs where the component is absent,
+
+01:16.201 --> 01:20.518
+Mara: alongside held-out viewpoints. Compare the original and adapted model on
+
+01:20.518 --> 01:24.835
+Mara: the same images. Record misplaced regions and false detections separately.
+
+01:24.835 --> 01:27.843
+Liam: That's a more demanding test than a handful of attractive
+
+01:27.843 --> 01:30.550
+Liam: masks. What would persuade someone to keep using it?
+
+01:30.550 --> 01:35.076
+John: Less correction on their recurring photographs. Include the time spent
+
+01:35.076 --> 01:39.602
+John: preparing examples. Drawing masks for a week to save a
+
+01:39.602 --> 01:42.770
+John: minute deserves a fairly long payback calculation.
+
+01:42.770 --> 01:45.996
+Mara: Fair. I'd start with a task that already repeats. Molmo
+
+01:45.996 --> 01:49.222
+Mara: 3 gives us an implementation to change, and a point
+
+01:49.222 --> 01:52.448
+Mara: or mask gives us an output we can inspect. Next
+
+01:52.448 --> 01:55.673
+Mara: week, I'd like to see someone publish both the improvement
+
+01:55.673 --> 01:58.254
+Mara: and the cases where adaptation made things worse.
+
+01:58.254 --> 02:02.101
+Liam: Next, Whiteboard brings us back to the enormous pull request.
+
+02:02.101 --> 02:05.948
+Liam: We previously covered Whiteboard on December 18, when we liked
+
+02:05.948 --> 02:09.795
+Liam: its links from diagrams into code and questioned what a
+
+02:09.795 --> 02:13.642
+Liam: walkthrough leaves out. The discussion grew, while review effectiveness remains
+
+02:13.642 --> 02:14.027
+Liam: unmeasured.
+
+02:14.027 --> 02:18.521
+John: My objection survives the weekend. A diagram can explain the
+
+02:18.521 --> 02:23.015
+John: happy path beautifully while the error handling quietly takes a
+
+02:23.015 --> 02:23.464
+John: holiday.
+
+02:23.464 --> 02:27.475
+Mara: And the useful capability survives it too. Whiteboard turns a
+
+02:27.475 --> 02:31.486
+Mara: pull request into an interactive walkthrough. Diagrams link to underlying
+
+02:31.486 --> 02:35.496
+Mara: code; requirements and design decisions link to sources. Reviewers can
+
+02:35.496 --> 02:39.507
+Mara: comment on diagrams, pages or code lines and inspect agent
+
+02:39.507 --> 02:39.908
+Mara: traces.
+
+02:39.908 --> 02:43.294
+Liam: You both sound unchanged. Give me a test that could
+
+02:43.294 --> 02:44.310
+Liam: change somebody's mind.
+
+02:44.310 --> 02:47.873
+Mara: Use a familiar change with a consequential error path. Have
+
+02:47.873 --> 02:51.436
+Mara: a reviewer use Whiteboard to review linked code changes, then
+
+02:51.436 --> 02:54.999
+Mara: ask a question the walkthrough didn't anticipate. Can they follow
+
+02:54.999 --> 02:56.781
+Mara: that question into the implementation?
+
+02:56.781 --> 03:01.366
+John: Let them choose the question. If the author supplies the
+
+03:01.366 --> 03:05.034
+John: diagram and the examination, we're mostly measuring hospitality.
+
+03:05.034 --> 03:08.556
+Mara: Agreed. And compare what they discover with the complete diff.
+
+03:08.556 --> 03:12.078
+Mara: My bet is that the map helps someone begin investigating
+
+03:12.078 --> 03:15.600
+Mara: an unfamiliar change. I'd withdraw that bet if they stop
+
+03:15.600 --> 03:17.713
+Mara: investigating once the explanation feels coherent.
+
+03:17.713 --> 03:21.958
+John: That earns a narrower concession. I can see this helping
+
+03:21.958 --> 03:26.204
+John: a maintainer orient themselves, provided leaving the tour is easy.
+
+03:26.204 --> 03:29.517
+Liam: Next week's useful evidence would show the route a reviewer
+
+03:29.517 --> 03:32.831
+Liam: took to an unexpected finding. That would tell us more
+
+03:32.831 --> 03:34.157
+Liam: than another polished walkthrough.
+
+03:34.157 --> 03:38.682
+John: Turning to sound, the phones are still allowed to talk.
+
+03:38.682 --> 03:43.207
+John: We previously covered Undertone on December 17, introducing its phone-to-phone
+
+03:43.207 --> 03:47.732
+John: messages through sound. Attention continued to grow, though the latest
+
+03:47.732 --> 03:51.351
+John: interval added much less than the earlier one.
+
+03:51.351 --> 03:54.878
+Liam: We proposed comparing a quiet room with ordinary conversation nearby.
+
+03:54.878 --> 03:57.699
+Liam: What makes that more than a party trick?
+
+03:57.699 --> 04:01.408
+Mara: For a teacher or communication-tool developer, it makes the channel
+
+04:01.408 --> 04:05.117
+Mara: tangible. Open Undertone on two phones, allow microphone access and
+
+04:05.117 --> 04:08.826
+Mara: leave the app open. Public posts can pass between nearby
+
+04:08.826 --> 04:12.535
+Mara: devices without Wi-Fi or mobile data. Other phones can read
+
+04:12.535 --> 04:13.648
+Mara: and relay them.
+
+04:13.648 --> 04:17.602
+John: The word public is doing useful work there. I'd send
+
+04:17.602 --> 04:20.765
+John: invented text and concentrate on whether it arrives.
+
+04:20.765 --> 04:24.358
+Mara: Exactly. The interface lists modes from one point five bytes
+
+04:24.358 --> 04:27.952
+Mara: per second for its longest-reach setting to about a hundred
+
+04:27.952 --> 04:31.545
+Mara: five with phones side by side. Some require stationary phones.
+
+04:31.545 --> 04:33.701
+Mara: There's also an audible melody mode.
+
+04:33.701 --> 04:35.326
+Liam: Would you start with the fastest?
+
+04:35.326 --> 04:38.890
+Mara: I'd start with one short post and hold the mode
+
+04:38.890 --> 04:42.455
+Mara: fixed while changing distance. Then repeat with conversation nearby. After
+
+04:42.455 --> 04:46.019
+Mara: that, compare modes. Otherwise a successful delivery won't tell us
+
+04:46.019 --> 04:47.088
+Mara: which change helped.
+
+04:47.088 --> 04:50.786
+John: And repeat on a different pair of phones before designing
+
+04:50.786 --> 04:54.483
+John: the classroom around it. The speaker is part of the
+
+04:54.483 --> 04:56.702
+John: experiment, however sophisticated the software looks.
+
+04:56.702 --> 05:00.517
+Mara: Yes. The next interesting contribution could be a simple delivery
+
+05:00.517 --> 05:04.332
+Mara: table that another classroom can reproduce. A small acoustic modem
+
+05:04.332 --> 05:07.766
+Mara: gives students something they can hear, move and measure.
+
+05:07.766 --> 05:11.465
+Liam: For a change of scale, UK mountains in the Grand
+
+05:11.465 --> 05:15.164
+Liam: Canyon. We previously covered UK mountains in the Grand Canyon
+
+05:15.164 --> 05:18.863
+Liam: on December 18, asking whether Welsh mountains fit inside it.
+
+05:18.863 --> 05:22.562
+Liam: The terrain experiment attracted more attention; its geometric assumptions remain
+
+05:22.562 --> 05:23.302
+Liam: the same.
+
+05:23.302 --> 05:28.097
+John: I requested that Wales remain upright until everyone understood the
+
+05:28.097 --> 05:31.933
+John: cross-section. I stand by this modest planning condition.
+
+05:31.933 --> 05:35.643
+Mara: The cross-section is exactly where I'd begin with a geography
+
+05:35.643 --> 05:39.353
+Mara: class. The browser tool lets you move and rotate ten
+
+05:39.353 --> 05:43.063
+Mara: UK ranges, compare placements and inspect whether terrain intersects canyon
+
+05:43.063 --> 05:45.660
+Mara: rock or rises above the selected rim.
+
+05:45.660 --> 05:48.639
+Liam: What stands out about the design rather than the scenery?
+
+05:48.639 --> 05:52.216
+Mara: How much the definition of the object matters. Each range
+
+05:52.216 --> 05:55.793
+Mara: has a flat base below its lowest sampled point. Only
+
+05:55.793 --> 05:59.370
+Mara: terrain above that cut moves. A gap underneath is allowed.
+
+05:59.370 --> 06:02.232
+Mara: Balance and stability aren't part of the test.
+
+06:02.232 --> 06:06.615
+John: Which changes the classroom question. Before dragging anything, ask students
+
+06:06.615 --> 06:10.998
+John: to draw what they think we're moving. They may be
+
+06:10.998 --> 06:13.189
+John: imagining a rather different mountain.
+
+06:13.189 --> 06:17.053
+Mara: Yes. Then compare true scale with exaggerated relief and ask
+
+06:17.053 --> 06:20.917
+Mara: whether their prediction changes. A browser-graphics learner could build a
+
+06:20.917 --> 06:24.781
+Mara: smaller version of that exercise around a familiar local landscape.
+
+06:24.781 --> 06:28.110
+Liam: So the useful pattern is a question, an explicit model
+
+06:28.110 --> 06:30.440
+Liam: and controls that let someone challenge it.
+
+06:30.440 --> 06:34.362
+John: I'll concede this is a better scale lesson than my
+
+06:34.362 --> 06:38.284
+John: initial geographical storage joke allowed. Pick a placement with a
+
+06:38.284 --> 06:42.206
+John: narrow clearance, read the method and decide whether the terrain
+
+06:42.206 --> 06:44.167
+John: uncertainty could change the answer.
+
+06:44.167 --> 06:48.145
+Liam: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not
+
+06:48.145 --> 06:52.124
+Liam: Peak. More practical possibilities after the break. Take a look
+
+06:52.124 --> 06:53.715
+Liam: at intelligrit dot com.
+
+06:53.715 --> 06:57.190
+Liam: Back from the break, MiniMax M4 has a hosting option
+
+06:57.190 --> 07:00.664
+Liam: we passed over: M4 and M4 Highspeed are available on
+
+07:00.664 --> 07:04.139
+Liam: U.S. infrastructure through partners. It deserves a look because deployment
+
+07:04.139 --> 07:07.614
+Liam: location can decide whether a team can test a model
+
+07:07.614 --> 07:08.309
+Liam: at all.
+
+07:08.309 --> 07:12.637
+Mara: MiniMax documents a dedicated U.S. endpoint. It says requests are
+
+07:12.637 --> 07:16.966
+Mara: decrypted in the United States and routed exclusively to inference
+
+07:16.966 --> 07:21.295
+Mara: infrastructure there, with zero data retention enabled by default. Application
+
+07:21.295 --> 07:24.758
+Mara: teams evaluating regional hosting get another concrete option.
+
+07:24.758 --> 07:29.410
+John: Those are useful provider commitments to inspect. What's the speed
+
+07:29.410 --> 07:30.340
+John: option cost?
+
+07:30.340 --> 07:34.277
+Mara: The announcement lists M4 at a dollar twenty per million
+
+07:34.277 --> 07:38.214
+Mara: input tokens and four dollars sixty-five per million output tokens.
+
+07:38.214 --> 07:42.151
+Mara: Highspeed doubles those rates and advertises roughly two to three
+
+07:42.151 --> 07:45.695
+Mara: times faster output generation. Both U.S. offerings are pay-as-you-go.
+
+07:45.695 --> 07:48.841
+Liam: I'd compare one known application request across the two. Output
+
+07:48.841 --> 07:51.987
+Liam: generation speed leaves the rest of the wait to measure.
+
+07:51.987 --> 07:57.048
+John: And compare the complete bill. Tuesday's harness discussion still applies:
+
+07:57.048 --> 08:02.110
+John: model pricing doesn't tell you how much repeated context your
+
+08:02.110 --> 08:03.122
+John: application sends.
+
+08:03.122 --> 08:07.346
+Mara: Inside training infrastructure, Agent Substrate on Google Kubernetes Engine tackles
+
+08:07.346 --> 08:11.571
+Mara: an expensive pause: accelerators waiting while agent environments get ready.
+
+08:11.571 --> 08:15.795
+Mara: We passed over this expansion, and its practical bottleneck deserves
+
+08:15.795 --> 08:16.640
+Mara: another look.
+
+08:16.640 --> 08:18.896
+John: What's actually being timed?
+
+08:18.896 --> 08:23.281
+Mara: Google reports launching a million concurrent sandboxes in under twenty-eight
+
+08:23.281 --> 08:27.666
+Mara: seconds, with zero failures, on one GKE cluster. That's a
+
+08:27.666 --> 08:32.050
+Mara: burst launch benchmark. The expansion also introduces env-rl, an open-source
+
+08:32.050 --> 08:36.435
+Mara: rollout stack built on Substrate, with image streaming aimed at
+
+08:36.435 --> 08:37.751
+Mara: large software-training environments.
+
+08:37.751 --> 08:40.491
+Liam: Who benefits before they need a million anything?
+
+08:40.491 --> 08:44.094
+Mara: A team training or evaluating coding agents whose rollouts wait
+
+08:44.094 --> 08:47.697
+Mara: for isolated environments. They could first measure how much of
+
+08:47.697 --> 08:51.300
+Mara: each attempt is environment setup, then examine whether this architecture
+
+08:51.300 --> 08:52.381
+Mara: addresses that delay.
+
+08:52.381 --> 08:55.961
+John: Measure through to a useful test result. A million rooms
+
+08:55.961 --> 08:59.540
+John: with the lights on doesn't mean a million jobs have
+
+08:59.540 --> 08:59.898
+John: finished.
+
+08:59.898 --> 09:04.283
+Mara: Agreed. Next week's interesting result would sustain repeated environment creation
+
+09:04.283 --> 09:08.668
+Mara: and image loading while reporting completed rollouts and cost. That
+
+09:08.668 --> 09:13.053
+Mara: connects the infrastructure improvement to accelerator time somebody can actually
+
+09:13.053 --> 09:13.491
+Mara: recover.
+
+09:13.491 --> 09:17.084
+Liam: At the robot table, pi-one, written as the Greek letter
+
+09:17.084 --> 09:20.677
+Liam: pi followed by one, is Physical Intelligence's action-native model. We
+
+09:20.677 --> 09:24.270
+Liam: passed over the paper this week. It deserves attention for
+
+09:24.270 --> 09:26.785
+Liam: how it joins perception, reasoning and movement.
+
+09:26.785 --> 09:30.907
+Mara: The authors start from a pretrained language-only model, add their
+
+09:30.907 --> 09:35.028
+Mara: own vision encoder and train vision and action jointly. Their
+
+09:35.028 --> 09:39.150
+Mara: abstract describes tasks including putting away laundry according to preferences,
+
+09:39.150 --> 09:41.623
+Mara: preparing dishes and assembling wire harnesses.
+
+09:41.623 --> 09:46.143
+John: Long tasks are where a small error gets time to
+
+09:46.143 --> 09:49.760
+John: acquire consequences. What should a robotics researcher examine?
+
+09:49.760 --> 09:53.579
+Mara: How the model carries progress between subtasks and connects a
+
+09:53.579 --> 09:57.398
+Mara: plan to the next motion. The authors report longer autonomous
+
+09:57.398 --> 10:01.217
+Mara: execution than prior models. I'd choose one multi-step task and
+
+10:01.217 --> 10:05.036
+Mara: record where intervention becomes necessary, separating a planning mistake from
+
+10:05.036 --> 10:06.564
+Mara: a failed physical action.
+
+10:06.564 --> 10:08.763
+Liam: Would that change how someone designs training?
+
+10:08.763 --> 10:12.177
+Mara: It gives them a reason to investigate learning visual and
+
+10:12.177 --> 10:15.591
+Mara: action representations together. That's a research direction they can study
+
+10:15.591 --> 10:19.005
+Mara: now. This paper doesn't put a household robot on general
+
+10:19.005 --> 10:19.347
+Mara: sale.
+
+10:19.347 --> 10:23.903
+John: Next week, show us the interrupted attempts alongside the completed
+
+10:23.903 --> 10:28.458
+John: sequence. Recovery is part of the task I'd want to
+
+10:28.458 --> 10:28.914
+John: understand.
+
+10:28.914 --> 10:33.995
+John: And finally, DeepSeek Harness plugins offers a pleasantly concrete discovery
+
+10:33.995 --> 10:39.076
+John: we passed over: a Kanban board, session handoffs, git review
+
+10:39.076 --> 10:44.158
+John: and repeatable YAML workflows. Someone has noticed that operating the
+
+10:44.158 --> 10:46.190
+John: agents is also work.
+
+10:46.190 --> 10:49.925
+Mara: The MIT-licensed collection includes a workspace for focused sessions and
+
+10:49.925 --> 10:53.659
+Mara: a sidecar showing a session's goal, current request and problems.
+
+10:53.659 --> 10:57.393
+Mara: You can review a presented commit and quote lines back
+
+10:57.393 --> 10:58.514
+Mara: to the agent.
+
+10:58.514 --> 11:00.944
+Liam: Which piece would you actually keep open tomorrow?
+
+11:00.944 --> 11:04.847
+Mara: I'd use DeepSeek Harness plugins to rerun YAML workflows. Take
+
+11:04.847 --> 11:08.751
+Mara: one maintenance routine with clear steps and a review point,
+
+11:08.751 --> 11:12.654
+Mara: encode it, and repeat it on another small change. Then
+
+11:12.654 --> 11:14.996
+Mara: examine which steps still require improvisation.
+
+11:14.996 --> 11:18.964
+John: I'd inspect the handoff too. Continuing a long session in
+
+11:18.964 --> 11:22.932
+John: a fresh one with a brief sounds useful, provided the
+
+11:22.932 --> 11:26.900
+John: brief carries the unresolved problem rather than just the agent's
+
+11:26.900 --> 11:27.297
+John: confidence.
+
+11:27.297 --> 11:31.032
+Mara: That's a good companion test. Ask the fresh session to
+
+11:31.032 --> 11:34.766
+Mara: identify the next action and the uncertainty before it edits
+
+11:34.766 --> 11:38.501
+Mara: anything. The guide also documents scheduled scripts for background polling
+
+11:38.501 --> 11:39.995
+Mara: without spending model tokens.
+
+11:39.995 --> 11:43.256
+Liam: That gives next week a manageable assignment: repeat a familiar
+
+11:43.256 --> 11:46.517
+Liam: routine and inspect what survives the handoff. Keep a record
+
+11:46.517 --> 11:49.452
+Liam: of where a person still has to step in.
+
+11:49.452 --> 11:52.988
+Mara: Explore Molmo 3 to adapt visual grounding, Whiteboard to review
+
+11:52.988 --> 11:56.524
+Mara: linked code changes, and DeepSeek Harness plugins to rerun YAML
+
+11:56.524 --> 12:00.061
+Mara: workflows. Next week, look for an example you can inspect
+
+12:00.061 --> 12:03.597
+Mara: and a result you can repeat. I'm Mara, with Liam
+
+12:03.597 --> 12:07.133
+Mara: and John. Thanks for listening to Trending Not Peak. The
+
+12:07.133 --> 12:10.669
+Mara: projects and sources are at trending not peak dot com.

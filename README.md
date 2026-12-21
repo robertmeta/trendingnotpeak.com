@@ -27,6 +27,11 @@ and each edition's original publication timestamp. The feed uses the audio URLs
 and byte counts from the public episode records. Commit both the source and generated files. GitHub Pages serves
 `main` → `/docs`; a push updates the site.
 
+The homepage features the most recent Sunday video alongside the latest daily
+edition. The player uses the matching `docs/video/week-in-review.mp4`, English
+`.vtt` captions and `.jpg` poster. The adjacent `.json` file identifies the
+Sunday edition by its `date`. Replace the four files together and rebuild.
+
 For visual or interaction changes, also run `TNP_TEST_URL=https://your-site-root/`
 `make test-journeys` with Playwright and Chromium already available to Node.
 Run `make test-podcast` for feed navigation, artwork, transcript and enclosure
