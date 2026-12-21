@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 22.976,
+      "title": "Give a vision model a task worth adapting"
+    },
+    {
+      "startTime": 121.304,
+      "title": "Can a review map survive leaving the guided tour?"
+    },
+    {
+      "startTime": 217.807,
+      "title": "Give acoustic messaging an ordinary room"
+    },
+    {
+      "startTime": 312.016,
+      "title": "Make the mountain experiment explain its geometry"
+    },
+    {
+      "startTime": 409.017,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 419.165,
+      "title": "Choose where an M4 request runs"
+    },
+    {
+      "startTime": 489.172,
+      "title": "Keep agent training from waiting on environments"
+    },
+    {
+      "startTime": 560.141,
+      "title": "Train robot perception and action together"
+    },
+    {
+      "startTime": 636.164,
+      "title": "Make agent routines easier to repeat"
+    },
+    {
+      "startTime": 717.302,
+      "title": "Closing"
+    }
+  ]
+}
