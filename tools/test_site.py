@@ -41,24 +41,35 @@ class Archive(unittest.TestCase):
                     for day in ('2026-12-20', '2026-12-21', '2026-12-27')]
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)
-            self.assertEqual('', weekly_feature(episodes, folder))
+            notes = folder / 'video-notes'
+            self.assertEqual('', weekly_feature(episodes, folder, notes))
             marker = folder / 'week-in-review.json'
             marker.write_text('{"date":"2026-12-20"}')
             with self.assertRaises(ValueError):
-                weekly_feature(episodes, folder)
+                weekly_feature(episodes, folder, notes)
             for suffix in ('mp4', 'vtt', 'jpg'):
                 (folder / f'week-in-review.{suffix}').write_bytes(b'fixture')
-            page = weekly_feature(episodes, folder)
+            page = weekly_feature(episodes, folder, notes)
             self.assertIn('week-in-review.mp4?v=2026-12-20', page)
             self.assertIn('Tools &amp; &lt;ideas&gt;', page)
             self.assertIn('href="2026/12/20/#1"', page)
             self.assertIn('kind="captions"', page)
             self.assertNotIn('autoplay', page)
+            notes.mkdir()
+            (notes / '2026-12-20.html').write_text('<p>Video chapters</p>')
+            revised = weekly_feature(episodes, folder, notes)
+            self.assertIn('Video chapters', revised)
+            self.assertNotIn('href="2026/12/20/#1"', revised)
+            self.assertNotIn('transcripts/2026-12-20.txt', revised)
+            (folder / 'week-in-review.mp4').write_bytes(b'new cut')
+            self.assertNotEqual(revised, weekly_feature(episodes, folder, notes))
             marker.write_text('{"date":"2026-12-21"}')
             with self.assertRaises(ValueError):
-                weekly_feature(episodes, folder)
+                weekly_feature(episodes, folder, notes)
             marker.write_text('{"date":"2026-12-27"}')
-            self.assertIn('week-in-review.mp4?v=2026-12-27', weekly_feature(episodes, folder))
+            following = weekly_feature(episodes, folder, notes)
+            self.assertIn('week-in-review.mp4?v=2026-12-27', following)
+            self.assertNotIn('Video chapters', following)
 
     def test_share_metadata_icons_and_license_on_all_pages(self):
         config = json.loads((ROOT / 'site.json').read_text())

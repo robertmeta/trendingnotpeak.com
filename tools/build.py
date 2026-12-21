@@ -191,7 +191,7 @@ def episode_page(episode, config, prefix='../../../'):
     return shell(label(day), body, prefix, config['base_url'] + '/' + episode_path(day), config)
 
 
-def weekly_feature(episodes, folder):
+def weekly_feature(episodes, folder, notes_dir):
     """The video has its own edition date, independent of the latest daily show."""
     marker = folder / 'week-in-review.json'
     if not marker.is_file():
@@ -204,23 +204,31 @@ def weekly_feature(episodes, folder):
         path = folder / f'week-in-review.{suffix}'
         if path.is_symlink() or not path.is_file() or not path.stat().st_size:
             raise ValueError(f'Missing weekly video asset: {suffix}')
-    route = episode_path(day)
-    links = ''.join(f'<li><a href="{route}#{s["number"]}">{escape(s["title"])}</a></li>'
-                    for s in episode['stories'][:3])
+    with (folder / 'week-in-review.mp4').open('rb') as movie:
+        version = day + '-' + hashlib.file_digest(movie, 'sha256').hexdigest()[:12]
+    # A revised cut can have different chapters and dialogue from the podcast.
+    notes = notes_dir / f'{day}.html'
+    if notes.is_file():
+        description = notes.read_text()
+    else:
+        route = episode_path(day)
+        links = ''.join(f'<li><a href="{route}#{s["number"]}">{escape(s["title"])}</a></li>'
+                        for s in episode['stories'][:3])
+        description = f'''<ul>{links}</ul>
+<a class="weekly-notes" href="{route}">All {len(episode['stories'])} stories ↗</a>
+<a class="weekly-notes" href="./transcripts/{day}.txt">Transcript ↗</a>'''
     return f'''<section id="watch" class="weekly" aria-labelledby="weekly-title">
 <div class="weekly-copy"><p class="eyebrow">Sunday video · <time datetime="{day}">{label(day)}</time></p>
 <h2 id="weekly-title">Week in Review<span class="accent">.</span></h2>
-<ul>{links}</ul>
-<a class="weekly-notes" href="{route}">All {len(episode['stories'])} stories ↗</a>
-<a class="weekly-notes" href="./transcripts/{day}.txt">Transcript ↗</a></div>
+{description}</div>
 <video aria-labelledby="weekly-title" controls playsinline preload="none" width="1280" height="720"
- poster="./video/week-in-review.jpg?v={day}" src="./video/week-in-review.mp4?v={day}">
-<track kind="captions" label="English" srclang="en" src="./video/week-in-review.vtt?v={day}" default>
-<a href="./video/week-in-review.mp4?v={day}">Watch the video</a></video></section>'''
+ poster="./video/week-in-review.jpg?v={version}" src="./video/week-in-review.mp4?v={version}">
+<track kind="captions" label="English" srclang="en" src="./video/week-in-review.vtt?v={version}" default>
+<a href="./video/week-in-review.mp4?v={version}">Watch the video</a></video></section>'''
 
 
 def home(episodes, config):
-    video = weekly_feature(episodes, OUT / 'video')
+    video = weekly_feature(episodes, OUT / 'video', ROOT / 'video-notes')
     watch = '<a class="watch-link" href="#watch">▶ Watch Week in Review</a>' if video else ''
     latest = episodes[-1]
     lead = latest['stories'][0]

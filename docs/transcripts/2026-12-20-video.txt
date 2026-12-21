@@ -1,0 +1,113 @@
+Opening
+John: We closed a show with a mountain. Turns out we buried the lead. I'm John, with Liam and Mara. This is Trending Not Peak, Week in Review for Sunday, December 20. AI helped write this. Our voices are synthetic. Sources at trending not peak dot com.
+
+Good pick, wrong spot
+Liam: We covered the Welsh mountains on Friday, and by Saturday the post picked up more than half again as many likes. Why did we save that for last?
+Mara: Because it sounded like a joke. Could you fit the Brecon Beacons inside the Grand Canyon? Then I hear myself asking, which way up?
+John: Exactly. The mountains earned a better spot. You could join that argument halfway through a sentence.
+
+A whale did it first
+Mara: Before we give the mountain the whole show, remember the whale? We covered Open Water on Monday. By Tuesday the announcement picked up over half as many likes again.
+John: I remember the shipwreck. It took me a second to remember why we had a whale on a developer show.
+Liam: The ocean was being drawn in real time in a browser. And you could read the code behind the scene.
+Mara: That's two scenic detours that kept drawing attention. Maybe we keep filing the easiest stories to understand under dessert.
+John: There's a reason dessert gets its own menu. That whale got more of a second look than our Monday lead did.
+
+We caught the tail of the conversation
+Mara: We covered Undertone on Thursday. Two phones sending messages through sound. The thread had already taken off, and the discussion barely moved after that.
+John: We got to the party just in time to help with the chairs.
+Liam: Undertone caught us late. I still like the story. Giving ourselves credit for spotting it early would be generous.
+
+Sakana kept climbing
+Liam: Here's one where we gave it top billing. We covered Sakana Code on Wednesday and the repository added stars on both of the next two days. That's the coding agent with the interchangeable parts.
+John: I'll give you the win with a deduction. The biggest jump in our readings came before Wednesday.
+Mara: True. But we caught a second day of growth and then a third. Less each time, still moving.
+Liam: That's the difference between seeing something first and catching it while there's still something happening. We did the second one.
+John: Put it down as a win. And please write down the day we got there. Otherwise every chart starts to look like a victory lap.
+
+A big opening can fool us
+John: Compare that with the browser research we covered first on Monday. The one about an agent clicking perfectly reasonable buttons and getting nowhere. It came in with a lot of attention and the post barely budged by Tuesday.
+Liam: Action Decision Models. That was almost impossible to resist as an opening. Everybody knows the feeling of watching a computer make a mistake very deliberately.
+Mara: I think we fell for the size of the crowd that was already there. Good explanation of a familiar problem. Weak call on where attention was heading.
+Liam: And there's our Monday running order again. We led with the bigger number. The whale had the better day after.
+
+The demo was the pitch
+John: When we covered shot-scraper video Monday, the pitch was simple. An agent could leave you a recording of the browser doing the job. On that announcement, likes nearly doubled by Tuesday.
+Mara: Good call. The demo was the whole pitch. You could see the difference between a working button and a very confident paragraph about a button.
+
+The handoff had legs
+Mara: We covered the VS Code handoff on Wednesday. Leave your desk, pick up the same agent session on your phone. By Thursday the release post gained more than half again as many likes.
+Liam: I went back to the release notes. There's a patch listed there now, one point one fifty-one point one. That came later.
+John: So the patch gets no credit for Thursday. And for all we know people were excited about something else in the release.
+Mara: Fair. I'd give us the release. I'll give you the asterisk on the phone.
+
+The duck was a weak signal
+Liam: Then there's the duck. We covered Clackety on Tuesday, the website that lets a quiet keyboard sound mechanical. Or, for reasons I respect, like a duck. On Hacker News the thread gained just a little ground by Wednesday.
+John: If we're keeping score, that's a miss. I remember the duck better than half the things we gave ten times the explanation.
+Mara: You just made the case for putting it at the end of the show. I thought the whole point of that slot was giving somebody a story to retell at lunch.
+John: Absolutely. I'd put it there again. I'd also take the loss on the trend.
+
+The thread slowed, the work continued
+Mara: One more quiet one. We covered the IKEA air monitor modification on Monday. The headline for us was fixing the temperature reading. By Wednesday the discussion gained less ground each day.
+Liam: And when we went back to the project?
+Mara: Thursday's code added a setting for how often the fan gets cleaned. That detail made me laugh. We left this thing on the workbench and somebody was already thinking about maintenance.
+John: That's a much better defense of the pick than the size of the thread. A very specific problem with somebody still working on it. The discussion had slowed down by the time the fan got its own schedule.
+
+Thanks to Intelligrit
+Liam: Thanks to Intelligrit, our sponsor, for backing Trending Not Peak. Find them at intelligrit dot com. Now, the one that split the room.
+
+A quiet thread and a moving project
+Liam: We covered LocalGPT on Thursday. A phone front end for a model on your computer. On Hacker News the thread score was flat the next morning. Bad pick?
+John: For momentum? Yes.
+Mara: Hang on. We went back to the repository. By Saturday the project had added tools for the model to read past chats.
+Liam: LocalGPT split the room. We caught a project moving, but the conversation stalled.
+
+A strong call with a free offer attached
+Liam: On Thursday we covered Raven One. It grades the whole trail of things an agent did, right down to the tools it called. By Friday likes on the announcement rose by more than half. That goes in the win column.
+John: Read the small print on our win. What did it cost to use?
+Mara: Free through the end of December was the offer. And yes, that was right there in the announcement.
+John: The offer got a good slot in our story too. I still think it counts. I just wouldn't award us a medal for discovering that people like free things.
+
+Our lead lost the comparison
+Mara: That makes Thursday's actual lead interesting. We covered the small version of MolmoWeb first. An agent that runs in a browser with eight gigabytes of graphics memory. By Friday the announcement grew much more slowly than Raven’s.
+Liam: I remember the eight gigabytes. A listener could hear that and immediately know whether their computer was in the running.
+John: Which is a perfectly good reason to lead with it. We just gave the bigger headline to the smaller move.
+Liam: Two for two on rising posts, then. Half credit for how we ordered them.
+
+The bill was the hook
+John: Tuesday we covered MiniMax Code. Same model, eight different ways of running it. By Wednesday the research post added about a quarter more likes. I'm calling that a solid pick.
+Mara: The line I remember is that the best scores were close and the amount of text the systems chewed through was all over the place.
+Liam: We could've turned that into a horse race. Which setup won?
+John: Yes, and I'd have forgotten the answer by breakfast. The possibility of paying very different bills for similar scores is the bit that stuck.
+
+When every story sounds like an agent story
+Mara: Same morning, we covered the change to LangSmith Chat. Give it a continuing assignment instead of asking a question once. In likes, the announcement gained about a quarter by Wednesday.
+Liam: Pretty much the same relative move as MiniMax. Why do I remember the first one so much better?
+John: Because on a week like this, saying the assistant can keep working practically counts as the weather report.
+Mara: Fair criticism of our lineup. A respectable call on interest. We also gave people a lot of very similar names to hold in their heads.
+
+The question held up
+Mara: We covered Whiteboard on Friday. By Saturday the comment count grew faster than the score on Hacker News. Remember the question about that guided tour of a code change?
+John: Who shows you the bit the tour guide left out?
+Mara: Right. Good pick because that question works even if you never open Whiteboard. Every reviewer knows that feeling.
+
+The outsider made it memorable
+Liam: One that broke through for me was the audit paper we covered Wednesday. By Thursday the post picked up more than half again as many likes. This was the proposal for an outside auditor's agent working inside an AI company.
+Mara: The outsider gets to ask the questions. The company still controls the building. You can hear the tension in that before anybody says the word infrastructure.
+John: Good call. And I'm glad we described it as a proposal. An interesting argument can catch on well before anybody agrees to live by it.
+
+The line we remembered
+Mara: Also on Wednesday we covered Liquid's model for little decisions, like which department gets a message. By Thursday the announcement gained nearly half again as many likes.
+John: I know the one. An inexpensive wrong department is still the wrong department.
+Liam: You got your line back in. Can you remember the name of the model?
+John: I'm going to exercise my right to look at the running order.
+Mara: D one point three. That's a win on the direction of travel. And a useful reminder that sometimes the example gets remembered long after the name goes missing.
+John: It was Wednesday. I stand by the department. I withdraw any claim to have remembered a decimal point.
+
+A modest finish for our lead
+Liam: Last one. We covered Molmo 3 at the top of Friday’s show. By Saturday the announcement got a modest lift. The mountain post started behind it on likes and finished ahead.
+John: We spent our best slot on fine-tuning and hid a whole mountain at the back.
+Mara: I stand by covering the model. I’m giving our running order a C.
+
+Closing
+Mara: The mountains earned a better spot. Undertone caught us late. LocalGPT split the room. My grade for us? Pretty good taste, questionable timing. That's Trending Not Peak. The stories and our original calls are at trending not peak dot com.
