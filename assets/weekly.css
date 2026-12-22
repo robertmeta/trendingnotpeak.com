@@ -26,6 +26,24 @@
   box-shadow: 6px 6px 0 var(--black);
 }
 .weekly video:focus-visible { outline: 3px solid var(--gold); outline-offset: 6px; }
+.video-speed:not([hidden]) {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 16px;
+  font: 600 1rem var(--ui);
+}
+.video-speed select {
+  min-height: 44px;
+  padding: 6px 10px;
+  color: var(--mint);
+  background: var(--panel);
+  border: 2px solid var(--line);
+  box-shadow: 3px 3px 0 var(--black);
+  cursor: pointer;
+}
+.video-speed select:hover { border-color: var(--mint); }
 @media (max-width: 820px) {
   .weekly { grid-template-columns: 1fr; padding: 26px 0; gap: 18px; margin-bottom: 36px; }
   .weekly ul { display: none; }

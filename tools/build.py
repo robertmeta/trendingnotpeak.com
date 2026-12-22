@@ -56,7 +56,8 @@ def shell(title, body, prefix, canonical, config, *, video=False):
     page_title = f'{title} · Trending Not Peak'
     share_image = link(asset('share-card.png', absolute=True))
     description = escape(config['description'], quote=True)
-    video_style = f'<link rel="stylesheet" href="{asset("weekly.css")}">' if video else ''
+    video_assets = (f'<link rel="stylesheet" href="{asset("weekly.css")}">'
+                    f'<script src="{asset("weekly.js")}" defer></script>') if video else ''
 
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -72,7 +73,7 @@ def shell(title, body, prefix, canonical, config, *, video=False):
 <meta name="theme-color" content="#15182f"><link rel="preload" href="{prefix}assets/fonts/PixelifySans.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="{asset('style.css')}"><script src="{asset('site.js')}" defer></script>
 <link rel="stylesheet" href="{asset('cassette.css')}"><script src="{asset('cassette.js')}" defer></script>
-{video_style}</head><body><a class="skip" href="#main">Skip to content</a>
+{video_assets}</head><body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><a class="brand" href="{prefix}" aria-label="Trending Not Peak home"><img src="{asset('mark.svg')}" width="48" height="48" alt="">trending<span>not</span>peak<span class="brand-dot">.</span></a>
 <nav aria-label="Main navigation"><a href="{prefix}#listen">Listen</a><a href="{prefix}#archive">Editions</a><a href="{prefix}#method">How we pick</a><a href="{prefix}feed.xml">Podcast RSS</a><a href="{link(config['repository'])}">Source</a></nav></header>
 <main id="main">{body}</main>
@@ -234,10 +235,17 @@ def weekly_feature(episodes, folder, notes_dir):
 <div class="weekly-copy"><p class="eyebrow">Sunday video · <time datetime="{day}">{label(day)}</time></p>
 <h2 id="weekly-title">Week in Review<span class="accent">.</span></h2>
 {description}</div>
+<div class="weekly-player">
 <video aria-labelledby="weekly-title" controls playsinline preload="none" width="1280" height="720"
  poster="./video/week-in-review.jpg?v={version}" src="./video/week-in-review.mp4?v={version}">
 <track kind="captions" label="English" srclang="en" src="./video/week-in-review.vtt?v={version}" default>
-<a href="./video/week-in-review.mp4?v={version}">Watch the video</a></video></section>'''
+<a href="./video/week-in-review.mp4?v={version}">Watch the video</a></video>
+<label class="video-speed" hidden>Video speed
+<select id="video-speed">
+<option value="0.5">0.5×</option><option value="0.75">0.75×</option>
+<option value="1" selected>1×</option><option value="1.25">1.25×</option>
+<option value="1.5">1.5×</option><option value="1.75">1.75×</option><option value="2">2×</option>
+</select></label></div></section>'''
 
 
 def home(episodes, config):

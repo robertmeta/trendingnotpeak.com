@@ -13,19 +13,46 @@ const ARTIFACTS = process.env.TNP_TEST_ARTIFACTS || path.resolve('.cache/browser
   const browser = await chromium.launch({ headless: false, args: ['--mute-audio'] });
   const page = await browser.newPage({ viewport: { width: 1380, height: 980 } });
   const errors = [];
+  async function checkPlaybackSpeed(player) {
+    // Measure a sustained stretch so startup buffering does not dominate the sample.
+    const actualRate = await player.evaluate(async media => {
+      const start = media.currentTime;
+      const clock = performance.now();
+      while (media.currentTime - start < 4.5 && performance.now() - clock < 8000) {
+        await new Promise(resolve => setTimeout(resolve, 50));
+      }
+      return (media.currentTime - start) / ((performance.now() - clock) / 1000);
+    });
+    assert.ok(actualRate > 1.25 && actualRate < 1.75, `Expected actual 1.5× playback, observed ${actualRate}`);
+  }
   async function watchSunday() {
     const video = page.locator('#watch video');
     if (!await video.count()) return;
     await page.locator('.watch-link').click();
     await video.scrollIntoViewIfNeeded();
     assert.ok(await video.evaluate(v => v.paused && v.controls && v.playsInline));
+    const speed = page.getByRole('combobox', { name: 'Video speed' });
+    assert.ok(await speed.isVisible());
+    assert.equal(await speed.inputValue(), '1');
+    await speed.selectOption('1.5');
+    assert.ok(await video.evaluate(v => v.paused && v.playbackRate === 1.5));
     await video.focus();
     await page.keyboard.press('Space');
     await page.waitForFunction(() => {
       const v = document.querySelector('#watch video');
       return v.currentTime > 0.2 && v.videoWidth && v.textTracks[0]?.cues?.length;
     }, null, { timeout: 15000 });
-    await video.evaluate(v => v.pause());
+    await checkPlaybackSpeed(video);
+    for (const value of ['0.5', '0.75', '1', '1.25', '1.75', '2']) {
+      await speed.selectOption(value);
+      assert.equal(await video.evaluate(v => v.playbackRate), Number(value));
+    }
+    await video.evaluate(v => { v.pause(); v.playbackRate = 1.5; });
+    await page.waitForFunction(() => document.querySelector('#video-speed').value === '1.5');
+    await page.reload();
+    assert.equal(await speed.inputValue(), '1.5');
+    assert.ok(await video.evaluate(v => v.paused && v.playbackRate === 1.5));
+    await speed.selectOption('1');
     await page.locator('#watch').screenshot({ path: path.join(ARTIFACTS, `watch-${page.viewportSize().width}.png`) });
   }
   page.on('pageerror', error => errors.push(error.message));
@@ -107,10 +134,7 @@ const ARTIFACTS = process.env.TNP_TEST_ARTIFACTS || path.resolve('.cache/browser
     assert.equal(await player.evaluate(a => a.playbackRate), 1.5);
     await page.getByRole('button', { name: 'Play episode', exact: true }).press('Space');
     await page.waitForFunction(() => { const audio = document.querySelector('audio'); return !audio.paused && audio.currentTime > 0; });
-    const pacing = await page.evaluate(() => ({ time: document.querySelector('audio').currentTime, clock: performance.now() }));
-    await page.waitForFunction(t => document.querySelector('audio').currentTime > t + 1.5, pacing.time);
-    const actualRate = await page.evaluate(before => (document.querySelector('audio').currentTime - before.time) / ((performance.now() - before.clock) / 1000), pacing);
-    assert.ok(actualRate > 1.25 && actualRate < 1.75, `Expected actual 1.5× playback, observed ${actualRate}`);
+    await checkPlaybackSpeed(player);
     for (const value of ['0.75', '1', '1.25', '1.75', '2', '1.5']) {
       await speed.selectOption(value);
       assert.equal(await player.evaluate(a => a.playbackRate), Number(value));
@@ -236,6 +260,11 @@ const ARTIFACTS = process.env.TNP_TEST_ARTIFACTS || path.resolve('.cache/browser
     await direct.screenshot({ path: path.join(ARTIFACTS, 'direct-story-3.png') });
     await direct.close();
     const fallback = await browser.newPage({ javaScriptEnabled: false });
+    await fallback.goto(TARGET_URL);
+    if (await fallback.locator('#watch').count()) {
+      assert.ok(await fallback.locator('#watch video[controls]').isVisible());
+      assert.ok(await fallback.locator('#video-speed').isHidden());
+    }
     await fallback.goto(new URL('2026/10/29/', TARGET_URL).href);
     assert.ok(await fallback.locator('audio[controls]').isVisible());
     assert.ok(await fallback.locator('.cassette').isHidden());
