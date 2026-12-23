@@ -1,0 +1,87 @@
+TNP - 2026-12-23
+
+Mara: Can a model stop rereading the same instructions? This is Trending Not Peak for Wednesday, December 23. I'm Mara, with our host Liam and John. AI assisted the writing, and our voices are synthetic. Explore today's stories at trending not peak dot com.
+
+Learn the document while answering requests
+
+Liam: First up, Online Context Distillation asks whether a model can learn the document you keep attaching to every request. The paper trains a small adapter while the model answers. Mara, when can we stop sending the document?
+Mara: In the author's experiments, after roughly fifty requests. Initially, the document stays in context. The method measures what its tokens contribute inside attention and fits a LoRA adapter to that contribution. A fused kernel combines inference and adapter updates.
+John: Instructions change. Has the model learned today's handbook, or acquired a permanent enthusiasm for last Tuesday's?
+Mara: That's the lifecycle question I'd test next. Across three classification tasks with Mistral-seven-B, the author reports eighty-one point six percent accuracy with ten percent document-free passes, against eighty-one point nine with the document in context. That result doesn't give us accuracy for entirely document-free serving after the switch.
+Liam: So there's still a quality measurement to make. What buys back the training?
+Mara: The paper reports about four percent extra compute during learning. After switching, serving costs twenty-six point six to forty-six point nine percent less than keeping the document statically cached. Those are experimental results. An inference researcher could use Online Context Distillation to compress repeated prompt context, beginning with a fixed classification guide.
+John: Then change one rule in that guide. I'd want the old adapter retired as deliberately as the old document.
+Mara: Agreed. Compare fresh and stale adapters on questions that depend on the changed rule. That would tell us whether the savings come with a manageable update procedure.
+
+Bring shared review to Markdown
+
+John: Next, Paraph puts comments, suggested changes and approvals around shared Markdown. A design document might finally stop making the journey from a repository to a word processor and back wearing different trousers.
+Mara: The self-hosted application offers real-time co-editing in one Rust binary. It also exposes MCP access for AI agents. A small engineering team could use Paraph to review shared Markdown while exploring how an assistant participates in the same document workflow.
+Liam: What would you put through it first?
+Mara: One short design proposal. Have two people edit different sections, leave a comment and suggest a consequential change. Then check what an approval refers to after another edit. The project advertises those review controls; their behavior deserves a concrete exercise.
+John: Yes. Approved is a useful word only when everyone can identify what was approved.
+Liam: And an agent integration gives document-tool builders another interface to inspect. Follow one proposed edit through the review before handing over a folder of specifications.
+
+Make cancellation a checked harness property
+
+Liam: Inside the agent harness, vHarness tackles a particularly irritating failure: you cancel the job, and a tool still changes a file afterward. Its researchers call the required property async safety.
+Mara: Their architecture moves the small, stateful control core into a formally verified per-session kernel. The larger interface and plugin ecosystem stays outside it. Host services perform input and output asynchronously, while the kernel governs the sequence of decisions.
+John: A verified center surrounded by ordinary software. Does the promise reach the actual tool launch?
+Mara: The paper includes a composition proof with a model of the asynchronous host, extending the kernel guarantees to external effects such as launches. The host assumptions matter. This isn't a proof about everything a plugin might do.
+Liam: What happened when they connected it to existing agents?
+Mara: The authors report that all seventeen thousand seven hundred nineteen upstream tests passed across Pi and DeepSeek Harness integrations, and all sixty-three evaluated failure scenarios were blocked. They classify four hundred forty of eight hundred forty-six historical bugs as prevented, with roughly one millisecond added per turn.
+John: I'd start with cancellation during a slow tool call. Then inspect the filesystem afterward. Harness developers get a specific architectural bet to test, and users get a wonderfully ordinary acceptance condition: stop means stop.
+
+Test useful recall across a larger context
+
+Mara: Turning to large inputs, SubQ Savant one point five is available on OpenRouter. The listing gives it a four point two million-token context window and describes dependency tracing, document questions and multistep coding with tools.
+John: A very large desk. Can it find the paper we put at the far end?
+Mara: That's the useful test for someone building codebase analysis or document tools. Place a question's necessary evidence in separated parts of a collection. Ask for an answer tied to those passages, then compare with a smaller, deliberately selected context.
+Liam: Why compare with selected context if the whole collection fits?
+Mara: Because fitting is only one constraint. The larger input might help trace a dependency you didn't know to retrieve, or it might add cost and distraction. OpenRouter lists five cents per million input tokens and twenty-five cents per million output tokens.
+John: And repeated calls still add up. I'd choose one real question where the answer crosses files, then score whether the resulting explanation actually follows that connection.
+
+Thanks to Intelligrit
+
+Liam: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. We'll return to the people reviewing all this work. Explore intelligrit dot com.
+
+Give maintainers evidence they can verify
+
+John: Back from the break, hyper's maintainer describes the other side of cheap automated investigation. Sean McArthur reports eighty-six security submissions in his tally: one became an advisory, twenty-nine became bug fixes, and the rest were incorrect.
+Liam: Twenty-nine fixes sound useful. Where's the disagreement?
+John: The labor needed to separate them. He says nearly every report is LLM-written, often long, and follow-up questions bring another model-generated answer. November averaged more than one report a day. Twelve arrived on one day.
+Mara: Then a useful agent project is improving the evidence before submission. Someone building a reporting assistant could require a small reproducer, the observed behavior and a concise explanation of the expected behavior. Measure how quickly another person can verify it.
+John: Provided the reporter actually runs it. A beautifully formatted imaginary reproducer is another assignment for the maintainer.
+Mara: Yes. Keep the execution result with the report, and have the reporter answer follow-up questions from that concrete case. The opportunity is making a real finding easier to assess.
+Liam: For maintainers designing intake forms, this account supplies a practical question: which required evidence reduces the work of deciding whether something is wrong?
+
+Connect applications through encrypted federated relays
+
+Mara: Across the network, Spritely Goblins zero point nineteen adds usable federated, end-to-end encrypted relays for OCapN. Applications using different relay servers can communicate, and the relays don't store users' data.
+Liam: What does that let an application developer explore?
+Mara: Keeping application data on users' computers while using relays to carry communication between them. The release uses the Noise Protocol for end-to-end encryption. The earlier relay encrypted traffic in transit but lacked that end-to-end protection.
+John: Can I move to another relay without moving my accumulated belongings?
+Mara: That's the project's stated advantage of stateless relays. I'd connect a small example across two relay servers, then change one endpoint's relay and inspect the behavior. The new command-line tool also makes running a relay more accessible.
+John: There's an immediate compatibility wrinkle. The protocol changes break interoperability between Guile Goblins and the Racket version until Racket catches up.
+Liam: So distributed-tool builders have a working implementation to study, with a specific version boundary to respect. Begin with the supported pairing and follow one message across the relays.
+
+Compare the small functions beneath a workload
+
+Liam: Closer to the processor, libcBench compares the functions quietly moving and searching your bytes. ClickHouse's project measures routines including memcpy, memmove and strlen across C libraries and other implementations.
+John: Small names, large cumulative bill. What makes this more useful than a fastest-copy contest?
+Mara: It also tests edge cases from the C standard. The comparisons cover x-eighty-six sixty-four and AArch sixty-four, with implementations including glibc, musl, LLVM's libc and StringZilla. A performance engineer can use libcBench to compare memory function implementations while checking correctness alongside speed.
+Liam: Where would that engineer begin?
+Mara: With a profile showing one of these routines matters. Inspect the relevant benchmark cases, then connect the comparison to the sizes and operations the application actually uses. The repository includes an interactive results page you can open locally.
+John: That's an afternoon I can justify. Find the function consuming time, understand the comparison, and see whether changing it moves the application's clock.
+
+Walk between Apple's reconstructed desks
+
+John: And finally, Apple's First Offices lets you walk through reconstructed workplaces from nineteen seventy-seven and seventy-eight. At last, a virtual office visit where nobody can ask you to join a quick meeting.
+Mara: Designshippers rebuilt Stevens Creek and Bandley One in Blender. The browser walkthrough supports moving, looking around and clicking to walk. There's an automatic walk too, plus a short film.
+Liam: How much of the room comes from historical evidence?
+Mara: Two early employees drew the plans. Mark Johnson drew from memory; Chris Espinosa drew his two days after the move. The creators estimated dimensions, finishes and much of what sat on desks. Their notes link the reconstruction to sketches, photographs and firsthand accounts.
+John: That makes a useful exercise for a digital-history class. Pick one corner and ask which details are documented, which are interpretations, and how you'd show that distinction inside the walkthrough.
+Liam: A creative developer could apply that approach to a workshop or community space they know: build a small scene, attach its sources, and let visitors investigate the room.
+John: Start with two desks. Apparently the distance between them can tell quite a story.
+
+John: Explore Online Context Distillation to compress repeated prompt context, Paraph to review shared Markdown, and libcBench to compare memory function implementations. The projects and sources are at trending not peak dot com. I'm John, with Liam and Mara. Thanks for listening to Trending Not Peak. If you visit the reconstructed Apple offices, leave the estimated furniture where you found it.
