@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 18.976,
+      "title": "Train the model with its working environment"
+    },
+    {
+      "startTime": 108.109,
+      "title": "Approach Erlang through a different front end"
+    },
+    {
+      "startTime": 172.307,
+      "title": "Connect different models to public protein searches"
+    },
+    {
+      "startTime": 252.114,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 264.282,
+      "title": "Carry security obligations through a coding task"
+    },
+    {
+      "startTime": 362.461,
+      "title": "Extract fields and make bounded decisions together"
+    },
+    {
+      "startTime": 446.187,
+      "title": "Give a small community a portable publishing home"
+    },
+    {
+      "startTime": 528.719,
+      "title": "Put a tiny Unix-like environment inside a font"
+    },
+    {
+      "startTime": 593.414,
+      "title": "Closing"
+    }
+  ]
+}

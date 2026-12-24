@@ -1,0 +1,83 @@
+TNP - 2026-12-24
+
+Mara: What changes when a model learns the tools around it? This is Trending Not Peak for Thursday, December 24. I'm Mara, with our host Liam and John. AI helped write this episode, and our voices are synthetic. Explore the stories at trending not peak dot com.
+
+Train the model with its working environment
+
+Mara: First up, INTELLECT-4 learns to work inside an agent harness that lets it write Python, keep intermediate results in a persistent kernel and delegate subtasks. Prime Intellect released the weights alongside the training and agent stack. That gives agent researchers a whole working arrangement to examine.
+Liam: What experiment does that make possible beyond trying another model?
+Mara: Keep the weights fixed and change the harness. The authors did that, and report that their native prime-agent setup offered the best pass-rate versus cost tradeoff among the harnesses they evaluated. The model was trained to use this environment, so the surrounding software becomes part of the performance question.
+John: Which could also mean you've trained a very accomplished employee of one particular office. Move the filing cabinet and the afternoon disappears.
+Mara: That's the bet to challenge. I'd give both harnesses an unfamiliar repository task with the same acceptance test and spending limit. Inspect where persistent variables or delegation help, and where they introduce another failure.
+Liam: How accessible is the model itself?
+Mara: It's a mixture-of-experts model with two hundred eighty-four billion total parameters and thirteen billion active. Active parameters describe computation; they don't make the full weights small. The report says it beats the same-base DeepSeek comparison on thirteen of fourteen benchmark suites. Those are the authors' results.
+John: Then I'd study one completed task before admiring fourteen scoreboards. Show which harness decision changed the outcome. That's something another tool builder can use.
+
+Approach Erlang through a different front end
+
+John: Over in languages, Elda gives Erlang a different front door. Line breaks replace some punctuation, and there's a live-reloading shell. Anyone who's lost an argument with a semicolon may wish to inspect the premises.
+Mara: Elda is a front end to the Erlang compiler. Its documentation says Elda and Erlang code can call each other freely and use all of OTP. That makes it interesting for someone curious about Erlang's ecosystem who wants to explore a different syntax.
+Liam: Could that person bring an existing module rather than start over?
+Mara: That's the small experiment I'd choose. Call one familiar Erlang function from Elda, then call an Elda function back from Erlang. After that, change a function while using the shell and inspect what reloads.
+John: The project labels itself an experiment, and the language can change between releases. I'd keep that first program small enough to understand when the syntax moves.
+Liam: Language-tool builders also get an Apache-licensed example of changing the authoring experience while retaining an existing compiler and ecosystem.
+
+Connect different models to public protein searches
+
+Liam: Turning to scientific tools, openmgdb gives different AI models an MCP interface to public protein sequences, genomes and three-dimensional structures. A bioinformatics developer could use openmgdb to search public protein sequences through an assistant they already work with.
+John: Self-hostable can sound as though the entire database has moved into the spare room. Has it?
+Mara: No. The server combines local search with live database APIs. Its default global HMMER search queries one hundred twenty-eight point seven million cluster representatives through EMBL-EBI. Each represents a group of related sequences. It can also search UniProtKB and NCBI databases.
+Liam: Where does an assistant help without becoming the authority on the result?
+Mara: As a conversational way to prepare a search and inspect returned records. I'd begin with a known public sequence and a result someone can check directly. Compare identifiers and provenance, then see whether a second model can perform the same task through the interface.
+John: And keep the remote API visible in that exercise. Hosting the connector yourself doesn't mean every query stays on your machine.
+Mara: Yes. The useful opening is a model-independent connection to established scientific resources, with results that a researcher can follow back to their records.
+
+Thanks to Intelligrit
+
+John: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. More experiments ahead. Visit intelligrit dot com and see what you might explore.
+
+Carry security obligations through a coding task
+
+Mara: Back at the coding desk, PurpAgent turns repository evidence into explicit security obligations that stay with a feature through implementation and repair. Its harness includes an initial review, a final-patch review and review-guided repair.
+John: Another reviewer can produce another page of concerns. What makes those concerns change the code?
+Mara: The obligations guide verification and repair within the original coding trajectory. The authors also trained PurpAgent twenty-seven-B on both coding and security-review trajectories, so the same model can serve either role.
+Liam: Does the evaluation count a feature as successful when it works but introduces a vulnerability?
+Mara: It separates functional pass rate from the joint functional-and-security pass rate, called SecPass. Across seven model backends on SusVibes, the harness improved SecPass by two point one five to fourteen point five two percentage points over mini-SWE-agent.
+John: And where does their own model finish? An improvement can still leave quite a lot broken.
+Mara: With the harness, PurpAgent twenty-seven-B reaches thirty-six point five six percent functional pass and seventeen point seven four percent SecPass. So yes, considerable room remains. Those are author-reported benchmark results.
+Liam: What should a harness developer take from it tomorrow?
+Mara: Choose one feature with an authorization rule. Write that obligation before implementation, carry it into patch review, and check whether the repair preserves functionality. I'd compare that with a general request to write secure code, using the same budget.
+John: That's an argument I can follow: one obligation, one observable check, and the time spent satisfying it.
+
+Extract fields and make bounded decisions together
+
+Liam: At the application boundary, Sage2 combines structured decisions with data extraction in one endpoint. Levanto's model is now on OpenRouter, hosted by NEAR AI. It can return choices, scores, tags and other decisions with probabilities, alongside typed fields such as dates and durations.
+Mara: Someone building an intake workflow could use Sage2 to extract typed fields, then classify the request. I'd start with invented maintenance requests: identify the requested date and decide which queue should receive each one.
+John: Dates are a good way to discover that a confident answer and a useful answer occasionally live in different houses. What happens with next Friday?
+Mara: That's an excellent test case. Include a reference date, ambiguous wording and missing information. Check the extracted field separately from the routing decision. Then examine whether its probabilities actually distinguish easy cases from troublesome ones.
+Liam: There's an integration boundary too. Sage2 uses OpenRouter's Decisions API. Chat-completions SDK calls won't work with its request and response shapes.
+John: So budget for a new interface before celebrating the token price.
+Mara: The listing charges ten cents per million input tokens and a dollar per million output tokens. That gives application builders a concrete option to compare with their existing extraction pipeline. The useful result would be fewer corrections on the same held-out requests.
+
+Give a small community a portable publishing home
+
+John: Away from the model endpoint, Idno two point zero has its first release candidate. It's a self-hosted community publishing platform with shared feeds and individual portfolios. A group can gather its work without asking everyone to build a website.
+Liam: What would a workshop or small learning community actually put there?
+Mara: Posts, audio, video and events in the shared feed. Each member can collect selected posts into named, ordered portfolios. They could use Idno to host community portfolios showing how a project developed, then choose what belongs in a public collection.
+John: Who gets to leave with their work?
+Mara: The announcement says members can export their posts, and an administrator can download the whole site as one archive and load it into another site. It runs on MySQL, MariaDB or SQLite, with files on the server or S3-compatible storage.
+Liam: I'd make that portability the first community exercise. Publish a few sample posts, export them, and restore the site somewhere disposable.
+Mara: Then explore the social connections. ActivityPub is on by default for public posts, and Idno can sync to an AT Protocol PDS. Nearly every page also serves as an API endpoint, which gives a developer a possible back end for a custom community app.
+John: A shared home with a working exit deserves a closer look. Test the exit while the furniture is still light.
+
+Put a tiny Unix-like environment inside a font
+
+John: And finally, Shellvetica runs a Unix-like environment inside a font using TrueType shaping. The project demonstrates it in Apple's Pages. The document has acquired a command line, which is one way to postpone writing it.
+Mara: The font provides commands for basic text processing and editing, including grep, cut and ed. The page says it's distributed entirely as a font file, with no JavaScript on the page.
+Liam: Who should explore this peculiar use of typography?
+Mara: A font engineer, programming-language learner or teacher interested in computation hiding inside a familiar format. Follow one short command and ask how text shaping produces the visible result.
+John: Keep it short. The project says editor limits can make sessions longer than twenty lines run out of memory. Also, ordinary Enter doesn't work; you type a space and a backslash.
+Liam: So the first exercise is learning what the host editor contributes, and what the font itself is doing.
+John: Start with help. It's refreshing when a typeface comes with operating instructions.
+
+Liam: Explore openmgdb to search public protein sequences, Sage2 to extract typed fields, and Idno to host community portfolios. Their sources and today's other discoveries are at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. If your font opens a shell, give it a short assignment.
