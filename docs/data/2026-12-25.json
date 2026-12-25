@@ -1,0 +1,374 @@
+{
+  "date": "2026-12-25",
+  "title": "TNP - 2026-12-25",
+  "intro": "Liam: What happens when a speech model meets words people rarely say? It's Trending Not Peak for Friday, December 25. I'm Liam, with Mara and John. AI assisted our writing, and all three voices are synthetic. Explore today's stories at trending not peak dot com.",
+  "outro": "Mara: Explore Futhark to compile GPU programs, Rust to trim build paths, and Wikimile to explore nearby places. Pick one small example whose result you can check. Today's sources are at trending not peak dot com. I'm Mara, with Liam and John. Thanks for listening to Trending Not Peak. There's a Wikipedia card somewhere beyond the sofa.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-25-panel-v2.mp3",
+    "duration_seconds": 743.214286,
+    "bytes": 11893683,
+    "embedded_chapters": 11,
+    "sha256": "bd899c7cbd6d51ce4ecc5ef0da0752fa19bcdf3b17bc6c9e7c4d567f80c4b2e1"
+  },
+  "stories": [
+    {
+      "title": "Teach speech models the words hiding in writing",
+      "script": "Mara: First up, Sakana TTS tackles a mismatch hiding in plain text. Speech models learn from spoken language, then we ask them to read books and articles containing words people rarely say. Sakana AI has released Japanese model weights and a pronunciation benchmark called SpeechFreq-Yomi.\nLiam: Why can't we simply generate more examples of the difficult words?\nMara: Because those are the words the original model mispronounces. Sakana trained a teacher that accepts ruby annotations, the pronunciation guides printed beside Japanese characters. It used corrected readings to generate a hundred thirty-nine thousand hours of synthetic speech, then trained a student without those guides.\nJohn: So someone still has to know the correct reading. The teacher hasn't escaped homework.\nMara: Exactly. The useful intervention is putting that knowledge into the training examples. On words absent from the transcripts used to measure frequency, Sakana reports pronunciation accuracy rising from fifty to ninety-two percent. Those are its benchmark results.\nLiam: Who gets a useful experiment from the release?\nMara: Someone building reading or accessibility tools could use Sakana TTS to read Japanese. I'd compare it with their current system on a short written article containing uncommon compounds, with a fluent reader marking pronunciation errors.\nJohn: Include ordinary sentences too. If it fixes the difficult word but makes the surrounding narration awkward, the editor still has a job.\nMara: Agreed. Count corrected words and listen to the complete passage. The released benchmark lets another team investigate exactly which vocabulary is improving.",
+      "why_now": "Sakana AI announced model weights and SpeechFreq-Yomi on December 24, 2026 at 09:34:32-05:00. At 2026-12-25T08:00:05.817729+00:00, the announcement had 115 likes, 3 replies and 7944 views. This is one observation of interest, not measured acceleration.",
+      "why_early": "Released weights, benchmark data and inference and evaluation code enable concrete pronunciation experiments. Sakana reports improvement from 50.0% to 92.0% on words absent from the transcripts used to measure frequency, plus 95.6% on a common-use kanji benchmark. These are project-reported results, not independent measurements of arbitrary books, names or narration workflows.",
+      "watch_next": "Independent pronunciation evaluations on held-out written material, reporting rare-word accuracy and the human corrections required.",
+      "id": "story-d42f9e5953dd",
+      "number": 1,
+      "category": "Open speech research",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://pub.sakana.ai/j-tts?lang=en",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/sakanaailabs/status/2136108266761716107",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-24T09:34:32-05:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://pub.sakana.ai/j-tts?lang=en",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 115,
+            "comments": 3,
+            "views": 7944,
+            "url": "https://x.com/sakanaailabs/status/2136108266761716107"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give irregular parallel work a GPU path",
+      "script": "John: Over at the compiler bench, Futhark has reached its one point zero milestone, technically tagged one point zero point one. The interesting part is a problem the compiler can now handle: parallel work where each item creates a different amount of more parallel work.\nLiam: Give that a shape I can picture.\nMara: Process a list of numbers. For each number, create an array of that length and sum it. The inner arrays differ in size. That's nonuniform nested parallelism, and Futhark's GPU compiler previously often refused such programs.\nJohn: Refusing is at least an honest performance characteristic.\nMara: Recent work by Amirreza Hashemi addresses that compilation gap. The release author's goal is that every well-typed Futhark program should, in principle, compile to GPU code. WebGPU still has restrictions.\nLiam: Does that make this useful for someone with an irregular numerical calculation?\nMara: They can use Futhark to compile GPU programs with variable-sized inner work. I'd start with a small calculation, verify its output against a CPU implementation, then measure the GPU version. Being compilable gives you somewhere to begin; it doesn't establish a speedup.\nJohn: The release also signals an intention to keep working code working for a long time. It's still a research compiler, but that's a useful commitment for someone deciding whether to invest an afternoon.",
+      "why_now": "Futhark announced its 1.0 milestone on December 24, 2026, technically tagged 1.0.1 because of versioning policies. Its December 24 Lobsters submission had 75 points and 11 comments at 2026-12-25T08:00:05.817729+00:00. This is a single interest observation.",
+      "why_early": "The milestone follows compiler work addressing nonuniform nested parallelism and an effort to make the language a longer-lived target. The author describes GPU compilation in principle for well-typed programs, with explicit WebGPU restrictions. Futhark remains a research compiler; compilation coverage does not guarantee efficient execution.",
+      "watch_next": "Examples of previously rejected irregular nested computations compiling to supported GPU backends, with correctness and workload-specific performance comparisons.",
+      "id": "story-ee1928b9e0bb",
+      "number": 2,
+      "category": "Programming languages",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-24T05:49:05.130-06:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 75,
+            "comments": 11,
+            "url": "https://lobste.rs/s/s0q0jc/futhark_1_0_released"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Let fast code handle an agent's immediate reactions",
+      "script": "Liam: Turning to agents that act, The Harness asks which decisions really need another language-model reply. Its order is code first, then a learned policy, then the language model. Mara, what belongs in that first layer?\nMara: Immediate reactions and checks. The model writes programs that perceive, act and inspect their results. Those programs can call trained action models as bounded skills. Agent-written guards react at each step, while a fixed shield checks every command.\nJohn: Agent-written guards sound like asking the driver to design the brakes during the journey.\nMara: Which is why the fixed shield is a separate component. I wouldn't treat either layer as a complete safety guarantee. My concrete bet is that a repeated, observable condition can be handled faster by code than by asking the model again.\nJohn: Faster, certainly. Correctly after the scene changes is the part I'd examine.\nMara: Then vary the scene while keeping the task fixed. The authors report fifty-nine point four percent success on OSWorld, thirteen percentage points above the GUI policy alone. That gives desktop-agent researchers a specific comparison to reproduce.\nLiam: And the Minecraft result?\nMara: The authors report one run that defeated the Ender Dragon from an empty inventory on an unseen seed in forty-six minutes and two seconds, with zero deaths and no game commands. Median reflex response was one millisecond, against two point two-five seconds for a model reply.\nJohn: A memorable demonstration. I'd want several seeds before scheduling the dragon's retirement.\nLiam: For a tool builder, start smaller: one slow action loop, one condition worth checking locally, and a record of whether the whole task improves.",
+      "why_now": "The Harness was submitted December 23, 2026 at 18:52:51 UTC. Its December 24 discovery post at 12:35:02-05:00 had 79 likes, 18 replies and 8730 views at 2026-12-25T08:00:05.817729+00:00. These are interest observations; benchmark results come separately from the primary abstract.",
+      "why_early": "The open research platform orders decisions through code, learned policies and then a language model. Authors report robot, desktop and Minecraft results, including 59.4% OSWorld success. The Minecraft result is explicitly a single run. Independent reproduction, unfamiliar-task reliability and the completeness of command shields remain unresolved.",
+      "watch_next": "Repeated held-out trials comparing completion, intervention, latency and cost while isolating the contribution of guards and learned skills.",
+      "id": "story-861a0ab0193e",
+      "number": 3,
+      "category": "Agent systems research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.39739",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/omarsar0/status/2136153689526345900",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-24T12:35:02-05:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://arxiv.org/abs/2612.39739",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 79,
+            "comments": 18,
+            "views": 8730,
+            "url": "https://x.com/omarsar0/status/2136153689526345900"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Choose optimization strategy one function at a time",
+      "script": "John: Closer to a shipping application, Rust one point one-oh-one lets you ask for different optimization strategies on individual functions. Size, speed, or avoiding most optimizations. Sometimes the function you need to debug shouldn't drag the entire program into slow motion.\nMara: A small application can favor size overall and request speed for a frequently called function. Or a performance-sensitive application can favor size in rarely called code. These are compiler hints, and currently they only affect optimized builds.\nLiam: So the useful experiment begins with a profile showing which function matters?\nMara: Yes. Change one hint, compare executable size and the relevant workload, and keep the version that helps. The attribute's name doesn't guarantee the outcome.\nJohn: There's another addition I'd inspect before distributing a binary: Cargo can sanitize absolute paths in build outputs. A username and home directory make rather unnecessary release notes.\nLiam: Release engineers can use Rust to trim build paths with Cargo's newly stable trim-paths profile setting. The announcement gives an opt-in release configuration.\nMara: Then check the tools that need those paths, especially debugging and crash reporting. I'd build the same small project in two directories and inspect the outputs. That connects the privacy setting to a reproducibility experiment.",
+      "why_now": "The Rust Release Team announced Rust 1.101.0 on December 24, 2026. Its Lobsters submission at 09:13:31.758-06:00 had 48 points and 4 comments at 2026-12-25T08:00:05.817729+00:00. This is one discussion observation.",
+      "why_early": "Newly stable controls include per-function optimization hints, Cargo default-profile selection and trim-paths. These are available capabilities, while application-specific results and debugging-tool compatibility require testing. Per-function hints currently affect optimized builds only and guarantee no particular size or speed outcome.",
+      "watch_next": "Application reports measuring function-level optimization effects and checking debugger, profiler and crash-report behavior with trimmed paths.",
+      "id": "story-a1666b5bcc08",
+      "number": 4,
+      "category": "Developer toolchains",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/ccll5t/announcing_rust_1_101_0",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-24T09:13:31.758-06:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 48,
+            "comments": 4,
+            "url": "https://lobste.rs/s/ccll5t/announcing_rust_1_101_0"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Turn a backdoor report into a better review exercise",
+      "script": "John: Back from the break, an anacron disclosure gives package maintainers a concrete case to study. Researchers auditing Debian packages report a backdoor affecting versions two point three dash forty-six through dash fifty-three. The added behavior could execute a particular payload as root. That payload remains unknown.\nLiam: What's the useful development beyond another reason to worry about dependencies?\nJohn: Matthew Garrett describes why familiar review remedies might miss this case. The change was in the source repository and someone else reviewed it. It arrived as a proposed fix, with substantial complexity attached.\nMara: Garrett also reports giving the patch to a language model, which flagged it as suspicious, and giving the binary to another model, which found the backdoor. That's a promising review experiment.\nJohn: A retrospective one. We already know this is the bad patch. How many innocent changes get accused?\nMara: That's exactly what I'd measure. Mix this case with legitimate changes, hide the labels, and ask for concise findings tied to specific behavior. Count missed problems and the time people spend dismissing false alarms.\nLiam: For maintainers evaluating automated review, that makes the next step concrete: compare whether it improves a person's decision. Administrators can start by checking installed versions and their distribution's remediation guidance.",
+      "why_now": "Charlie Schaezlein disclosed the anacron finding to oss-security in a message dated December 23, 2026 at 23:59:00-0800. The December 24 Lobsters submission had 100 points and 19 comments at 2026-12-25T08:00:05.817729+00:00. Matthew Garrett published a related firsthand analysis December 24; its discussion had 7 points and 0 comments at the same observation.",
+      "why_early": "The primary disclosure identifies affected versions 2.3-46 through 2.3-53 and an unknown payload. Garrett's model-assisted identification account offers a concrete review hypothesis, but it is a retrospective anecdote, not a controlled detection benchmark or proof of broad reliability. Deployment impact and remediation should be checked against distribution-specific guidance.",
+      "watch_next": "Distribution remediation notices and blinded review studies mixing malicious and legitimate patches, measuring misses, false alarms and maintainer effort.",
+      "id": "story-ba7dd503c22a",
+      "number": 5,
+      "category": "Software supply chain",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "kind": "source"
+        },
+        {
+          "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-24T14:11:52.458-06:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 100,
+            "comments": 19,
+            "url": "https://lobste.rs/s/4fbd1w/backdoor_upstream_anacron_since_dec_2025"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        },
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-24T20:58:35.658-06:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 7,
+            "comments": 0,
+            "url": "https://lobste.rs/s/gblpaf/anacron_was_backdoored_what_now"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Share a database people can explore in their browser",
+      "script": "Mara: Moving to public data, dbshare.town gives SQLite databases a social place to land. Alex Garcia's demonstration opens the Central Park Squirrel Census in Datasette Lite, where readers can inspect rows and filter the data in their browser.\nJohn: A census with tail-twitch faceting. Finally, a database query that sounds like fieldwork.\nLiam: Where does the database actually live?\nMara: On the uploader's personal data server, or PDS, in the AT Protocol network. dbshare.town provides a cached listing and the surrounding discovery features. Garcia demonstrates downloading the SQLite file directly from his PDS.\nJohn: That distinction matters if somebody sees unlisted and hears private.\nMara: The unlisted example is still public. I'd use a small dataset intended for publication. A local historian or data journalist could use dbshare.town to share databases in SQLite format, giving readers both the file and a browser interface for exploring it.\nLiam: What would you check before sending readers there?\nMara: Upload a disposable public database, download it again, and verify its tables and contents. Then time the browser opening. Datasette Lite downloads the database and runs through WebAssembly, so file size affects the experience.\nJohn: And include a question worth asking of the data. The squirrels have provided the rows; the publisher can provide a starting point.",
+      "why_now": "Alex Garcia demonstrated dbshare.town in Datasette Advent day 24. Simon Willison's December 24 announcement at 18:11:07-05:00 had 55 likes, 30 replies and 13172 views at 2026-12-25T08:00:05.817729+00:00. This is one interest observation.",
+      "why_early": "The new service combines SQLite sharing, AT Protocol PDS storage, social discovery and Datasette Lite exploration. This is distinct from the previously covered Datasette Lite embedding interface. The demonstration establishes a working path, while independent storage limits, reliability and operating experience remain unresolved. Unlisted uploads demonstrated here are still public.",
+      "watch_next": "Independent upload-and-download round trips documenting PDS storage behavior, database size and browser loading costs.",
+      "id": "story-ef439f6bdf3e",
+      "number": 6,
+      "category": "Open data tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://datasette.io/videos/day-24-dbshare-town",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/simonw/status/2136238267758673933",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-24T18:11:07-05:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://datasette.io/videos/day-24-dbshare-town",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 55,
+            "comments": 30,
+            "views": 13172,
+            "url": "https://x.com/simonw/status/2136238267758673933"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Screen suspicious text with a tiny local classifier",
+      "script": "Liam: At the text intake boundary, fast-prompt-guard offers a small prompt-injection detector written in pure TypeScript. It can screen prompts and documents in browsers, edge workers and Node, with zero runtime dependencies.\nMara: Its base model is one point one-five megabytes. The project reports a macro ROC-AUC of zero point eight-seven-six-three across three public attack benchmarks. That measures how it separates classes across thresholds; it doesn't mean eighty-eight percent protection.\nJohn: Good. I was about to object to the invisible conversion from a benchmark number into permission to trust a document.\nMara: The useful audience is someone building an English-language document assistant who wants an inexpensive screening signal. I'd run it in observation mode against known documents before letting it block anything.\nLiam: What goes into that collection?\nMara: Ordinary documents, harmless instructions quoted inside documents, and labeled injection examples. Inspect the false alarms alongside the misses. A security tutorial is an excellent candidate for containing suspicious words without being a malicious instruction.\nJohn: And measure it on the browser or edge runtime you actually use. The advertised median CPU latency is an estimate. A small classifier could help decide what needs inspection, while the assistant's permissions still need their own controls.",
+      "why_now": "Show HN introduced fast-prompt-guard December 24, 2026 at 16:04:57+00:00. It had 14 points and 3 comments at 2026-12-25T08:00:05.817729+00:00. The retrieved repository displayed 8 stars, 1 fork and 5 commits. These are discovery observations, not adoption.",
+      "why_early": "The MIT-licensed TypeScript detector provides a concrete dependency-free screening component for English text. The project reports 0.8763 macro ROC-AUC across three public attack benchmarks and estimated 0.146 ms median CPU latency for its 1.15 MB base model. Independent measurements, operational thresholds and application-specific false-positive and miss rates remain open.",
+      "watch_next": "Independent device measurements and held-out English document evaluations reporting threshold-specific false positives, missed injections and complete screening latency.",
+      "id": "story-757d7a709d2d",
+      "number": 7,
+      "category": "AI application security",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/anthod0/fast-prompt-guard",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51039292",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-24T16:04:57+00:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://github.com/anthod0/fast-prompt-guard",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 14,
+            "comments": 3,
+            "url": "https://news.ycombinator.com/item?id=51039292"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Make the next walk a Wikipedia collection",
+      "script": "John: And finally, Wikimile turns nearby Wikipedia articles into collectible cards you open by walking to real places. An unusually constructive way to discover that the building you've ignored for years has a longer biography than you do.\nLiam: What do you get when you reach it?\nMara: A card with a photograph, a short introduction and a link to the Wikipedia article. Collected cards appear on your map. There are sets, badges and a weekly competition with friends.\nJohn: How much walking buys the card?\nMara: The game counts two thousand steps as one mile of credit. An ordinary opening costs one mile, a Legendary costs ten, and there are free daily openings when you're standing at the place. That's its game economy.\nLiam: Someone planning a neighborhood walk could use Wikimile to explore nearby places they'd otherwise pass. A developer could also study how a short introduction leads people into a deeper reference article.\nMara: The app is available for iPhone and as an Android APK while Google Play review is pending. The project says coverage is denser in big cities. Start by checking the nearby articles before planning the route.\nJohn: Then open one full article while you're there. If we're collecting local history, I'd like at least some of it to make the journey home.",
+      "why_now": "Show HN introduced Wikimile December 24, 2026 at 07:51:17+00:00. It had 75 points and 23 comments at 2026-12-25T08:00:05.817729+00:00. The primary page describes the first release, iPhone distribution and Android APK availability while Google Play review is pending.",
+      "why_early": "The new walking game turns place-based Wikipedia articles into collectible cards. Its claimed 640000-card coverage across 250 countries and territories is project-reported; the page acknowledges denser coverage in major cities. Independent local coverage, step counting and sustained engagement remain unmeasured.",
+      "watch_next": "Walk reports comparing nearby card coverage with the underlying Wikipedia articles, especially outside major cities.",
+      "id": "story-4b04f5517e6d",
+      "number": 8,
+      "category": "Offbeat discovery",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://wikimile.com",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51034656",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-24T07:51:17+00:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://wikimile.com",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 75,
+            "comments": 23,
+            "url": "https://news.ycombinator.com/item?id=51034656"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "John: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. We'll return with software worth inspecting closely. Explore intelligrit dot com."
+  }
+}

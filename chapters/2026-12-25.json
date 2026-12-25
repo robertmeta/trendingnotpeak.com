@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 17.872,
+      "title": "Teach speech models the words hiding in writing"
+    },
+    {
+      "startTime": 111.117,
+      "title": "Give irregular parallel work a GPU path"
+    },
+    {
+      "startTime": 196.546,
+      "title": "Let fast code handle an agent's immediate reactions"
+    },
+    {
+      "startTime": 294.945,
+      "title": "Choose optimization strategy one function at a time"
+    },
+    {
+      "startTime": 379.669,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 392.394,
+      "title": "Turn a backdoor report into a better review exercise"
+    },
+    {
+      "startTime": 481.379,
+      "title": "Share a database people can explore in their browser"
+    },
+    {
+      "startTime": 563.971,
+      "title": "Screen suspicious text with a tiny local classifier"
+    },
+    {
+      "startTime": 643.977,
+      "title": "Make the next walk a Wikipedia collection"
+    },
+    {
+      "startTime": 720.043,
+      "title": "Closing"
+    }
+  ]
+}
