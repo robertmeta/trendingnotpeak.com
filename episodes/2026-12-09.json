@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-09",
+  "title": "TNP - 2026-12-09",
+  "intro": "John: I'm John, with our host Liam and Mara. This is Trending Not Peak's archive catch-up for Wednesday, December 9, using the December eighth snapshot. AI helped write this edition, and our voices are synthetic. Explore the stories at trending not peak dot com. Let's give that waiting computer a reboot.",
+  "outro": "Liam: Delta to move agent work, Docker Sandboxes to manage local sandboxes, and Musql to compare analytical queries. Three practical experiments from this catch-up edition. Explore the projects and sources at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. Perhaps your next browser experiment will teach you a word instead of selling you something.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-09-panel-v2.mp3",
+    "duration_seconds": 584.634422,
+    "bytes": 9356143,
+    "embedded_chapters": 10,
+    "sha256": "bcf380737af580c8dfd7e405c749a7d6ce69c4ef7c4fcaaa7b1e671bb48eb9f0"
+  },
+  "stories": [
+    {
+      "title": "Choose where an agent's work runs",
+      "script": "Liam: First up, Delta gives an agent thread a choice of machines. Your laptop needs a reboot. There's another computer sitting awake. Can the work run there instead?\nMara: That's what its Personal Runners enable. Turn on running turns on that other machine, then select it from another desktop, a browser or your phone. Cloud Runners offer a Zed-hosted Linux machine in small, medium or large sizes. Developers can use Delta to move agent work onto a machine suited to the task.\nJohn: Suited includes having the right files and tools. My laptop and the machine in the cupboard have developed separate opinions about dependencies.\nMara: Then give them the same bounded task and compare the outputs. I'd start with a repository check whose result I understand. The useful experiment is whether choosing a runner becomes an ordinary part of working, without an afternoon repairing the environment.\nLiam: Delta also added Claude Agent threads using an existing Claude subscription or Anthropic Console account. Its built-in agent can start background commands and receives notice when they exit.\nJohn: That exit notice matters. A server quietly dying on another machine is how a convenient remote workflow becomes a very inconvenient guessing game.\nMara: Deliberately stop a harmless background command during that first trial. I'd like the failure to be as easy to find as the runner menu.",
+      "why_now": "Delta's December 4, 2026 November roundup documents Claude Agent integration, Cloud Runners and Personal Runners. The December 7 announcement at 08:26:24-05:00 had 106 likes, 10 replies and 10411 views at the December 8 snapshot, 2026-12-08T08:00:04.026334+00:00. This is one interest observation, not measured acceleration.",
+      "why_early": "The meaningful changes are documented execution-location choices and support for Claude Agent using an existing Claude subscription or Anthropic Console account. These are newly described capabilities in an existing product. Independent runner reliability, handoff behavior and operational costs remain unestablished; global saturation is unknown within the configured sources.",
+      "watch_next": "Independent trials checking runner selection, environment differences, background-command exit notifications and complete task costs.",
+      "id": "story-42c6d4cfbb32",
+      "number": 1,
+      "category": "Agent developer tools",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://delta.dev/blog/the-diff-2026-11",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/zeddotdev/status/2129930525158576423",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-07T08:26:24-05:00",
+          "observed_at": "2026-12-08T08:00:04.026334+00:00",
+          "url": "https://delta.dev/blog/the-diff-2026-11",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 106,
+            "comments": 10,
+            "views": 10411,
+            "url": "https://x.com/zeddotdev/status/2129930525158576423"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-08T08:00:04.026334+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Learn a sandbox's lifecycle before adding an agent",
+      "script": "John: Next, Docker Sandboxes offers a pleasingly modest first exercise: open a shell, stop it, restart it and clean up. Nobody needs to persuade a model to write an application first.\nLiam: Rami Krispin's tutorial uses the standalone sbx command-line tool. Docker Sandboxes creates sandbox virtual machines, and this exercise doesn't require Docker Desktop or a host Docker Engine. It does require a Docker account.\nMara: A developer preparing to run coding agents can use Docker Sandboxes to manage local sandboxes before introducing model behavior. Launch a named sandbox with a mounted workspace, inspect it and run commands inside. That gives you a small environment whose lifecycle you can understand.\nJohn: And understand where the bill starts. Local compute uses your machine. Docker's cloud sandboxes are separately billed. The shell exercise needs no model-provider account or API key.\nLiam: Hardware virtualization is required. The tutorial tested the lifecycle on an Apple silicon Mac; its Windows and Ubuntu setup follows Docker's installation guidance.\nMara: I'd create a recognizable file in the mounted workspace, stop and restart the sandbox, then inspect what remains. Once that behavior makes sense, you've got a firmer starting point for deciding what an agent should be allowed to change.",
+      "why_now": "Rami Krispin published the hands-on sbx tutorial November 29, 2026. Docker highlighted it December 6 at 12:00:15-05:00; that post had 111 likes, 7 replies and 17789 views at 2026-12-08T08:00:04.026334+00:00. Related December 7 walkthrough and webinar announcements are merged into this story. The snapshot predates the scheduled December 8 webinar; no completed-webinar outcome is inferred.",
+      "why_early": "The fresh contribution is a concrete, recently published lifecycle exercise for the standalone sbx runtime, rather than an established new product-release date. The author tested the lifecycle on macOS with sbx v0.54.1; Windows and Ubuntu setup follows Docker documentation. Containment and runtime-policy descriptions are not independent security validation.",
+      "watch_next": "Independent platform trials documenting mounted-workspace behavior, stop-and-restart persistence and enforcement of configured access boundaries.",
+      "id": "story-9cf4a1998e95",
+      "number": 2,
+      "category": "Developer environments",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://theaiops.substack.com/p/getting-started-with-docker-sandboxes",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/docker/status/2129621957045793264",
+          "kind": "source"
+        },
+        {
+          "url": "https://www.docker.com/events/governing-agents-at-runtime-docker-sandboxes-as-the-foundation-webinar",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-06T12:00:15-05:00",
+          "observed_at": "2026-12-08T08:00:04.026334+00:00",
+          "url": "https://theaiops.substack.com/p/getting-started-with-docker-sandboxes",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 111,
+            "comments": 7,
+            "views": 17789,
+            "url": "https://x.com/docker/status/2129621957045793264"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-08T08:00:04.026334+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        },
+        {
+          "kind": "x",
+          "published_at": "2026-12-07T17:41:00-05:00",
+          "observed_at": "2026-12-08T08:00:04.026334+00:00",
+          "url": "https://www.docker.com/events/governing-agents-at-runtime-docker-sandboxes-as-the-foundation-webinar",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 40,
+            "comments": 2,
+            "views": 4439,
+            "url": "https://x.com/docker/status/2130070097343447410"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-08T08:00:04.026334+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Sample open-weight models through AMD Token Lab",
+      "script": "Mara: Turning to model access, AMD Token Lab offers a way to explore open-weight models on AMD GPUs without first assembling a serving stack. AMD's announcement names DeepSeek V4, Qwen three point eight and Gemma four.\nJohn: Open weights, hosted requests. Let's keep those two facts together.\nMara: Yes. This is API access through AMD's developer program. Membership is free, and AMD says members can activate complimentary Token Lab points. Someone choosing a model for a prototype could use that access to compare a small set of tasks before committing to a local installation.\nLiam: What would you compare?\nMara: A handful of documentation questions with answers you can check, including one where the answer is absent. Keep the prompts fixed and inspect which model answers accurately and which admits the gap.\nJohn: Record the model configuration and the allowance too. Complimentary points tell me how I can begin. They don't tell me how long I can keep experimenting.\nLiam: For developers curious about the AMD ecosystem, that's a manageable entry point: establish whether a model helps your task, then investigate the serving arrangement you'd actually use.",
+      "why_now": "AMD introduced Token Lab in a December 7, 2026 post at 12:29:20-05:00. It had 65 likes, 2 replies and 3252 views at the December 8 snapshot, 2026-12-08T08:00:04.026334+00:00. The primary program page documents instant API access through Token Lab and complimentary program benefits.",
+      "why_early": "The meaningful emerging change is AMD's introduction of a low-setup API route for exploring open-weight models on AMD GPUs. The evidence does not establish an initial service launch date, point-to-token conversion, quotas, complete model configurations or independent performance. Open-weight access through this hosted service is distinct from local execution.",
+      "watch_next": "Published model configurations, point allowances and reproducible request examples with complete latency and usage accounting.",
+      "id": "story-7033245d9677",
+      "number": 3,
+      "category": "Open model access",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://developer.amd.com/ai-developer-program?term=12-8",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/aiatamd/status/2129991664869491013",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-07T12:29:20-05:00",
+          "observed_at": "2026-12-08T08:00:04.026334+00:00",
+          "url": "https://developer.amd.com/ai-developer-program?term=12-8",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 65,
+            "comments": 2,
+            "views": 3252,
+            "url": "https://x.com/aiatamd/status/2129991664869491013"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-08T08:00:04.026334+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Explore columnar execution behind SQLite-compatible SQL",
+      "script": "Liam: Back at the database, Musql pairs SQLite-compatible SQL with columnar storage and a just-in-time compiler. Its latest public introduction adds a self-hosted cloud alternative. Mara, where would you begin?\nMara: With an analytical query over a disposable dataset. Columnar storage keeps values from a column together, which can suit work that scans selected fields across many rows. A developer exploring database execution could use Musql to compare analytical queries with an existing SQLite workflow.\nJohn: SQLite-compatible SQL doesn't mean I hand it my SQLite file and everything carries on. This has a new storage format.\nMara: Correct. I'd treat moving the data as part of the experiment. Check row counts, null handling and query results before measuring time.\nLiam: The repository advertises very large speed advantages. We don't have enough benchmark detail to turn those into expectations for a listener's application.\nJohn: Then leave the giant multiplier on the project page until somebody brings a workload. I want to know whether the report finishes sooner, including the work needed to prepare its data.\nMara: That's a useful result either way. Musql gives database experimenters another execution design to inspect, and one familiar query can expose both its appeal and the compatibility work.",
+      "why_now": "Show HN introduced Musql's self-hosted cloud alternative December 7, 2026 at 04:38:13+00:00. It had 12 points and 2 comments at 2026-12-08T08:00:04.026334+00:00. The retrieved primary repository displayed 162 stars, 19 forks and 1792 commits. These counts indicate interest and repository activity, not adoption.",
+      "why_early": "The concrete announcement adds a self-hosted service direction to a database pairing SQLite-compatible SQL with columnar storage and JIT compilation. The storage format is new, so SQL compatibility must not be presented as SQLite file-format compatibility. The excerpt does not substantiate the repository's broad headline speed comparisons or establish independent durability and compatibility results.",
+      "watch_next": "Independent query-equivalence and conversion tests, followed by workload-specific timings and documented self-hosted service behavior.",
+      "id": "story-9b207c7312ab",
+      "number": 4,
+      "category": "Database developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/samyfodil/musql",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50791136",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-07T04:38:13+00:00",
+          "observed_at": "2026-12-08T08:00:04.026334+00:00",
+          "url": "https://github.com/samyfodil/musql",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 12,
+            "comments": 2,
+            "url": "https://news.ycombinator.com/item?id=50791136"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-08T08:00:04.026334+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Follow a Rust latency problem into the allocator",
+      "script": "John: Down in Rust performance, Matthew Pope describes serialization that was much slower in production than in local benchmarks. The serialization library took some blame that belonged to the allocator. A familiar workplace arrangement.\nMara: His team traced contention in a multithreaded Linux service using Tokio. Switching from glibc's allocator to jemalloc cut serialization and deserialization time by more than half at the median, and about forty percent at the ninety-ninth percentile, according to the account.\nLiam: The article's title recommends overriding the default allocator if you use Tokio. Is that the experiment you'd recommend?\nMara: I'd first look for allocator frames in the profile of the slow workload. The article explains that this can happen when allocations pass between threads. Tokio makes that easy, but the issue can appear with other threading systems too.\nJohn: Good. Two lines of configuration are easy. Explaining why they helped is the part worth keeping.\nMara: A service team could reproduce its production concurrency, keep the amount of work equal, and compare allocators. This account offers a specific hypothesis when a neat little benchmark refuses to reproduce an ugly production delay.",
+      "why_now": "Matthew Pope's primary case study is dated December 3, 2026. Its December 7 Lobsters posting at 16:33:54.395-06:00 had 10 points and 1 comment at the December 8 snapshot, 2026-12-08T08:00:04.026334+00:00.",
+      "why_early": "The fresh contribution is a practitioner investigation connecting production serialization latency with allocator contention and cross-thread allocation behavior. The reported improvement concerns one Linux service. The author explicitly says the issue is neither caused by nor unique to Tokio; it does not support changing every Rust application's allocator without profiling.",
+      "watch_next": "Independent concurrent-service reproductions reporting allocator profiles, equal-work latency distributions and memory use before and after changes.",
+      "id": "story-297809aa7032",
+      "number": 5,
+      "category": "Systems performance",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-07T16:33:54.395-06:00",
+          "observed_at": "2026-12-08T08:00:04.026334+00:00",
+          "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 10,
+            "comments": 1,
+            "url": "https://lobste.rs/s/vew2gy/if_you_use_tokio_you_should_override"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-08T08:00:04.026334+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Detect residential proxy exits from network flows",
+      "script": "Liam: Over on the network, Exit Signs studies computers that relay other people's traffic through residential proxy services. Its practical contribution is a way network operators might recognize those exits from the servers they contact.\nMara: The researchers examined exit software from seventeen providers. Over eight months, they identified three thousand nine hundred unique backhaul IP addresses and built rolling, provider-specific lists for checking network flow data.\nJohn: Rolling matters. A list of yesterday's infrastructure can become a very tidy historical document.\nMara: Yes, freshness is part of the detection problem. Applied to one large research and education network, their method found exits at about eighty percent of its connected institutional customers. That's a finding about that network.\nLiam: Did the people running those devices know what they'd installed?\nMara: Not always. Responses from forty-seven of seventy-two notified institutions included software bundles and synchronized browser profiles spreading exits. Campus security teams could study the paper's detection approach, then compare a suspected connection with an authorized inspection of the device.\nJohn: That gives the alert somewhere useful to go. Find the program, explain how it arrived and help the person remove an unwanted relay. An IP match alone doesn't finish that job.",
+      "why_now": "Exit Signs was submitted December 4, 2026 at 13:03:35 UTC. Its December 7 Lobsters posting at 15:41:47.942-06:00 had 7 points and no comments at 2026-12-08T08:00:04.026334+00:00. The recent primary paper supplies the substantive change, rather than discussion activity alone.",
+      "why_early": "Recent research develops provider-specific backhaul lists as signals for detecting user-installed residential proxy exits in network flow data. Findings come from 17 providers and one large National Research and Education Network. Detection transfer, list maintenance and independent validation remain open; the institutional prevalence must not be generalized to all campuses or networks.",
+      "watch_next": "Independent defensive evaluations measuring detection precision, infrastructure-list freshness and outcomes from institution notifications.",
+      "id": "story-a4ff3333c146",
+      "number": 6,
+      "category": "Network security research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.07426",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/9m3mpu/exit_signs_deep_dive_into_backhaul",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-07T15:41:47.942-06:00",
+          "observed_at": "2026-12-08T08:00:04.026334+00:00",
+          "url": "https://arxiv.org/abs/2612.07426",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 7,
+            "comments": 0,
+            "url": "https://lobste.rs/s/9m3mpu/exit_signs_deep_dive_into_backhaul"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-08T08:00:04.026334+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Let an advertising slot teach you a word",
+      "script": "Mara: And finally, Palimpscape replaces advertising with vocabulary. Its page offers browsers for iOS and Android, plus a Chrome extension. You can choose rare words or words from a language you're learning.\nJohn: The example is ultracrepidarian: someone giving opinions beyond their knowledge. An unusually confrontational browser demonstration for a panel show.\nLiam: We'll survive. What makes the idea worth exploring?\nMara: It gives an existing piece of the interface a different job. A language learner could see whether short encounters with vocabulary fit ordinary browsing. Someone designing learning software could investigate where a tiny lesson belongs without opening a separate study session.\nJohn: Seeing the word isn't remembering it. I'd pick a few unfamiliar ones, browse normally, then see which meanings I can recall later.\nLiam: And check whether the replacement leaves the page usable. That's a small, concrete experiment in redirecting attention: the same rectangle, something you chose to learn.\nJohn: If ultracrepidarian sticks, at least the next comment section comes with a label.",
+      "why_now": "Show HN introduced Palimpscape December 7, 2026 at 14:51:24+00:00. It had 16 points and 6 comments at the December 8 snapshot, 2026-12-08T08:00:04.026334+00:00. The primary page offers iOS and Android browsers and a Chrome extension.",
+      "why_early": "A fresh public introduction presents an available browser experiment replacing advertising with vocabulary, with rare-word and language-learning choices. The initial release date, advertising coverage, permissions, accessibility and learning effectiveness are not established. No retention improvement is claimed.",
+      "watch_next": "Independent trials checking page behavior, vocabulary selection and whether users remember words encountered in replaced advertising slots.",
+      "id": "story-360922c58892",
+      "number": 7,
+      "category": "Offbeat browser experiments",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://palimpscape.com",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50795896",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-07T14:51:24+00:00",
+          "observed_at": "2026-12-08T08:00:04.026334+00:00",
+          "url": "https://palimpscape.com",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 16,
+            "comments": 6,
+            "url": "https://news.ycombinator.com/item?id=50795896"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-08T08:00:04.026334+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 3,
+    "title": "Thanks to Intelligrit",
+    "script": "Mara: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. Before we turn to databases and performance experiments, visit intelligrit dot com."
+  }
+}

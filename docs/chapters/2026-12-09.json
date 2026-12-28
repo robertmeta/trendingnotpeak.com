@@ -1,0 +1,45 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 23.376,
+      "title": "Choose where an agent's work runs"
+    },
+    {
+      "startTime": 102.675,
+      "title": "Learn a sandbox's lifecycle before adding an agent"
+    },
+    {
+      "startTime": 184.986,
+      "title": "Sample open-weight models through AMD Token Lab"
+    },
+    {
+      "startTime": 253.621,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 264.289,
+      "title": "Explore columnar execution behind SQLite-compatible SQL"
+    },
+    {
+      "startTime": 343.281,
+      "title": "Follow a Rust latency problem into the allocator"
+    },
+    {
+      "startTime": 415.494,
+      "title": "Detect residential proxy exits from network flows"
+    },
+    {
+      "startTime": 494.761,
+      "title": "Let an advertising slot teach you a word"
+    },
+    {
+      "startTime": 559.874,
+      "title": "Closing"
+    }
+  ]
+}
