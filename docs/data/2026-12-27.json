@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-27",
+  "title": "TNP - Week in Review - 2026-12-27",
+  "intro": "John: I'm John, with our host Liam and Mara. Welcome to Trending Not Peak's Week in Review for Sunday, December 27. AI helped write this show and our voices are synthetic. Find the stories at trending not peak dot com. Which picks did we get right?",
+  "outro": "Liam: My verdicts? Datasette Lite earned its lead. Paraph was a useful pick, modest follow-through. And our coverage of Elda missed the Wednesday debate. Find the stories at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-27-panel-v2.mp3",
+    "duration_seconds": 630.166259,
+    "bytes": 10084709,
+    "embedded_chapters": 11,
+    "sha256": "b44f50c9e60daa004ac602a3e770a747f2c69814e64792861a69128419f0f5a2"
+  },
+  "stories": [
+    {
+      "title": "Datasette Lite earned the opening",
+      "script": "Liam: First up, did we pick the right opener? On Monday we led with Datasette Lite, which puts a queryable database inside a webpage through a custom HTML element. By Tuesday, December 22, interest in the announcement had grown.\nMara: The recognizable detail was that a publisher could put CSV directly into the page and give readers a database browser around it. The surrounding JavaScript could also submit SQL and receive JSON. That made the addition more substantial than another way to display a table.\nJohn: And we asked about the weight of bringing Python into the browser. That question survived. More attention doesn't tell us whether pages loaded quickly, or whether readers answered better questions.\nMara: Still, our selection holds up. We explained a specific new publishing interface without pretending Datasette itself had just appeared. Readers could explore questions beyond the chart a publisher chose to draw. That's a clear reason to spend time on an integration change.\nLiam: Credit for the lead, then. The result is continued interest around a clear capability. We earned the airtime by explaining what became easier, while leaving loading costs and actual reader use unresolved.",
+      "why_now": "The announcement rose from 105 likes, 97 replies and 18205 views at 2026-12-21T08:00:05.893478+00:00 to 178 likes, 160 replies and 30274 views at 2026-12-22T08:00:03.945964+00:00. Two readings show net attention growth, not adoption or acceleration. No discussion excerpts are available. The primary transcript was retrieved December 21; it is not a fresh Friday page reading.",
+      "why_early": "Monday's December 21 episode followed the December 20 introduction of the embedding interface. The baseline observation is not a documented episode publication time. Tuesday's reading supports continued interest around our pick, without attributing that interest to the show.",
+      "watch_next": "An established project can earn the lead through a concrete interface change. The editorial value was explaining the newly simplified publishing task.",
+      "id": "story-8b774569a352",
+      "number": 1,
+      "category": "Data developer tools",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://datasette.io/videos/day-20-datasette-lite-web-component",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/simonw/status/2134789843771420990",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-20T18:15:35-05:00",
+          "observed_at": "2026-12-22T08:00:03.945964+00:00",
+          "url": "https://datasette.io/videos/day-20-datasette-lite-web-component",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 178,
+            "comments": 160,
+            "views": 30274,
+            "url": "https://x.com/simonw/status/2134789843771420990"
+          },
+          "momentum": {
+            "type": "weekly_comparison",
+            "baseline_at": "2026-12-21T08:00:05.893478+00:00",
+            "observed_at": "2026-12-22T08:00:03.945964+00:00",
+            "caveat": "Interest on one source during the dated interval only."
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-21",
+        "what_changed": "By Tuesday, December 22, interest in the announcement had grown.",
+        "why_revisit": "Monday's lead has a later attention comparison and a concrete capability against which to grade our original framing."
+      }
+    },
+    {
+      "title": "AI Templates was useful without a breakout",
+      "script": "John: What about the checks on agent skills? On that same show we covered how AI Templates handles contributions. New agent skills pass through validators, static scans and maintainer review. By Tuesday, December 22, attention had increased only modestly.\nMara: What earned the slot was the distinction between checks. Plugin validation could block a merge. Agent compatibility reporting couldn't. External components were pinned to a full commit, so an upstream change needed another reviewed update.\nLiam: A useful selection with modest follow-through. Datasette Lite offered a newly simplified interface; this account explained how a catalog handles contributions. Both had concrete details, but only one was a product addition.\nJohn: We also kept Avila's forecast about future agent-written contributions separate from his actual contribution tally. The workflow deserved explanation. Nothing afterward turns it into proof that the gates catch every malicious skill. A gate can be worth discussing before we know everything that slips through.",
+      "why_now": "Daniel Avila's announcement increased from 11 likes, 19 replies and 1492 views at 2026-12-21T08:00:05.893478+00:00 to 15 likes, 19 replies and 1689 views at 2026-12-22T08:00:03.945964+00:00. No reply text is available; the unchanged reply count establishes no sentiment. His contribution-volume tally covers the twelve months through December 14. The primary workflow page was retrieved December 21.",
+      "why_early": "Monday's coverage followed the December 20 engineering account promptly. Subsequent measured attention increased only modestly. Exact episode publication time is unavailable.",
+      "watch_next": "Inspectability can earn a short slot without a breakout. Published controls should remain distinct from demonstrated detection effectiveness.",
+      "id": "story-07e33299d36c",
+      "number": 2,
+      "category": "AI software supply chain",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.aitmpl.com/security",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/dani_avila7/status/2134662751624499303",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-20T09:50:34-05:00",
+          "observed_at": "2026-12-22T08:00:03.945964+00:00",
+          "url": "https://www.aitmpl.com/security",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 15,
+            "comments": 19,
+            "views": 1689,
+            "url": "https://x.com/dani_avila7/status/2134662751624499303"
+          },
+          "momentum": {
+            "type": "weekly_comparison",
+            "baseline_at": "2026-12-21T08:00:05.893478+00:00",
+            "observed_at": "2026-12-22T08:00:03.945964+00:00",
+            "caveat": "Interest on one source during the dated interval only."
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-21",
+        "what_changed": "By Tuesday, December 22, attention had increased only modestly.",
+        "why_revisit": "A quieter result separates useful editorial selection from a breakout attention claim."
+      }
+    },
+    {
+      "title": "Context Distillation kept an important qualifier",
+      "script": "Mara: Moving into Wednesday, our lead had a catch. We opened with Online Context Distillation. An adapter learns a document while answering requests that keep including the same text. By Thursday, December 24, the discovery post had attracted more attention.\nLiam: The attraction is easy to understand. Instead of repeatedly processing the same long instructions, Jesper Derehag's method learns a small adapter while answering requests. The paper reports near convergence after roughly fifty requests and lower serving compute afterward.\nJohn: The tempting shortcut was saying the adapter alone matched the full document. The discovery commentary described the result that way. The paper's accuracy comparison specifically included ten percent document-free passes.\nMara: Our Wednesday script kept that condition. We didn't turn it into a measured accuracy result for entirely document-free serving after the switch. The mechanism was exciting enough to explain without making its evaluation sound broader.\nLiam: Good timing, careful framing. We followed the discovery promptly, although the paper was already a week old. The subsequent attention supports the slot. Changing instructions and general coding use remain unresolved, so our grade belongs to the selection and explanation.",
+      "why_now": "The discovery post rose from 79 likes, 24 replies and 6133 views at 2026-12-23T08:00:05.219966+00:00 to 133 likes, 28 replies and 9857 views at 2026-12-24T08:00:06.043308+00:00. No reply excerpts are available. The primary abstract reports 81.6% accuracy with 10% document-free passes versus 81.9% with the document in context. Discovery commentary describes the 81.6% result more broadly as adapter-alone accuracy. This discrepancy does not establish a later correction or page edit.",
+      "why_early": "Wednesday's episode followed the December 22 discovery post, although the paper was submitted December 16. Timing was prompt relative to that discovery; later attention grew. Exact post-publication intervals are unavailable.",
+      "watch_next": "The measured evaluation condition belongs with an efficiency result. Keeping that qualification was a stronger editorial choice than repeating the cleaner discovery summary.",
+      "id": "story-be4946e8cc76",
+      "number": 3,
+      "category": "AI serving research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.26372",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/omarsar0/status/2135488441454297387",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-22T16:31:34-05:00",
+          "observed_at": "2026-12-24T08:00:06.043308+00:00",
+          "url": "https://arxiv.org/abs/2612.26372",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 133,
+            "comments": 28,
+            "views": 9857,
+            "url": "https://x.com/omarsar0/status/2135488441454297387"
+          },
+          "momentum": {
+            "type": "weekly_comparison",
+            "baseline_at": "2026-12-23T08:00:05.219966+00:00",
+            "observed_at": "2026-12-24T08:00:06.043308+00:00",
+            "caveat": "Interest on one source during the dated interval only."
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-23",
+        "what_changed": "By Thursday, December 24, the discovery post had attracted more attention.",
+        "why_revisit": "Later interest supports revisiting the research selection, while the primary abstract explains why our accuracy qualification mattered."
+      }
+    },
+    {
+      "title": "Paraph gained a practical follow-up",
+      "script": "John: Next, remember the shared editor? Our Wednesday pick Paraph put co-editing, suggestions and approvals around self-hosted Markdown in one Rust binary. On Thursday, December 24, a commenter connected an earlier human-agent editing question to documented suggestion and approval APIs.\nMara: Tuesday evening, before our episode, people asked how its collaboration engine compared and why it differed from Google Docs. Another commenter wanted people and agents editing together, with reconciliation when their work overlapped.\nLiam: There was a separate argument about appearance. Early Wednesday, the submitter said the interface had undergone several polish rounds. Later that morning, the critic clarified that the objection concerned familiar AI-app styling rather than a broken interface.\nMara: Thursday morning brought the technical response. One commenter pointed to suggestion listing, resolution and approval operations, and described separate permissions for proposing and accepting edits. They hadn't found the requested cursor-distance behavior.\nJohn: A partial answer from a commenter, rather than a demonstrated shared editing session. Our selection was good; our timing was ordinary. Attention grew and then flattened, while that practical exchange gave the revisit something worth saying.",
+      "why_now": "HN scores were 59 at 2026-12-23T08:00:05.219966+00:00, 69 at 2026-12-24T08:00:06.043308+00:00 and 69 at 2026-12-25T08:00:05.817729+00:00; comments rose from 11 to 13 overall. On December 22 at 19:00:43 UTC a commenter asked about Loro; at 19:04:11 another asked about Google Docs Markdown support, followed at 19:12:09 by a self-hosting distinction. At 22:18:56 a commenter asked about human-agent editing and reconciliation. On December 23 at 04:02:25 the submitter described earlier UI polish; at 08:37:24 the critic clarified an objection to visual sameness. On December 24 at 09:02:40 another commenter identified documented suggestion and approval APIs and separate permissions, while finding no cursor-distance behavior. This was a documentation interpretation, not a completed integration.",
+      "why_early": "Wednesday's pick followed substantive Tuesday discussion. Thursday's API reply came after the episode date. The first observed interval gained attention; the second was flat. Exact Wednesday publication time is unavailable.",
+      "watch_next": "A modest launch can yield a valuable technical follow-up. Grade the specific exchange separately from slowing attention.",
+      "id": "story-c020e87acbf1",
+      "number": 4,
+      "category": "Collaborative developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/mr-karan/paraph",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51011441",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51011480",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51011590",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51014722",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51018202",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51020189",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51035098",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-22T17:33:23+00:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://github.com/mr-karan/paraph",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 69,
+            "comments": 13,
+            "url": "https://news.ycombinator.com/item?id=51010129"
+          },
+          "momentum": {
+            "type": "weekly_comparison",
+            "baseline_at": "2026-12-23T08:00:05.219966+00:00",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Interest on one source during the dated interval only."
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-23",
+        "what_changed": "On Thursday, December 24, a commenter connected an earlier human-agent editing question to documented suggestion and approval APIs.",
+        "why_revisit": "A substantive later reply addresses part of the workflow our original episode found interesting."
+      }
+    },
+    {
+      "title": "libcBench received concrete feedback",
+      "script": "Liam: Back to benchmarks. On that same show we covered libcBench, which compared C memory and string routines while checking standard-defined edge cases. The December 23 discussion brought requests for clearer results and another library comparison.\nMara: That afternoon, one reader wanted a digestible account of what the measurements revealed, especially glibc against musl. Eight minutes later, a respondent pointed them to the visualization. That exchange exposed a problem finding the explanation.\nJohn: A little later, another reader asked for uClibc-ng because their workplace was considering musl. Within half an hour, a respondent said it had been included. That's a reported addition, and a wonderfully specific reason to care about a benchmark.\nLiam: Our call was well chosen and reasonably timed. Those exchanges happened on our episode date; we can't place them before or after its release. Attention grew strongly into Thursday, then much more slowly into Friday.\nJohn: One person needed a readable result; another needed the library they actually used. Neither was asking us to crown the fastest memcpy on Earth. Sensibly, neither did we.",
+      "why_now": "HN scores increased from 21 at 2026-12-23T08:00:05.219966+00:00 to 48 at 2026-12-24T08:00:06.043308+00:00 and 50 at 2026-12-25T08:00:05.817729+00:00; comments rose from 0 to 4. On December 23 at 14:19:17 UTC a commenter requested an understandable results summary. At 14:27:29 a respondent directed them to the visualization. At 15:40:22 another commenter requested uClibc-ng; at 16:07:03 a respondent said it was included. Respondents' creator status is not established. These replies follow the baseline, but exact episode publication time is unknown. The primary excerpt does not independently verify the reported addition.",
+      "why_early": "Wednesday's baseline preceded the first sampled replies and the larger gain to Thursday. This supports reasonable timing relative to observations, without claiming the replies followed episode publication. Growth slowed sharply in the next interval.",
+      "watch_next": "Interpretation problems and missing comparisons make benchmark discussions useful. A reported addition remains distinct from an independently verified release.",
+      "id": "story-793092b2e79a",
+      "number": 5,
+      "category": "Developer benchmarks",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/ClickHouse/libcBench",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51023382",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51023512",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51024548",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51024913",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-22T14:25:01+00:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://github.com/ClickHouse/libcBench",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 50,
+            "comments": 4,
+            "url": "https://news.ycombinator.com/item?id=51007158"
+          },
+          "momentum": {
+            "type": "weekly_comparison",
+            "baseline_at": "2026-12-23T08:00:05.219966+00:00",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Interest on one source during the dated interval only."
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-23",
+        "what_changed": "The December 23 discussion brought requests for clearer results and another library comparison.",
+        "why_revisit": "Dated exchanges provide specific feedback and a reported response, alongside attention growth that subsequently slowed."
+      }
+    },
+    {
+      "title": "Apple's offices earned a small diversion",
+      "script": "Mara: For a change of scenery, we closed with Apple's First Offices on Wednesday. The project reconstructed two workplaces in Blender from employee sketches and estimated details. On Thursday, December 24, one commenter reported an initial loading failure while still praising the reconstruction.\nJohn: Tuesday's discussion had already mixed appreciation with friction. People liked recognizable desks; one wanted to operate the equipment, and another thought the mobile controls were inverted. Those comments all preceded our feature.\nLiam: Our original framing did something right: we explained that dimensions, finishes and desk contents included estimates. Mark Johnson's plan came from memory; Chris Espinosa drew his shortly after the move. Those details helped listeners understand the reconstruction's character.\nMara: The later conversation stayed small. It earned a brief diversion because the historical reconstruction had a clear method. We weren't early to its initial discussion. And that loading report describes one person's experience, rather than the fate of everyone who entered the office.",
+      "why_now": "HN scores moved from 55 at 2026-12-23T08:00:05.219966+00:00 to 59 at 2026-12-24T08:00:06.043308+00:00 and 60 at 2026-12-25T08:00:05.817729+00:00; comments increased from 7 to 8. December 22 replies praised the layout at 19:29:52 UTC and Espinosa's desk at 19:48:56, requested equipment interaction at 20:14:30, and reported apparently inverted mobile controls at 22:40:45. These precede coverage. On December 24 at 13:57:50 one commenter reported an initial loading failure while calling the project inspiring. That anecdote establishes neither widespread unreliability nor a community-wide shift.",
+      "why_early": "Wednesday's coverage followed most sampled discussion, with modest gains afterward. This was a timely feature rather than an early call ahead of the initial conversation.",
+      "watch_next": "A creative selection can earn a short slot through a clear idea and honest provenance. Small follow-through warrants a proportionate retrospective.",
+      "id": "story-cfc98d8fee58",
+      "number": 6,
+      "category": "Offbeat digital history",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.designshippers.com/apple",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51011884",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51012195",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51012638",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51015089",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51037734",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-22T17:47:17+00:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://www.designshippers.com/apple",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 60,
+            "comments": 8,
+            "url": "https://news.ycombinator.com/item?id=51010356"
+          },
+          "momentum": {
+            "type": "weekly_comparison",
+            "baseline_at": "2026-12-23T08:00:05.219966+00:00",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Interest on one source during the dated interval only."
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-23",
+        "what_changed": "On Thursday, December 24, one commenter reported an initial loading failure while still praising the reconstruction.",
+        "why_revisit": "A small later signal provides a proportionate check on Wednesday's creative diversion."
+      }
+    },
+    {
+      "title": "INTELLECT-4 justified a harness-focused lead",
+      "script": "Liam: Turning to Thursday, we led with INTELLECT-4, a model trained to write Python, preserve intermediate state and delegate inside its own agent harness. By Friday, December 25, attention to the discovery post had increased.\nMara: Prime Intellect released weights and the core stack together. The useful result was its comparison holding the weights fixed while changing the harness. The authors report that the native arrangement gave the strongest pass-rate versus cost tradeoff among those evaluated.\nJohn: That connects to Wednesday's Context Distillation story. Both examined recurring work around model requests. One learned an adapter to absorb repeated context; the other compared working environments around fixed weights. Their efficiency claims came from different experiments.\nMara: Our selection was strong because we made the environment the subject. We also explained that thirteen billion active parameters didn't make the full two-hundred-eighty-four-billion-parameter model small enough for an ordinary laptop.\nLiam: Timing gets a fair grade. We followed the discovery commentary promptly, rather than spotting the paper on submission day. Friday's interest supports the slot. The technical result remains an author-reported comparison, with unfamiliar workflows still an open question.",
+      "why_now": "The discovery post increased from 118 likes, 36 replies and 10281 views at 2026-12-24T08:00:06.043308+00:00 to 145 likes, 45 replies and 12955 views at 2026-12-25T08:00:05.817729+00:00. No discussion excerpts are available. The paper was submitted December 21 and revised December 22. Fixed-weight cross-harness results are author-reported, not new Friday measurements.",
+      "why_early": "Thursday's lead followed Wednesday discovery commentary, while the research appeared earlier in the week. Friday's reading supports continued interest. Two observations cannot establish acceleration or sustained gains across multiple intervals.",
+      "watch_next": "The fixed-weight harness comparison gave this release a clear editorial purpose. Attention cannot substitute for independent evidence of transfer to unfamiliar work.",
+      "id": "story-4bdc48118db4",
+      "number": 7,
+      "category": "Open AI research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.35428",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/omarsar0/status/2135783751825428877",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-23T12:05:02-05:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://arxiv.org/abs/2612.35428",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 145,
+            "comments": 45,
+            "views": 12955,
+            "url": "https://x.com/omarsar0/status/2135783751825428877"
+          },
+          "momentum": {
+            "type": "weekly_comparison",
+            "baseline_at": "2026-12-24T08:00:06.043308+00:00",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Interest on one source during the dated interval only."
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-24",
+        "what_changed": "By Friday, December 25, attention to the discovery post had increased.",
+        "why_revisit": "The later reading supports a restrained assessment of Thursday's harness-focused lead."
+      }
+    },
+    {
+      "title": "Elda and the debate we missed on Wednesday",
+      "script": "John: And finally, were we late to Elda? On our Thursday show we featured a simpler syntax and a live-reloading shell for Erlang. Elda keeps the Erlang compiler and ecosystem. The discussion had already taken off on Wednesday, and by Friday interest had leveled off.\nMara: Wednesday morning, before we featured it, one commenter asked why it existed alongside Elixir. Another questioned whether syntax was the real obstacle to Erlang's appeal. By that afternoon, the discussion included a specific tradeoff between maps and records.\nLiam: The submitter explained that small maps are compact and flexible when fields change, while records can catch misspelled fields and have performance advantages. That was a design explanation. Suggestions about syntax elsewhere in the thread were proposals, rather than announced changes.\nJohn: So the part I wish we'd caught, that back and forth about language design, happened on Wednesday. We came to it a day late. Does that make it a bad pick?\nMara: I'd still put it on the show. Someone who's never written Erlang can understand the appeal of changing how you write a program while keeping the compiler. We did say it was experimental.\nLiam: Fair. I'll give us credit for explaining the idea. If I could move one story up a day, this would be it.",
+      "why_now": "This review uses observations through December 25. HN score rose from 3 at 2026-12-23T08:00:05.219966+00:00 to 35 at 2026-12-24T08:00:06.043308+00:00, then remained 35 at 2026-12-25T08:00:05.817729+00:00, with 17 comments. December 23 replies asked why Elda rather than Elixir at 09:02:45 UTC, questioned syntax as Erlang's main obstacle at 09:02:46, and proposed syntax changes at 09:08:37. At 14:01:50 the submitter discussed maps versus records; at 15:07:48 another commenter suggested Greek constants. All substantive sampled exchanges predate Thursday coverage. Submitter status does not independently establish creator status.",
+      "why_early": "The maps and records exchange was already underway on Wednesday. The last two observations on Thursday and Friday showed the same score. The timing of the full increase relative to airtime is uncertain.",
+      "watch_next": "Reading the original questions alongside the replies showed us which part of the debate we missed.",
+      "id": "story-f7700a3087b3",
+      "number": 8,
+      "category": "Programming languages",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://github.com/otthe/elda",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51020383",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51020384",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51020425",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51023172",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51024072",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-23T07:13:13+00:00",
+          "observed_at": "2026-12-25T08:00:05.817729+00:00",
+          "url": "https://github.com/otthe/elda",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 35,
+            "comments": 17,
+            "url": "https://news.ycombinator.com/item?id=51019509"
+          },
+          "momentum": {
+            "type": "weekly_comparison",
+            "baseline_at": "2026-12-24T08:00:06.043308+00:00",
+            "observed_at": "2026-12-25T08:00:05.817729+00:00",
+            "caveat": "Interest on one source during the dated interval only."
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-24",
+        "what_changed": "The discussion had already taken off on Wednesday, and by Friday interest had leveled off.",
+        "why_revisit": "The earlier observation exposes a timing weakness hidden by a comparison using only Thursday and Friday."
+      }
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "Mara: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. Our week's report card continues after this pause. Explore intelligrit dot com."
+  }
+}

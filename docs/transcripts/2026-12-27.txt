@@ -1,0 +1,72 @@
+TNP - Week in Review - 2026-12-27
+
+John: I'm John, with our host Liam and Mara. Welcome to Trending Not Peak's Week in Review for Sunday, December 27. AI helped write this show and our voices are synthetic. Find the stories at trending not peak dot com. Which picks did we get right?
+
+Datasette Lite earned the opening
+
+Liam: First up, did we pick the right opener? On Monday we led with Datasette Lite, which puts a queryable database inside a webpage through a custom HTML element. By Tuesday, December 22, interest in the announcement had grown.
+Mara: The recognizable detail was that a publisher could put CSV directly into the page and give readers a database browser around it. The surrounding JavaScript could also submit SQL and receive JSON. That made the addition more substantial than another way to display a table.
+John: And we asked about the weight of bringing Python into the browser. That question survived. More attention doesn't tell us whether pages loaded quickly, or whether readers answered better questions.
+Mara: Still, our selection holds up. We explained a specific new publishing interface without pretending Datasette itself had just appeared. Readers could explore questions beyond the chart a publisher chose to draw. That's a clear reason to spend time on an integration change.
+Liam: Credit for the lead, then. The result is continued interest around a clear capability. We earned the airtime by explaining what became easier, while leaving loading costs and actual reader use unresolved.
+
+AI Templates was useful without a breakout
+
+John: What about the checks on agent skills? On that same show we covered how AI Templates handles contributions. New agent skills pass through validators, static scans and maintainer review. By Tuesday, December 22, attention had increased only modestly.
+Mara: What earned the slot was the distinction between checks. Plugin validation could block a merge. Agent compatibility reporting couldn't. External components were pinned to a full commit, so an upstream change needed another reviewed update.
+Liam: A useful selection with modest follow-through. Datasette Lite offered a newly simplified interface; this account explained how a catalog handles contributions. Both had concrete details, but only one was a product addition.
+John: We also kept Avila's forecast about future agent-written contributions separate from his actual contribution tally. The workflow deserved explanation. Nothing afterward turns it into proof that the gates catch every malicious skill. A gate can be worth discussing before we know everything that slips through.
+
+Context Distillation kept an important qualifier
+
+Mara: Moving into Wednesday, our lead had a catch. We opened with Online Context Distillation. An adapter learns a document while answering requests that keep including the same text. By Thursday, December 24, the discovery post had attracted more attention.
+Liam: The attraction is easy to understand. Instead of repeatedly processing the same long instructions, Jesper Derehag's method learns a small adapter while answering requests. The paper reports near convergence after roughly fifty requests and lower serving compute afterward.
+John: The tempting shortcut was saying the adapter alone matched the full document. The discovery commentary described the result that way. The paper's accuracy comparison specifically included ten percent document-free passes.
+Mara: Our Wednesday script kept that condition. We didn't turn it into a measured accuracy result for entirely document-free serving after the switch. The mechanism was exciting enough to explain without making its evaluation sound broader.
+Liam: Good timing, careful framing. We followed the discovery promptly, although the paper was already a week old. The subsequent attention supports the slot. Changing instructions and general coding use remain unresolved, so our grade belongs to the selection and explanation.
+
+Paraph gained a practical follow-up
+
+John: Next, remember the shared editor? Our Wednesday pick Paraph put co-editing, suggestions and approvals around self-hosted Markdown in one Rust binary. On Thursday, December 24, a commenter connected an earlier human-agent editing question to documented suggestion and approval APIs.
+Mara: Tuesday evening, before our episode, people asked how its collaboration engine compared and why it differed from Google Docs. Another commenter wanted people and agents editing together, with reconciliation when their work overlapped.
+Liam: There was a separate argument about appearance. Early Wednesday, the submitter said the interface had undergone several polish rounds. Later that morning, the critic clarified that the objection concerned familiar AI-app styling rather than a broken interface.
+Mara: Thursday morning brought the technical response. One commenter pointed to suggestion listing, resolution and approval operations, and described separate permissions for proposing and accepting edits. They hadn't found the requested cursor-distance behavior.
+John: A partial answer from a commenter, rather than a demonstrated shared editing session. Our selection was good; our timing was ordinary. Attention grew and then flattened, while that practical exchange gave the revisit something worth saying.
+
+Thanks to Intelligrit
+
+Mara: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. Our week's report card continues after this pause. Explore intelligrit dot com.
+
+libcBench received concrete feedback
+
+Liam: Back to benchmarks. On that same show we covered libcBench, which compared C memory and string routines while checking standard-defined edge cases. The December 23 discussion brought requests for clearer results and another library comparison.
+Mara: That afternoon, one reader wanted a digestible account of what the measurements revealed, especially glibc against musl. Eight minutes later, a respondent pointed them to the visualization. That exchange exposed a problem finding the explanation.
+John: A little later, another reader asked for uClibc-ng because their workplace was considering musl. Within half an hour, a respondent said it had been included. That's a reported addition, and a wonderfully specific reason to care about a benchmark.
+Liam: Our call was well chosen and reasonably timed. Those exchanges happened on our episode date; we can't place them before or after its release. Attention grew strongly into Thursday, then much more slowly into Friday.
+John: One person needed a readable result; another needed the library they actually used. Neither was asking us to crown the fastest memcpy on Earth. Sensibly, neither did we.
+
+Apple's offices earned a small diversion
+
+Mara: For a change of scenery, we closed with Apple's First Offices on Wednesday. The project reconstructed two workplaces in Blender from employee sketches and estimated details. On Thursday, December 24, one commenter reported an initial loading failure while still praising the reconstruction.
+John: Tuesday's discussion had already mixed appreciation with friction. People liked recognizable desks; one wanted to operate the equipment, and another thought the mobile controls were inverted. Those comments all preceded our feature.
+Liam: Our original framing did something right: we explained that dimensions, finishes and desk contents included estimates. Mark Johnson's plan came from memory; Chris Espinosa drew his shortly after the move. Those details helped listeners understand the reconstruction's character.
+Mara: The later conversation stayed small. It earned a brief diversion because the historical reconstruction had a clear method. We weren't early to its initial discussion. And that loading report describes one person's experience, rather than the fate of everyone who entered the office.
+
+INTELLECT-4 justified a harness-focused lead
+
+Liam: Turning to Thursday, we led with INTELLECT-4, a model trained to write Python, preserve intermediate state and delegate inside its own agent harness. By Friday, December 25, attention to the discovery post had increased.
+Mara: Prime Intellect released weights and the core stack together. The useful result was its comparison holding the weights fixed while changing the harness. The authors report that the native arrangement gave the strongest pass-rate versus cost tradeoff among those evaluated.
+John: That connects to Wednesday's Context Distillation story. Both examined recurring work around model requests. One learned an adapter to absorb repeated context; the other compared working environments around fixed weights. Their efficiency claims came from different experiments.
+Mara: Our selection was strong because we made the environment the subject. We also explained that thirteen billion active parameters didn't make the full two-hundred-eighty-four-billion-parameter model small enough for an ordinary laptop.
+Liam: Timing gets a fair grade. We followed the discovery commentary promptly, rather than spotting the paper on submission day. Friday's interest supports the slot. The technical result remains an author-reported comparison, with unfamiliar workflows still an open question.
+
+Elda and the debate we missed on Wednesday
+
+John: And finally, were we late to Elda? On our Thursday show we featured a simpler syntax and a live-reloading shell for Erlang. Elda keeps the Erlang compiler and ecosystem. The discussion had already taken off on Wednesday, and by Friday interest had leveled off.
+Mara: Wednesday morning, before we featured it, one commenter asked why it existed alongside Elixir. Another questioned whether syntax was the real obstacle to Erlang's appeal. By that afternoon, the discussion included a specific tradeoff between maps and records.
+Liam: The submitter explained that small maps are compact and flexible when fields change, while records can catch misspelled fields and have performance advantages. That was a design explanation. Suggestions about syntax elsewhere in the thread were proposals, rather than announced changes.
+John: So the part I wish we'd caught, that back and forth about language design, happened on Wednesday. We came to it a day late. Does that make it a bad pick?
+Mara: I'd still put it on the show. Someone who's never written Erlang can understand the appeal of changing how you write a program while keeping the compiler. We did say it was experimental.
+Liam: Fair. I'll give us credit for explaining the idea. If I could move one story up a day, this would be it.
+
+Liam: My verdicts? Datasette Lite earned its lead. Paraph was a useful pick, modest follow-through. And our coverage of Elda missed the Wednesday debate. Find the stories at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak.
