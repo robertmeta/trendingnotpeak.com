@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 18.904,
+      "title": "Carry an agent environment from laptop to cloud"
+    },
+    {
+      "startTime": 107.023,
+      "title": "Bring an open Japanese model into coordinated research AI"
+    },
+    {
+      "startTime": 184.78,
+      "title": "Make a userspace program look like a disk"
+    },
+    {
+      "startTime": 259.873,
+      "title": "See how mixed attention changes the serving budget"
+    },
+    {
+      "startTime": 338.528,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 350.856,
+      "title": "Give an editor fork a focused maintenance pass"
+    },
+    {
+      "startTime": 420.426,
+      "title": "Try a familiar browser workflow on Ladybird"
+    },
+    {
+      "startTime": 489.05,
+      "title": "Explore palettes that hold contrast across hues"
+    },
+    {
+      "startTime": 562.026,
+      "title": "Find a word the previous players overlooked"
+    },
+    {
+      "startTime": 639.503,
+      "title": "Closing"
+    }
+  ]
+}
