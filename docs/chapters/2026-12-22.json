@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 18.662,
+      "title": "Give an agent swarm ownership and an ending"
+    },
+    {
+      "startTime": 107.595,
+      "title": "Put a small speech voice inside a browser tab"
+    },
+    {
+      "startTime": 164.12,
+      "title": "Let a workflow authenticate without an app private key"
+    },
+    {
+      "startTime": 241.512,
+      "title": "Inspect the promises behind an inference endpoint"
+    },
+    {
+      "startTime": 322.749,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 334.737,
+      "title": "Follow a redundant focus call into the HTML specification"
+    },
+    {
+      "startTime": 412.685,
+      "title": "Make cancellation a property the harness must preserve"
+    },
+    {
+      "startTime": 490.796,
+      "title": "Choose which runtime libraries travel with PyTorch"
+    },
+    {
+      "startTime": 550.42,
+      "title": "Give Rust's Temporal library a stable major version"
+    },
+    {
+      "startTime": 624.34,
+      "title": "Search the things your past self kept arguing about"
+    },
+    {
+      "startTime": 690.908,
+      "title": "Closing"
+    }
+  ]
+}
