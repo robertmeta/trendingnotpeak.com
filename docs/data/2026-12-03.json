@@ -1,0 +1,395 @@
+{
+  "date": "2026-12-03",
+  "title": "TNP - 2026-12-03",
+  "intro": "Welcome to Trending Not Peak for Thursday, December 3. Today, check protocols on a GPU, connect scientific data with language, and write code that scans as poetry. The writing is AI-assisted, and you're hearing a synthetic voice. Explore the stories at trending not peak dot com.",
+  "outro": "Three places to start: warpspec to check states, TorchCodec to decode media, and Visual Studio Code to preview PDFs. Find the projects and sources at trending not peak dot com. This is Trending Not Peak. Have fun building something useful. If your puzzle solution also needs correct alliteration, I hope your compiler appreciates the effort.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-03-kinetic-grid-r2.mp3",
+    "duration_seconds": 625.973152,
+    "bytes": 10017999,
+    "embedded_chapters": 12,
+    "sha256": "755c492ae85505a2d9b74beb06be870855a19fceb6b86ecb5f5026c939b03789"
+  },
+  "stories": [
+    {
+      "title": "Search a protocol's possible states on a GPU",
+      "script": "First up, warpspec gives a desktop GPU a demanding job outside AI: exploring the possible states of a distributed protocol. Praveen Perera's Apache-licensed tool compiles a TLA-plus specification and configuration into a compact Rust state machine, then searches it on an NVIDIA GPU or CPU. Systems developers could use warpspec to check states before implementing a coordination scheme. On PaxosCommit with three resource managers, the author reports searching about one point three six billion distinct states in three point six five seconds on an RTX fifty-ninety. TLC took four hours forty minutes. That comparison mixes warpspec's search time with TLC's reported total time, so the headline speedup needs that qualification. More useful for an initial experiment: the author reports matching distinct states, generated states and search depth wherever both checkers finish. Run a small specification through both, then introduce a known invariant failure. Inspect whether the counterexample explains the mistake you planted.",
+      "why_now": "Perera published the implementation account December 1, 2026. Its Show HN submission appeared December 2 at 15:51:19+00:00 and had 95 points and 19 comments at 2026-12-03T08:00:06.007566+00:00. This is one observation of interest, not measured acceleration.",
+      "why_early": "A fresh primary implementation account introduces an Apache-2.0 compiler and CPU/GPU checker with author-reported benchmark agreement against TLC. The large speedup is workload-specific and compares search time with TLC total time. Independent correctness review, specification coverage and complete compilation-plus-search costs remain open. Global saturation is unknown within the configured sources.",
+      "watch_next": "Independent comparisons checking supported TLA+ constructs, counterexample correctness and complete compilation and search times.",
+      "id": "story-332cd10de9a8",
+      "number": 1,
+      "category": "Software verification",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50730725",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-02T15:51:19+00:00",
+          "observed_at": "2026-12-03T08:00:06.007566+00:00",
+          "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 95,
+            "comments": 19,
+            "url": "https://news.ycombinator.com/item?id=50730725"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-03T08:00:06.007566+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Bridge scientific encoders into language with few pairs",
+      "script": "Turning to scientific data, Platonic Reasoning explores how a language model might discuss a modality that lacks a huge collection of matching captions. Randall Balestriero and Yann LeCun combine a frozen encoder for that modality with a text encoder trained on unpaired text. A few paired examples fit a linear map between their representations. Researchers with simulation outputs or brain recordings could investigate a language interface over an encoder they already have. The paired examples still matter; they calibrate the connection, even though no network is trained on paired data. The authors report that their one-hundred-nine-million-parameter text JEPA aligns with DINOv2 better than compared language models up to two hundred eighty-four billion parameters. They also report physical-simulation question answering with only ten pairs. These are research results, and alignment quality depends on the frozen encoder. A revealing reproduction would hold out simulation conditions and ask whether the language answers preserve the relationships that encoder actually learned.",
+      "why_now": "The paper was submitted November 30, 2026 and highlighted December 3 at 00:40:14-05:00. The discovery post had 83 likes, 2 replies and 3476 views at 2026-12-03T08:00:06.007566+00:00. The retrieved paper page displayed 167 saves and '#1 on Trending'; these are interest observations.",
+      "why_early": "Recent primary research introduces text-only Platonic JEPA training and few-pair linear alignment with independently trained modality encoders. The paper page links a project repository. Findings are author-reported; independent reproduction, annotation requirements across modalities and usefulness in scientific workflows remain unestablished.",
+      "watch_next": "Held-out reproductions measuring reasoning accuracy, paired-example selection and sensitivity to the chosen frozen encoder.",
+      "id": "story-513021baa8f2",
+      "number": 2,
+      "category": "AI research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.alphaxiv.org/abs/2611.41696",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/askalphaxiv/status/2128363658900353306",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-03T00:40:14-05:00",
+          "observed_at": "2026-12-03T08:00:06.007566+00:00",
+          "url": "https://www.alphaxiv.org/abs/2611.41696",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 83,
+            "comments": 2,
+            "views": 3476,
+            "url": "https://x.com/askalphaxiv/status/2128363658900353306"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-03T08:00:06.007566+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Try a WebAssembly path for editor highlighting",
+      "script": "Closer to the editor, Visual Studio Code one point one forty-nine has an experimental syntax-highlighting engine worth a focused trial. Enable editor dot textMateWebAssembly, and TextMate grammars run through a WebAssembly build of the library's new Rust port. Microsoft reports two to three times faster highlighting for most languages, with about half the memory used to track each line. The release account attributes most of the speed gain to changes in the Oniguruma regular-expression engine. Developers who regularly open large generated files could compare how quickly an entire file becomes readable. The setting is opt-in and experimental, so use a file whose highlighting you recognize. Documentation maintainers can also use Visual Studio Code to preview PDFs. This release adds text search, outline navigation and side-by-side source-control diffs, letting you inspect a generated manual beside its previous version. Measure the wait on your own files, and check that the colors and document navigation still make sense.",
+      "why_now": "VS Code 1.149 was released December 2, 2026. Microsoft's announcement at 13:53:46-05:00 had 222 likes, 7 replies and 19895 views at 2026-12-03T08:00:06.007566+00:00.",
+      "why_early": "The emerging change is an experimental, opt-in WebAssembly highlighting implementation within an established editor, alongside newly released PDF preview. Speed and memory figures are Microsoft-reported. Independent behavior across languages, extensions and large-file workloads remains unestablished.",
+      "watch_next": "Large-file comparisons documenting highlighting correctness, memory use and responsiveness with the experimental setting enabled.",
+      "id": "story-61a47ba41664",
+      "number": 3,
+      "category": "Developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://aka.ms/VSCode/149",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/code/status/2128200970840531285",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-02T13:53:46-05:00",
+          "observed_at": "2026-12-03T08:00:06.007566+00:00",
+          "url": "https://aka.ms/VSCode/149",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 222,
+            "comments": 7,
+            "views": 19895,
+            "url": "https://x.com/code/status/2128200970840531285"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-03T08:00:06.007566+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Study what small agent models need before post-training",
+      "script": "Inside the small-model workshop, MobileLLM-R2 investigates what has to happen before an on-device agent can reliably act. The researchers' central finding is that post-training doesn't reliably recover capabilities the base model never learned to express. Their recipe repeatedly adjusts pretraining and mid-training data, adding synthetic examples that connect domains when capabilities compete. For teams training compact assistants, that makes the base model's preparation a concrete experimental variable. The authors also study how a teacher's demonstrations should match the situations a student model actually reaches during a task. Their two-point-five-billion-parameter model was trained from scratch on one point two trillion pretraining tokens. They report leading the evaluated models up to seven point three billion parameters on several tasks, including a fifteen-point-three-percentage-point lead on SWE-Bench Verified. Those benchmark results don't establish phone latency or battery use. The useful next experiment is separating gains from better base preparation and gains from post-training, while measuring the device budget your application must fit.",
+      "why_now": "The primary paper page dates publication November 29, 2026 and submission to Hugging Face December 2. Its December 2 discovery post at 16:04:23-05:00 had 60 likes, 15 replies and 10976 views at 2026-12-03T08:00:06.007566+00:00.",
+      "why_early": "Recent primary research supplies an end-to-end compact-agent training recipe spanning data selection, readiness prediction, joint supervision and distillation alignment. Benchmark gains are author-reported. Downloadable weights, independent reproduction and actual mobile-device latency, memory and energy measurements are not established.",
+      "watch_next": "Independent recipe ablations and device measurements connecting agent-task success with memory, latency and energy requirements.",
+      "id": "story-e7e1d10bbb6b",
+      "number": 4,
+      "category": "On-device AI research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://huggingface.co/papers/2611.39870",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/_akhaliq/status/2128233841693503762",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-02T16:04:23-05:00",
+          "observed_at": "2026-12-03T08:00:06.007566+00:00",
+          "url": "https://huggingface.co/papers/2611.39870",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 60,
+            "comments": 15,
+            "views": 10976,
+            "url": "https://x.com/_akhaliq/status/2128233841693503762"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-03T08:00:06.007566+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Take control of the media pipeline feeding your model",
+      "script": "Back from the break, TorchCodec one point zero opens more of the machinery between a media file and a model input. Developers can use TorchCodec to decode media into tensors, covering video, audio and images, and encode tensors back into media. The library already has more than two years of production use; the new milestone formalizes stable APIs and adds lower-level control. Multimodal developers can build threaded or multiprocess decoding pipelines, handle packets without a demuxer, and access raw YUV data for custom color conversion. That matters when your model is waiting for its next batch. Video decoding can run on NVIDIA's dedicated NVDEC hardware, separate from the CUDA cores doing model computation. You can also request frames by index or timestamp, and read from file-like objects without necessarily downloading an entire remote video. Start with one representative clip and measure decoding separately from inference. TorchCodec gives you more places to adjust the pipeline; the worthwhile change is whichever keeps your particular model supplied with correct frames.",
+      "why_now": "PyTorch published the TorchCodec 1.0 release account December 2, 2026. Its announcement at 14:34:33-05:00 had 142 likes, 6 replies and 11990 views at 2026-12-03T08:00:06.007566+00:00.",
+      "why_early": "The material change is the 1.0 API milestone and newly available low-level decoding controls. TorchCodec itself is established production infrastructure used by Hugging Face libraries, vLLM and SGLang. Workload-specific tuning benefits and independent results for the new APIs remain open.",
+      "watch_next": "Reproducible media-pipeline examples comparing decoded output correctness, data-loading time and complete model throughput.",
+      "id": "story-a9180c1841a9",
+      "number": 5,
+      "category": "AI developer infrastructure",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/pytorch/status/2128211236206895317",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-02T14:34:33-05:00",
+          "observed_at": "2026-12-03T08:00:06.007566+00:00",
+          "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 142,
+            "comments": 6,
+            "views": 11990,
+            "url": "https://x.com/pytorch/status/2128211236206895317"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-03T08:00:06.007566+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Check what lossy compression leaves outside a redaction",
+      "script": "At the screenshot boundary, Thomas Karpiniec has demonstrated a subtle redaction problem with lossy WebP. He made synthetic images containing different words, compressed them, painted over the words, and compared the remaining pixels. With WebP's VP8 compression, the original word affected pixels across the image. Saving the painted-over result as a lossless PNG didn't erase those earlier compression effects. Developers building support-upload or screenshot-sharing tools could use this experiment to examine where redaction belongs in their image pipeline. Painting a solid box over visible letters may leave information elsewhere in an already compressed source. The demonstration establishes differing residual pixels; it doesn't show general recovery of arbitrary hidden text. A practical test is to make two otherwise identical synthetic screenshots with different sensitive values, process both through your redaction workflow, and compare their outputs. When you control capture, investigate redacting before lossy compression ever sees the sensitive content. That puts the protection at the stage where the information first enters the image.",
+      "why_now": "Karpiniec published the primary experiment November 29, 2026. Its Lobsters posting appeared December 2 at 01:16:08.667-06:00 and had 104 points and 14 comments at 2026-12-03T08:00:06.007566+00:00.",
+      "why_early": "The fresh contribution is a concrete synthetic comparison showing nonlocal residual differences after redacting lossy WebP sources. This is an implementation experiment, not a demonstrated arbitrary-text recovery attack or a quantified prevalence study. Its relevance is to capture and redaction pipeline design.",
+      "watch_next": "Independent reproductions across encoders, quality settings and redaction workflows, distinguishing residual differences from recoverable content.",
+      "id": "story-4a0045d635f9",
+      "number": 6,
+      "category": "Security experiments",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/pyhph5/take_care_redacting_webp_images",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-02T01:16:08.667-06:00",
+          "observed_at": "2026-12-03T08:00:06.007566+00:00",
+          "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 104,
+            "comments": 14,
+            "url": "https://lobste.rs/s/pyhph5/take_care_redacting_webp_images"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-03T08:00:06.007566+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Carry a code migration into reviewed application fixes",
+      "script": "Over in application maintenance, Devin in AWS Transform connects a migration report with follow-up coding work. Cognition says you can now start a Devin session from an AWS Transform job chat. Devin reads the transformed code, proposes a plan, works on separate branches and opens pull requests against the transformed branch. For a team moving a dot-net application from Windows to Linux, the interesting gap is behavior that a passing build misses, such as signing in. Review tasks can include diffs, CI results and screenshots or recordings. Engineers request changes in the same job, then merge in source control and authorize deployment separately. The execution boundary matters: an orchestrator runs in your AWS account, while Devin edits and tests on its own cloud machine. A live Cognito sign-in remains unverified until you provide a staging environment. This requires AWS Transform custom agents, a Devin subscription and a Marketplace subscription. A bounded migration task could test whether that review record makes the remaining work easier to inspect.",
+      "why_now": "Cognition published the integration launch December 2, 2026. Its announcement at 19:02:11-05:00 had 150 likes, 12 replies and 12120 views at 2026-12-03T08:00:06.007566+00:00.",
+      "why_early": "A newly launched integration links AWS Transform job context with persistent Devin sessions, pull-request review tasks and a worklog. Workflow and access-boundary descriptions are vendor-reported; independent migration outcomes and review completeness remain unestablished. Live-service verification requires a supplied staging environment.",
+      "watch_next": "Independent migration walkthroughs showing staging verification, requested revisions and the relationship between test evidence and deployment decisions.",
+      "id": "story-73dce394c561",
+      "number": 7,
+      "category": "Agent development workflows",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://devin.ai/blog/devin-in-aws-transform",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/cognition/status/2128278587392262504",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-02T19:02:11-05:00",
+          "observed_at": "2026-12-03T08:00:06.007566+00:00",
+          "url": "https://devin.ai/blog/devin-in-aws-transform",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 150,
+            "comments": 12,
+            "views": 12120,
+            "url": "https://x.com/cognition/status/2128278587392262504"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-03T08:00:06.007566+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Build a local guitar practice loop around a song",
+      "script": "Away from the deployment console, guitarist.tools combines several pieces of a guitar practice session. Its desktop app separates a song locally into vocals, drums, bass and lead or rhythm guitar. Mute a guitar part, slow a difficult section, and loop it while you play. Musicians could use guitarist.tools to practice with stems instead of repeatedly finding their place in a full recording. The project also describes a metronome that follows the track's changing tempo, plus a tablature editor whose playback runs through Neural Amp Modeler captures and cabinet impulse responses. That connects writing a riff with hearing it through a configured rig. The browser version includes tabs, neural amps and exercises; local song extraction and native audio require the desktop release for macOS, Windows or Linux. Separation quality and latency need checking on your material. Begin with a song you know well, isolate one phrase, and listen for what the separation removed along with the guitar before building your practice loop around it.",
+      "why_now": "Show HN introduced guitarist.tools December 2, 2026 at 20:40:38+00:00. The discussion had 128 points and 38 comments at 2026-12-03T08:00:06.007566+00:00.",
+      "why_early": "A fresh public introduction presents an open-source practice studio integrating local stem separation, tempo-following practice and NAM-based playback. The initial release date is unestablished. Audio quality, extraction accuracy, latency and local-only behavior are project descriptions without independent validation here.",
+      "watch_next": "Independent desktop trials measuring stem quality, dynamic-tempo tracking and audio latency with imported NAM captures.",
+      "id": "story-4986ef2835c9",
+      "number": 8,
+      "category": "Open audio tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://guitarist.tools",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50735795",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-02T20:40:38+00:00",
+          "observed_at": "2026-12-03T08:00:06.007566+00:00",
+          "url": "https://guitarist.tools",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 128,
+            "comments": 38,
+            "url": "https://news.ycombinator.com/item?id=50735795"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-03T08:00:06.007566+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Make your puzzle solution obey poetic metre",
+      "script": "And finally, Hávamál asks your program to satisfy another kind of parser: poetic metre. Jói Sigurdsson's new puzzle language uses an Icelandic verse form with required alliteration, inspired by APL and the concatenative language Joy. You solve the computational problem, choose commands that alliterate, then fit the result into the verse structure. There's a simpler internal representation called Kjarni, so you can work out the computation before turning it into poetry. Puzzle-loving developers and language designers get an unusually concrete experiment in making syntax a creative constraint. An online editor lets you write, debug and run programs, and the author says no data leaves the browser. Sigurdsson reports checking the language against his own set of Advent of Code twenty-twenty solutions, adding features including priority queues and automatic memoization. This is an art project made with Claude. Start with a tiny calculation, get its result right, then see whether you can make the same program sound like advice from a very computational Viking.",
+      "why_now": "Sigurdsson published the first-person project account December 2, 2026. Its Show HN submission at 10:27:45+00:00 had 56 points and 15 comments at 2026-12-03T08:00:06.007566+00:00.",
+      "why_early": "A newly introduced art language supplies an online editing and execution environment, a simpler internal representation and author-reported checks against Advent of Code 2020 solutions. Language completeness, browser privacy behavior and implementation correctness are not independently established.",
+      "watch_next": "Independent puzzle solutions showing how metre and alliteration interact with debugging, memoization and algorithm design.",
+      "id": "story-9f57847137a8",
+      "number": 9,
+      "category": "Offbeat programming experiments",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://joisig.com/code-like-a-viking",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=50727375",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-02T10:27:45+00:00",
+          "observed_at": "2026-12-03T08:00:06.007566+00:00",
+          "url": "https://joisig.com/code-like-a-viking",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 56,
+            "comments": 15,
+            "url": "https://news.ycombinator.com/item?id=50727375"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-03T08:00:06.007566+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "Before we move from model training to media pipelines, thanks to Intelligrit, this episode's sponsor. Take your curiosity over to intelligrit dot com."
+  }
+}

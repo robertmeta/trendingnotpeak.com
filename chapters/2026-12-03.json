@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 21.926,
+      "title": "Search a protocol's possible states on a GPU"
+    },
+    {
+      "startTime": 86.08,
+      "title": "Bridge scientific encoders into language with few pairs"
+    },
+    {
+      "startTime": 145.838,
+      "title": "Try a WebAssembly path for editor highlighting"
+    },
+    {
+      "startTime": 205.434,
+      "title": "Study what small agent models need before post-training"
+    },
+    {
+      "startTime": 272.391,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 282.708,
+      "title": "Take control of the media pipeline feeding your model"
+    },
+    {
+      "startTime": 350.223,
+      "title": "Check what lossy compression leaves outside a redaction"
+    },
+    {
+      "startTime": 416.299,
+      "title": "Carry a code migration into reviewed application fixes"
+    },
+    {
+      "startTime": 481.257,
+      "title": "Build a local guitar practice loop around a song"
+    },
+    {
+      "startTime": 541.41,
+      "title": "Make your puzzle solution obey poetic metre"
+    },
+    {
+      "startTime": 603.488,
+      "title": "Closing"
+    }
+  ]
+}
