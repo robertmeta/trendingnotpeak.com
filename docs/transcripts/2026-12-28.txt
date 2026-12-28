@@ -1,0 +1,71 @@
+TNP - 2026-12-28
+
+Mara: I'm Mara, with our host Liam and John. This is Trending Not Peak for Monday, December 28. Today, smaller models and more inspectable agent work. AI assisted the writing, and our voices are synthetic. Explore the stories at trending not peak dot com.
+
+Fit a pruned multimodal model on one GPU
+
+Mara: First up, Muse Glimmer has a smaller experimental derivative aimed at one twenty-four-gigabyte GPU. Its creator pruned the language network while leaving the original vision encoder untouched. That gives local-model builders something concrete to test beyond another promise of smaller models.
+Liam: What actually got smaller?
+Mara: The feed-forward width across all fifty-two language decoder layers. The model card lists about twenty-three point nine-three billion total parameters, down from twenty-nine point six billion, and a sixteen point four-six gigabyte checkpoint in mixed-precision NVFP4.
+John: Checkpoint size leaves out the memory needed while answering. And untouched vision weights don't mean untouched vision answers.
+Mara: Both fair. I'd use Muse Glimmer to test multimodal inference on a small collection of images with known answers. Record peak memory and context length, then compare the answers with the original model.
+Liam: The restoration claim is unusual too. No backpropagation?
+Mara: The creator reports a single-pass restoration method taking eleven point five seconds on an RTX thirty-ninety Ti. On the reported Knowledge-4 suite, the restored version reaches ninety-two point two percent of the unpruned baseline. That's useful recovery, with quality still left behind.
+John: Then the interesting question is whether the smaller version fits the job you couldn't run before. Bring the awkward image, not just the flattering benchmark.
+
+Make a hosting migration plan before moving
+
+Liam: Next, Move My Stack to Cloudflare puts a useful question before deployment: which parts of this application should move at all? The new Claude Code skill inventories services, estimates costs and writes a migration plan before carrying out approved stages.
+John: A migration assistant that can recommend staying put has my attention. What does it inspect?
+Mara: Hosting, databases, storage, cache and scheduled jobs. Avila says the repository scanner doesn't open actual environment-secret files. A second Python script uses current usage and billing information to estimate Cloudflare costs and how long migration would take to pay back.
+John: That's where I'd challenge your experiment. A cheaper monthly bill can conceal several days of rewriting a database assumption.
+Mara: Then make that a required part of the plan. The skill explicitly asks for component tradeoffs and what should stay. I'd use Move My Stack to plan hosting migrations, then have the application owner check one database recommendation against the queries they actually run.
+Liam: So a small service team gets a structured first pass, with something reviewable before infrastructure changes.
+John: And compare its inventory with your own. The forgotten cron job tends to remember you shortly after migration.
+
+Follow an audio improvement into a hardware mismatch
+
+John: Over in Linux hardware, Asahi's latest progress report follows a promising audio improvement into a very particular failure. Higher sample rates worked on most supported machines, then speaker-safety software started crashing on the M1 MacBook Air and thirteen-inch M1 MacBook Pro.
+Liam: What made those two different?
+Mara: Their speaker amplifier variant. Asahi had expanded playback beyond the previous forty-eight-kilohertz setting, with speakers supporting up to ninety-six kilohertz and the headset jack up to one hundred ninety-two. The team reports reduced CPU use in most situations, alongside audio-quality and latency improvements.
+John: But the crashes appeared at ninety-six kilohertz. The investigation found a difference in how the amplifier driver configured transmit timing when the bit clock was inverted.
+Liam: Who gets a useful experiment from that?
+Mara: Driver developers and people building hardware test matrices. A feature can pass on one amplifier family and fail on another that looks nearly equivalent. Reproduce the exact sample rate and chip combination before generalizing the result.
+John: The report also covers initial M5 DeviceTrees submitted upstream. Enough to boot to penguins in a framebuffer. An encouraging milestone, with a very specific definition of working.
+
+Thanks to Intelligrit
+
+John: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. More practical experiments follow. Take a moment to explore intelligrit dot com.
+
+Put agent teams and human decisions in one workspace
+
+Liam: Back from the break, River Pilot and Chord offer two new places to organize agent work. River Pilot plans a project and starts agent teams. Chord brings people into a shared plan, with agents working in separate Git worktrees.
+Mara: River Pilot's product demonstration shows a lead coordinating separate threads, with review and shipping decisions surfaced for a person. Chord documents live plan editing, comments pinned to lines, and a separate branch and worktree for each agent lane.
+John: Separate worktrees prevent one kind of collision. They don't prevent two agents from making incompatible decisions about the same interface.
+Mara: That's why the shared plan interests me. Chord puts the diff, checks and pull request beside the plan. I'd give two agents adjacent parts of a small feature, then change one interface assumption in the plan and see whether both implementations follow.
+John: You're testing whether the plan stays alive. Good. A lovely document that stops influencing the work is office wallpaper.
+Liam: And who reconciles the result? The demonstration can show a passed review without establishing how often a person has to rescue the integration.
+Mara: Record those interventions. Chord also documents importing existing Claude Code and Codex sessions, and running lane-specific app copies on different ports. A team could compare two implementations side by side while keeping the original requirement visible.
+John: That's a useful trial for a team already juggling agents. Finish one integrated feature before adding a larger staff.
+
+Find parallel work inside JSON parsing
+
+Mara: Turning to GPU programming, JSON Huang starts with a comma. Is it separating values, or sitting inside a quoted string? That looks like a sequential question, because the answer depends on earlier characters.
+Liam: How does a GPU thread looking at one byte learn the earlier context?
+Mara: The article develops parallel operations, including prefix scans, to propagate that information. It outlines a parser that turns bytes into a flat token array, finds nesting relationships and checks the JSON grammar. The first installment focuses on identifying strings.
+John: Before we recruit a graphics card to read a configuration file, where are the performance results?
+Mara: Comparisons with simdjson are planned. The author presents this installment as an algorithm explanation, using pleasant, a Rust library intended to make GPU programming feel closer to iterators.
+Liam: Then the immediate audience is someone learning parallel algorithms, or investigating a large parsing workload. Follow how one state-dependent operation becomes a scan, and check escaped strings against a trusted parser.
+John: That lesson travels further than JSON. And when the benchmarks arrive, include getting the bytes onto the GPU. The comma doesn't teleport.
+
+Put engine data and a map on a round display
+
+John: And finally, Round Gauge puts engine data and an offline OpenStreetMap map on a round ESP32 display. A small embedded project with a strong opinion about rectangles: unnecessary.
+Mara: It targets the Waveshare ESP32-S3 Touch AMOLED one point seven-five board, with a four-hundred-sixty-six by four-hundred-sixty-six-pixel screen. Engine data comes through a Bluetooth Low Energy OBD adapter. An Android companion sends position information.
+Liam: What could an embedded developer learn from it?
+Mara: They could use Round Gauge to inspect circular interfaces: how live device data, several display faces and an offline map fit that shape. Begin on a bench, inspect the screen layout, then check whether the documented data path works with the intended adapter.
+John: One detail worth keeping clear: the attractive image is a three-dimensional render with screen output drawn by the gauge's code. The mount isn't part of the project.
+Liam: So there's an inspectable electronics-and-interface project here, with the physical installation still a separate job.
+John: Quite enough for one little circle. Let it earn its place beside the air vent.
+
+Liam: Explore Muse Glimmer to test multimodal inference, Move My Stack to plan hosting migrations, and Round Gauge to inspect circular interfaces. The sources are at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. A small screen can still contain a fairly ambitious project.

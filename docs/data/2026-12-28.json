@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-28",
+  "title": "TNP - 2026-12-28",
+  "intro": "Mara: I'm Mara, with our host Liam and John. This is Trending Not Peak for Monday, December 28. Today, smaller models and more inspectable agent work. AI assisted the writing, and our voices are synthetic. Explore the stories at trending not peak dot com.",
+  "outro": "Liam: Explore Muse Glimmer to test multimodal inference, Move My Stack to plan hosting migrations, and Round Gauge to inspect circular interfaces. The sources are at trending not peak dot com. I'm Liam, with Mara and John. Thanks for listening to Trending Not Peak. A small screen can still contain a fairly ambitious project.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-28-panel-v2.mp3",
+    "duration_seconds": 532.212336,
+    "bytes": 8517200,
+    "embedded_chapters": 9,
+    "sha256": "993c4657efb3c001e02a8513142a14d14d8dd58e949fa4e392270bc140f74ae2"
+  },
+  "stories": [
+    {
+      "title": "Fit a pruned multimodal model on one GPU",
+      "script": "Mara: First up, Muse Glimmer has a smaller experimental derivative aimed at one twenty-four-gigabyte GPU. Its creator pruned the language network while leaving the original vision encoder untouched. That gives local-model builders something concrete to test beyond another promise of smaller models.\nLiam: What actually got smaller?\nMara: The feed-forward width across all fifty-two language decoder layers. The model card lists about twenty-three point nine-three billion total parameters, down from twenty-nine point six billion, and a sixteen point four-six gigabyte checkpoint in mixed-precision NVFP4.\nJohn: Checkpoint size leaves out the memory needed while answering. And untouched vision weights don't mean untouched vision answers.\nMara: Both fair. I'd use Muse Glimmer to test multimodal inference on a small collection of images with known answers. Record peak memory and context length, then compare the answers with the original model.\nLiam: The restoration claim is unusual too. No backpropagation?\nMara: The creator reports a single-pass restoration method taking eleven point five seconds on an RTX thirty-ninety Ti. On the reported Knowledge-4 suite, the restored version reaches ninety-two point two percent of the unpruned baseline. That's useful recovery, with quality still left behind.\nJohn: Then the interesting question is whether the smaller version fits the job you couldn't run before. Bring the awkward image, not just the flattering benchmark.",
+      "why_now": "The creator announced the pruned Muse Glimmer 1.5 variants December 26, 2026 at 09:59:15-05:00. At 2026-12-28T08:00:05.652079+00:00, the post had 88 likes, 3 replies and 7232 views. The model card was retrieved at 2026-12-28T08:03:31.592665+00:00. This is a single observation of interest, not measured acceleration.",
+      "why_early": "The newly announced derivative provides a concrete single-24-GB-GPU experiment with structured pruning and backpropagation-free restoration. The creator's selected benchmarks do not establish nearly complete preservation of arbitrary capabilities. The model card reports 92.2% of the unpruned Knowledge-4 baseline after restoration; keeping the vision encoder intact does not establish unchanged multimodal performance.",
+      "watch_next": "Independent single-GPU trials reporting complete memory use, context length, inference speed and image-question accuracy against the unpruned model.",
+      "id": "story-70b015365ab5",
+      "number": 1,
+      "category": "Local AI experiments",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://huggingface.co/mkurman/muse-glimmer-1.5-pruned-14336",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/mkurman88/status/2136839263991799973",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-26T09:59:15-05:00",
+          "observed_at": "2026-12-28T08:00:05.652079+00:00",
+          "url": "https://huggingface.co/mkurman/muse-glimmer-1.5-pruned-14336",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 88,
+            "comments": 3,
+            "views": 7232,
+            "url": "https://x.com/mkurman88/status/2136839263991799973"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-28T08:00:05.652079+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Make a hosting migration plan before moving",
+      "script": "Liam: Next, Move My Stack to Cloudflare puts a useful question before deployment: which parts of this application should move at all? The new Claude Code skill inventories services, estimates costs and writes a migration plan before carrying out approved stages.\nJohn: A migration assistant that can recommend staying put has my attention. What does it inspect?\nMara: Hosting, databases, storage, cache and scheduled jobs. Avila says the repository scanner doesn't open actual environment-secret files. A second Python script uses current usage and billing information to estimate Cloudflare costs and how long migration would take to pay back.\nJohn: That's where I'd challenge your experiment. A cheaper monthly bill can conceal several days of rewriting a database assumption.\nMara: Then make that a required part of the plan. The skill explicitly asks for component tradeoffs and what should stay. I'd use Move My Stack to plan hosting migrations, then have the application owner check one database recommendation against the queries they actually run.\nLiam: So a small service team gets a structured first pass, with something reviewable before infrastructure changes.\nJohn: And compare its inventory with your own. The forgotten cron job tends to remember you shortly after migration.",
+      "why_now": "Daniel Avila announced the migration skill December 27, 2026 at 14:53:12-05:00. At 2026-12-28T08:00:05.652079+00:00, the post had 112 likes, 9 replies and 7313 views. The primary listing identifies version 1.0, seven files and 72.1 KB. These are launch and interest observations, not adoption measurements.",
+      "why_early": "The new skill is a specific migration-planning workflow, distinct from prior coverage of AI Templates' contribution checks. Its documented phases separate analysis from approved migration waves. Savings, scanner completeness and successful rollback remain unverified for independent projects; the security scan listing is not evidence of comprehensive safety.",
+      "watch_next": "A reproducible plan checked against a real service inventory and bill, followed by one reversible migration with measured operating costs.",
+      "id": "story-e13b3237544a",
+      "number": 2,
+      "category": "AI developer workflows",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.aitmpl.com/component/skills/development/move-my-stack-to-cloudflare",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/dani_avila7/status/2137275624951595444",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-27T14:53:12-05:00",
+          "observed_at": "2026-12-28T08:00:05.652079+00:00",
+          "url": "https://www.aitmpl.com/component/skills/development/move-my-stack-to-cloudflare",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 112,
+            "comments": 9,
+            "views": 7313,
+            "url": "https://x.com/dani_avila7/status/2137275624951595444"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-28T08:00:05.652079+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Follow an audio improvement into a hardware mismatch",
+      "script": "John: Over in Linux hardware, Asahi's latest progress report follows a promising audio improvement into a very particular failure. Higher sample rates worked on most supported machines, then speaker-safety software started crashing on the M1 MacBook Air and thirteen-inch M1 MacBook Pro.\nLiam: What made those two different?\nMara: Their speaker amplifier variant. Asahi had expanded playback beyond the previous forty-eight-kilohertz setting, with speakers supporting up to ninety-six kilohertz and the headset jack up to one hundred ninety-two. The team reports reduced CPU use in most situations, alongside audio-quality and latency improvements.\nJohn: But the crashes appeared at ninety-six kilohertz. The investigation found a difference in how the amplifier driver configured transmit timing when the bit clock was inverted.\nLiam: Who gets a useful experiment from that?\nMara: Driver developers and people building hardware test matrices. A feature can pass on one amplifier family and fail on another that looks nearly equivalent. Reproduce the exact sample rate and chip combination before generalizing the result.\nJohn: The report also covers initial M5 DeviceTrees submitted upstream. Enough to boot to penguins in a framebuffer. An encouraging milestone, with a very specific definition of working.",
+      "why_now": "Asahi Linux's Linux 7.4 progress report was submitted to Lobsters December 27, 2026 at 03:33:17.051-06:00. It had 86 points and 1 comment at 2026-12-28T08:00:05.652079+00:00. The primary report was retrieved at 2026-12-28T08:03:24.506286+00:00. This is one discussion observation.",
+      "why_early": "The fresh engineering report documents expanded audio sample-rate support and a concrete model-specific failure investigation. M5 DeviceTrees and M3 CPU operating-point information are submitted upstream work, not evidence of complete support. The excerpt ends during the audio diagnosis and does not establish the final fix or its distribution status.",
+      "watch_next": "Documented resolution and rollout of the TAS2770 audio issue, plus upstream acceptance and practical coverage of the submitted device support.",
+      "id": "story-ddd8d55f2adc",
+      "number": 3,
+      "category": "Linux hardware engineering",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://asahilinux.org/2026/12/progress-report-7-4",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-27T03:33:17.051-06:00",
+          "observed_at": "2026-12-28T08:00:05.652079+00:00",
+          "url": "https://asahilinux.org/2026/12/progress-report-7-4",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 86,
+            "comments": 1,
+            "url": "https://lobste.rs/s/ms8hdi/asahi_linux_progress_report_linux_7_4"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-28T08:00:05.652079+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Put agent teams and human decisions in one workspace",
+      "script": "Liam: Back from the break, River Pilot and Chord offer two new places to organize agent work. River Pilot plans a project and starts agent teams. Chord brings people into a shared plan, with agents working in separate Git worktrees.\nMara: River Pilot's product demonstration shows a lead coordinating separate threads, with review and shipping decisions surfaced for a person. Chord documents live plan editing, comments pinned to lines, and a separate branch and worktree for each agent lane.\nJohn: Separate worktrees prevent one kind of collision. They don't prevent two agents from making incompatible decisions about the same interface.\nMara: That's why the shared plan interests me. Chord puts the diff, checks and pull request beside the plan. I'd give two agents adjacent parts of a small feature, then change one interface assumption in the plan and see whether both implementations follow.\nJohn: You're testing whether the plan stays alive. Good. A lovely document that stops influencing the work is office wallpaper.\nLiam: And who reconciles the result? The demonstration can show a passed review without establishing how often a person has to rescue the integration.\nMara: Record those interventions. Chord also documents importing existing Claude Code and Codex sessions, and running lane-specific app copies on different ports. A team could compare two implementations side by side while keeping the original requirement visible.\nJohn: That's a useful trial for a team already juggling agents. Finish one integrated feature before adding a larger staff.",
+      "why_now": "River Pilot's December 27 announcement at 18:36:40-05:00 had 118 likes, 12 replies and 11971 views at 2026-12-28T08:00:05.652079+00:00. A separate December 28 post at 00:34:30-05:00 had 96 likes, 8 replies and 5749 views at that same observation. These are separate posts, not a growth comparison. Chord's Show HN introduction appeared December 28 at 03:23:34+00:00 and had 13 points and 2 comments at the observation.",
+      "why_early": "Two fresh introductions make coordinated planning, separate worktrees and contextual review concrete product workflows. Their product pages demonstrate intended interactions; they do not independently establish reduced supervision, reliable integration or net productivity gains. Related orchestration announcements are combined into one story.",
+      "watch_next": "An independent two-agent task showing plan revisions, cross-branch integration, human interventions and total effort through an accepted change.",
+      "id": "story-ff97d502c032",
+      "number": 4,
+      "category": "Agent development tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://river.ai/pilot",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/ibab/status/2137331864524480615",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/ibab/status/2137421915983925665",
+          "kind": "source"
+        },
+        {
+          "url": "https://chord.xerus.ai",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51081274",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-27T18:36:40-05:00",
+          "observed_at": "2026-12-28T08:00:05.652079+00:00",
+          "url": "https://river.ai/pilot",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 118,
+            "comments": 12,
+            "views": 11971,
+            "url": "https://x.com/ibab/status/2137331864524480615"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-28T08:00:05.652079+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        },
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-28T03:23:34+00:00",
+          "observed_at": "2026-12-28T08:00:05.652079+00:00",
+          "url": "https://chord.xerus.ai",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 13,
+            "comments": 2,
+            "url": "https://news.ycombinator.com/item?id=51081274"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-28T08:00:05.652079+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Find parallel work inside JSON parsing",
+      "script": "Mara: Turning to GPU programming, JSON Huang starts with a comma. Is it separating values, or sitting inside a quoted string? That looks like a sequential question, because the answer depends on earlier characters.\nLiam: How does a GPU thread looking at one byte learn the earlier context?\nMara: The article develops parallel operations, including prefix scans, to propagate that information. It outlines a parser that turns bytes into a flat token array, finds nesting relationships and checks the JSON grammar. The first installment focuses on identifying strings.\nJohn: Before we recruit a graphics card to read a configuration file, where are the performance results?\nMara: Comparisons with simdjson are planned. The author presents this installment as an algorithm explanation, using pleasant, a Rust library intended to make GPU programming feel closer to iterators.\nLiam: Then the immediate audience is someone learning parallel algorithms, or investigating a large parsing workload. Follow how one state-dependent operation becomes a scan, and check escaped strings against a trusted parser.\nJohn: That lesson travels further than JSON. And when the benchmarks arrive, include getting the bytes onto the GPU. The comma doesn't teleport.",
+      "why_now": "The author published the first JSON Huang article December 27, 2026. Its Lobsters submission at 10:49:14.828-06:00 had 20 points and 1 comment at 2026-12-28T08:00:05.652079+00:00. This is one observation of discussion interest.",
+      "why_early": "The new article explains the algorithm and begins with parallel string detection using the author's pleasant Rust library. Comparative throughput, energy measurements and the planned optimization series remain forthcoming. The claim of promising local performance is not a published benchmark against simdjson.",
+      "watch_next": "Published correctness tests and simdjson comparisons that include data-transfer costs, input sizes and energy measurement methods.",
+      "id": "story-298908dbae00",
+      "number": 5,
+      "category": "GPU programming",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://chunkofcoal.com/posts/gpu-json",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-27T10:49:14.828-06:00",
+          "observed_at": "2026-12-28T08:00:05.652079+00:00",
+          "url": "https://chunkofcoal.com/posts/gpu-json",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 20,
+            "comments": 1,
+            "url": "https://lobste.rs/s/jrqr4r/json_huang_algorithm_for_parsing_json_on"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-28T08:00:05.652079+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Put engine data and a map on a round display",
+      "script": "John: And finally, Round Gauge puts engine data and an offline OpenStreetMap map on a round ESP32 display. A small embedded project with a strong opinion about rectangles: unnecessary.\nMara: It targets the Waveshare ESP32-S3 Touch AMOLED one point seven-five board, with a four-hundred-sixty-six by four-hundred-sixty-six-pixel screen. Engine data comes through a Bluetooth Low Energy OBD adapter. An Android companion sends position information.\nLiam: What could an embedded developer learn from it?\nMara: They could use Round Gauge to inspect circular interfaces: how live device data, several display faces and an offline map fit that shape. Begin on a bench, inspect the screen layout, then check whether the documented data path works with the intended adapter.\nJohn: One detail worth keeping clear: the attractive image is a three-dimensional render with screen output drawn by the gauge's code. The mount isn't part of the project.\nLiam: So there's an inspectable electronics-and-interface project here, with the physical installation still a separate job.\nJohn: Quite enough for one little circle. Let it earn its place beside the air vent.",
+      "why_now": "Round Gauge's Show HN introduction appeared December 27, 2026 at 02:35:48+00:00. It had 69 points and 30 comments at 2026-12-28T08:00:05.652079+00:00. The repository retrieved at 2026-12-28T08:03:28.517104+00:00 displayed 99 stars, 5 forks and 12 commits. These are interest observations, not evidence of installed devices.",
+      "why_early": "The fresh introduction documents a specific ESP32-S3 board, Bluetooth LE OBD input and an offline map. The repository description says sixteen faces while the README says seventeen, so narration avoids a precise face count. The shown image is explicitly a 3D render using the gauge's own screen output, and its mount is outside the project. Independent installed-car reliability is not established.",
+      "watch_next": "Working-board demonstrations checking OBD compatibility, Android position updates, map behavior and display readability in changing light.",
+      "id": "story-85eaf402bc61",
+      "number": 6,
+      "category": "Offbeat embedded projects",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://github.com/zhengnanli/round-gauge",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51069573",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-27T02:35:48+00:00",
+          "observed_at": "2026-12-28T08:00:05.652079+00:00",
+          "url": "https://github.com/zhengnanli/round-gauge",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 69,
+            "comments": 30,
+            "url": "https://news.ycombinator.com/item?id=51069573"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-28T08:00:05.652079+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 3,
+    "title": "Thanks to Intelligrit",
+    "script": "John: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. More practical experiments follow. Take a moment to explore intelligrit dot com."
+  }
+}

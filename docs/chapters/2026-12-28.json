@@ -1,0 +1,41 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 18.689,
+      "title": "Fit a pruned multimodal model on one GPU"
+    },
+    {
+      "startTime": 104.188,
+      "title": "Make a hosting migration plan before moving"
+    },
+    {
+      "startTime": 179.721,
+      "title": "Follow an audio improvement into a hardware mismatch"
+    },
+    {
+      "startTime": 261.339,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 273.346,
+      "title": "Put agent teams and human decisions in one workspace"
+    },
+    {
+      "startTime": 364.354,
+      "title": "Find parallel work inside JSON parsing"
+    },
+    {
+      "startTime": 437.217,
+      "title": "Put engine data and a map on a round display"
+    },
+    {
+      "startTime": 510.74,
+      "title": "Closing"
+    }
+  ]
+}
