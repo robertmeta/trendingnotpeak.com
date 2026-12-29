@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 18.831,
+      "title": "Check the answer and the passage behind it"
+    },
+    {
+      "startTime": 96.234,
+      "title": "Move the compiler itself onto a GPU"
+    },
+    {
+      "startTime": 172.793,
+      "title": "Separate a recording into inspectable parts"
+    },
+    {
+      "startTime": 239.047,
+      "title": "Keep the scanned page beside the cleaned text"
+    },
+    {
+      "startTime": 317.796,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 328.658,
+      "title": "Prepare for a faster OpenSSH release rhythm"
+    },
+    {
+      "startTime": 410.778,
+      "title": "Let a customer verify what the assistant recognized"
+    },
+    {
+      "startTime": 490.079,
+      "title": "Make a cross-build's compatibility target explicit"
+    },
+    {
+      "startTime": 566.587,
+      "title": "Give a barcode some artistic ambitions"
+    },
+    {
+      "startTime": 637.827,
+      "title": "Closing"
+    }
+  ]
+}

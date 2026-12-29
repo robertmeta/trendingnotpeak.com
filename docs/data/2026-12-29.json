@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-29",
+  "title": "TNP - 2026-12-29",
+  "intro": "Mara: I'm Mara, with our host Liam and John. This is Trending Not Peak for Tuesday, December 29. Today, better ways to check what machines produce. AI helped write this episode, and our voices are synthetic. Explore the stories at trending not peak dot com.",
+  "outro": "John: Explore ExtractBench to rescore saved extraction outputs, Argfolio to digitize printed pages, and cargo-portable to cross-compile Rust binaries. Sources and more discoveries are at trending not peak dot com. I'm John, with Liam and Mara. Thanks for listening to Trending Not Peak. Leave a little room for a barcode with artistic ambitions.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-29-panel-v2.mp3",
+    "duration_seconds": 664.476281,
+    "bytes": 10633499,
+    "embedded_chapters": 11,
+    "sha256": "16ab3c24611231be1031424ee6436ab423a04c7cbbf3e3ff3ae881474faffed3"
+  },
+  "stories": [
+    {
+      "title": "Check the answer and the passage behind it",
+      "script": "Liam: First up, ExtractBench has changed what counts as a correct answer. Version one point two accepts multiple valid answers where a document is ambiguous, and every document now has annotations identifying where extracted information came from.\nMara: That gives document-tool builders two questions to ask separately. Did the system return the right value? And did it find the passage supporting that value? The open benchmark includes scans and handwriting, with systems filling the same JSON Schema.\nJohn: Accepting more answers can make a leaderboard look healthier without making the extractor any better.\nMara: Yes, and that's exactly why I'd rescore the old outputs first. LlamaIndex says you can do that without paying for another inference run. Hold the extractor fixed and inspect which judgments changed.\nLiam: Would you combine the new score with results from the previous version?\nMara: I'd label the evaluation version and keep the comparisons separate. The update also fixes known annotation errors. A changed score might reflect a repaired answer key. Use ExtractBench to rescore saved extraction outputs, then examine the cases that moved.\nJohn: That's a useful afternoon for a team choosing an extractor. Especially if it reveals that the machine's supposedly wrong answer was one a reasonable person would have given.",
+      "why_now": "LlamaIndex announced ExtractBench v1.2 on December 28, 2026 at 12:00:10-05:00. At 2026-12-29T08:00:06.141823+00:00, the post had 35 likes, 4 replies and 3552 views. The update adds alternative valid answers for ambiguous documents, fixes known annotation errors and supplies grounding annotations for every document. Saved outputs can be rescored without another inference run.",
+      "why_early": "This is a concrete evaluation update to an open document-extraction benchmark, rather than a new extraction model. The same documents and schemas allow existing outputs to be reassessed. Corrected annotations do not establish complete annotation accuracy or performance on an organization's own documents.",
+      "watch_next": "Before-and-after rescoring that separates annotation corrections from alternative-answer acceptance and reports value accuracy alongside source grounding.",
+      "id": "story-b2e896f646e0",
+      "number": 1,
+      "category": "AI evaluation tools",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://extractbench.ai",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/llama_index/status/2137594469981540789",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-28T12:00:10-05:00",
+          "observed_at": "2026-12-29T08:00:06.141823+00:00",
+          "url": "https://extractbench.ai",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 35,
+            "comments": 4,
+            "views": 3552,
+            "url": "https://x.com/llama_index/status/2137594469981540789"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-29T08:00:06.141823+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Move the compiler itself onto a GPU",
+      "script": "Mara: At the compiler bench, gpucc runs the compiler on the GPU. Its experimental CUDA implementation takes C source through preprocessing, parsing, optimization and code generation, producing x-eighty-six sixty-four object files.\nJohn: So the GPU compiles a program for the CPU. We've given the graphics card a supervisory position.\nLiam: What work does the host processor still do?\nMara: According to the project, it copies deduplicated source bytes into GPU memory, launches the compiler kernels and writes the resulting objects to disk. C parsing and code generation happen on the GPU. That distinction matters if you're studying where compilation can become parallel.\nJohn: My first question would be whether the resulting program behaves correctly. A rapid object file can still be a rapid misunderstanding.\nMara: I'd begin with small C programs whose outputs are already known, compare them with a trusted compiler, then increase the language features. Compiler researchers get an implementation to inspect; build-tool developers get a concrete architecture to investigate.\nLiam: And measure the whole build when testing performance. This is an experimental C ninety-nine and GNU-C compiler. Establish that it handles your program before asking how much time it saves.",
+      "why_now": "gpucc's Show HN introduction appeared December 27, 2026 at 22:56:12+00:00. It had 23 points and 6 comments at 2026-12-29T08:00:06.141823+00:00. The repository retrieved December 29 displayed 139 stars, 10 forks and 1 commit. These are discovery observations, not evidence of production use.",
+      "why_early": "The newly introduced experimental CUDA implementation documents an entire C99/GNU-C compilation pipeline running on an NVIDIA GPU and emitting x86-64 ELF64 objects. The excerpt begins a benchmark table but does not supply complete results, so no speedup is asserted. Independent language coverage, correctness and operating requirements remain unresolved.",
+      "watch_next": "Reproducible builds comparing executable behavior, supported language features and total compilation time, including source transfer and process startup.",
+      "id": "story-b038c68c2782",
+      "number": 2,
+      "category": "Experimental compilers",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/kklemon/gpucc",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51079151",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-27T22:56:12+00:00",
+          "observed_at": "2026-12-29T08:00:06.141823+00:00",
+          "url": "https://github.com/kklemon/gpucc",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 23,
+            "comments": 6,
+            "url": "https://news.ycombinator.com/item?id=51079151"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-29T08:00:06.141823+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Separate a recording into inspectable parts",
+      "script": "Liam: Turning to audio, Stem Fission separates a song into vocals, bass, drums and other instruments. The newly introduced model comes from a public repository under Facebook Research.\nMara: For someone working with their own recordings, that offers a way to inspect parts of a mixed track individually. An audio-tool developer could evaluate how well the separation preserves a quiet instrument when louder sounds overlap it.\nJohn: The word separates deserves a listening test. A vocal track containing ghostly cymbals is still a fairly crowded vocal track.\nMara: I'd use a recording with original individual tracks available. Mix them, run the model, then compare the recovered parts with those originals. Listen for sound leaking between parts and details disappearing from the intended instrument.\nLiam: The project describes its quality as state of the art. We don't have a complete comparison here to turn that into a ranking. The practical opening is the model itself and a test you can judge against known material.\nJohn: And listen to the parts together again. An isolated track may sound odd while still contributing something useful to the reconstructed mix.",
+      "why_now": "Stem Fission's Show HN introduction appeared December 28, 2026 at 21:28:47+00:00. It had 106 points and 31 comments at 2026-12-29T08:00:06.141823+00:00. The primary repository displayed 221 stars, 14 forks and 3 commits when retrieved December 29.",
+      "why_early": "The fresh introduction provides a repository for music source separation into vocals, bass, drums and other instruments. State-of-the-art quality is a project claim; the available excerpt does not provide complete listening-test methods, numerical comparisons, runtime requirements or independent artifact evaluations.",
+      "watch_next": "Independent tests on recordings with separately available original tracks, documenting leakage, missing sound and complete processing requirements.",
+      "id": "story-6e755fa45f57",
+      "number": 3,
+      "category": "Open audio models",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/facebookresearch/stem-fission",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51094636",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-28T21:28:47+00:00",
+          "observed_at": "2026-12-29T08:00:06.141823+00:00",
+          "url": "https://github.com/facebookresearch/stem-fission",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 106,
+            "comments": 31,
+            "url": "https://news.ycombinator.com/item?id=51094636"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-29T08:00:06.141823+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Keep the scanned page beside the cleaned text",
+      "script": "Mara: Back to documents, Argfolio follows pages as someone turns them under a camera. PageFlow selects a steady frame, PP-OCR version five reads it, and a local MiniCPM three four-B model helps assemble paragraphs and suggest character corrections.\nJohn: Assemble paragraphs, certainly. Correct characters is where I'd want the original page within reach. Sometimes an unusual word is perfectly innocent.\nMara: The original image stays available. Argfolio applies rule-based checks before accepting proposed edits, and exports both a searchable PDF preserving scanned pages and text-oriented outputs. That gives someone a path from finding a phrase to checking its exact wording.\nLiam: Who can realistically explore it now?\nMara: A document-tool or embedded developer comfortable with its CIX-board setup. The repository includes the processing pipeline, a web workbench and client source. It isn't a finished installation package for every device.\nJohn: Then keep the first stack of paper small. Include a paragraph that crosses printed lines and a word the model might be tempted to improve.\nLiam: Use Argfolio to digitize printed pages, then compare a copied paragraph with the image. For an archive or study workflow, the useful result is searchable text whose wording you can still check.",
+      "why_now": "OpenBMB highlighted Argfolio on December 28, 2026 at 09:01:04-05:00. At 2026-12-29T08:00:06.141823+00:00, the post had 20 likes, 0 replies and 1084 views. The primary repository retrieved December 29 displayed 0 stars, 1 fork and 2 commits, and documented CIX-board scanning, OCR, exports and client source code.",
+      "why_early": "The fresh project spotlight describes a concrete capture-to-search workflow combining PageFlow, PP-OCRv5 and local MiniCPM3-4B text cleanup. Source and deployment materials are available, while model weights and delivery installers remain local to the project. The iOS client still requires Mac/Xcode real-device acceptance; independent OCR fidelity and full-device reproducibility are unestablished.",
+      "watch_next": "A reproducible CIX-board trial measuring missed page turns, OCR corrections and export fidelity against original page images.",
+      "id": "story-66baec20bb15",
+      "number": 4,
+      "category": "Local document AI",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/argvid-ai/argfolio",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/openbmb/status/2137549395059147006",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-28T09:01:04-05:00",
+          "observed_at": "2026-12-29T08:00:06.141823+00:00",
+          "url": "https://github.com/argvid-ai/argfolio",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 20,
+            "comments": 0,
+            "views": 1084,
+            "url": "https://x.com/openbmb/status/2137549395059147006"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-29T08:00:06.141823+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Prepare for a faster OpenSSH release rhythm",
+      "script": "John: Back from the break, OpenSSH ten point seven brings a maintenance change worth watching. The team says it will make more frequent releases for now, getting fixes into users' hands sooner.\nLiam: What's driving that decision?\nJohn: More security reports, many involving AI. The maintainers say many reports lack security impact under a realistic threat model, while some genuine bugs are being independently rediscovered. They welcome human analysis, test cases and proposed fixes alongside automated findings.\nMara: For a platform team, that suggests a useful engineering project: make the update check repeatable. Exercise an ordinary login and file-transfer workflow in a disposable environment, so evaluating another release doesn't become a fresh manual expedition.\nLiam: There's a version-label wrinkle too.\nJohn: Portable ten point seven accidentally identifies itself as p-two instead of p-one. The team released identical tarballs under both names, and both Git tags point to the same commit. Release engineers can avoid spending the morning searching for the mysterious second patch.\nMara: The notes also preview future deprecations. That makes this a good moment to identify which SSH behaviors your tools depend on and give those dependencies a small compatibility test.",
+      "why_now": "OpenSSH 10.7 was released December 28, 2026. Its Lobsters submission at 09:28:12.967-06:00 had 29 points and 5 comments at 2026-12-29T08:00:06.141823+00:00. Release notes announce more frequent releases for now and explain that portable 10.7p1 and 10.7p2 tarballs are identical, with both Git tags pointing to the same commit.",
+      "why_early": "The meaningful emerging change is the maintainers' response to increasing security-report volume: shipping fixes more frequently instead of waiting for the next planned release. This is an announced maintenance policy, not evidence of its long-term operational effects. Compression and key-agreement changes discussed in the notes concern future releases.",
+      "watch_next": "The next releases and downstream packaging cadence, alongside compatibility testing for the announced future deprecations.",
+      "id": "story-61a019d1886f",
+      "number": 5,
+      "category": "Developer infrastructure",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.openssh.org/releasenotes.html",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/igzc2t/openssh_10_7",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-28T09:28:12.967-06:00",
+          "observed_at": "2026-12-29T08:00:06.141823+00:00",
+          "url": "https://www.openssh.org/releasenotes.html",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 29,
+            "comments": 5,
+            "url": "https://lobste.rs/s/igzc2t/openssh_10_7"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-29T08:00:06.141823+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Let a customer verify what the assistant recognized",
+      "script": "Liam: At the shop counter, DeskGreeter offers a concrete multimodal experiment. A customer holds up a smart sensor, and the palm-sized receptionist tries to identify it, displays the matching product photo and reads the owner's price.\nMara: OpenBMB's spotlight describes a smart-home showroom test with seven hundred thirty-seven catalog products. A local detector wakes the device. A cached greeting plays, then MiniCPM-o five point five handles the live conversation through ModelBest's API.\nJohn: Seven hundred products can include several nearly identical little white boxes. I'd worry about a confident price for the wrong sensor.\nMara: That's why the displayed product photo interests me. It gives the customer something to check. The example also describes asking for a closer look when the object is too far away. I'd test similar-looking products and count how often clarification leads to the right match.\nJohn: Only if people actually look at the picture. A confirmation that everyone skips is decoration.\nLiam: Then the experiment needs people as well as sensors. Can a customer recognize and correct a wrong match before relying on the answer?\nMara: Exactly. Retail-interface developers get a useful prototype pattern: show the identified object beside the spoken answer. The showroom example gives them a starting workflow to investigate.",
+      "why_now": "OpenBMB published its DeskGreeter spotlight December 28, 2026 at 11:22:39-05:00. At 2026-12-29T08:00:06.141823+00:00, it had 30 likes, 6 replies and 1629 views. The repository dates MiniCPM-o 5.5 API availability to December 23; the new spotlight describes a developer prototype tested with a 737-product showroom catalog.",
+      "why_early": "The new application example combines local detection, a cached greeting, API-based live conversation and a visible product match. The showroom account is a first-party spotlight, not an independent accuracy study. The palm-sized device does not run the complete conversational model locally, and no representative error or latency measurements are supplied.",
+      "watch_next": "Trials with visually similar products measuring identification errors, successful clarification, latency and whether customers notice incorrect matches.",
+      "id": "story-eab0d633f54a",
+      "number": 6,
+      "category": "Multimodal AI prototypes",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/openbmb/status/2137585029064868174",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-28T11:22:39-05:00",
+          "observed_at": "2026-12-29T08:00:06.141823+00:00",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 30,
+            "comments": 6,
+            "views": 1629,
+            "url": "https://x.com/openbmb/status/2137585029064868174"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-29T08:00:06.141823+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Make a cross-build's compatibility target explicit",
+      "script": "John: Moving to shipping binaries, cargo-portable brings cross-compilation and compatibility auditing into one documented workflow. Its opening tutorial builds for Linux ARM sixty-four with a glibc two point seventeen baseline.\nLiam: Why should someone care about the baseline as much as the processor?\nMara: Because choosing the right architecture doesn't establish that the binary can run with the libraries on an older system. The tutorial checks host readiness, pins the target and audits the output. A release engineer can use cargo-portable to cross-compile Rust binaries with a specific compatibility goal.\nJohn: And then run one. The audit can't hold every opinion the destination machine has about your application.\nMara: Agreed. I'd take a small existing command-line tool, build for one actual destination and compare its behavior there. The documentation also covers execution through emulators, but an available target machine gives the experiment a direct answer.\nLiam: The prerequisites depend on the project. Most pure Rust targets need rustup, while C and C-plus-plus dependencies and platform SDKs introduce more setup.\nJohn: Still, cargo-portable makes the release question nicely specific: which machine should this run on, and what have we checked about it?",
+      "why_now": "cargo-portable was submitted to Lobsters December 27, 2026 at 21:42:03.404-06:00. It had 11 points and 0 comments at 2026-12-29T08:00:06.141823+00:00. The primary documentation supplies a first cross-build tutorial, target pinning and portability auditing. This is a fresh discovery, not an established release date.",
+      "why_early": "The documented workflow combines cross-compilation, explicit platform baselines and binary audits without requiring Docker, gcc or preinstalled cross-compiler sysroots for the advertised path. Most pure Rust targets need rustup; C/C++ and SDK-backed targets have additional prerequisites. An audit does not replace execution on the intended environment.",
+      "watch_next": "Independent cross-build reports checking pinned platform baselines, native dependencies and actual execution on older target systems.",
+      "id": "story-460041bdf146",
+      "number": 7,
+      "category": "Rust developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://cargo-portable.netlify.app",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/pcfvnq/cargo_portable_cross_compile_portable",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-27T21:42:03.404-06:00",
+          "observed_at": "2026-12-29T08:00:06.141823+00:00",
+          "url": "https://cargo-portable.netlify.app",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 11,
+            "comments": 0,
+            "url": "https://lobste.rs/s/pcfvnq/cargo_portable_cross_compile_portable"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-29T08:00:06.141823+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give a barcode some artistic ambitions",
+      "script": "John: And finally, Lyra Rebane's new forty-C-three talk asks how peculiar a QR code can become while still scanning. The title is You're Telling Me a QR Coded This? A barcode has finally acquired a comedy booking.\nMara: The thirty-nine-minute recording uses visuals to explain construction, error correction and scanning quirks. It's about the barcode format itself. The description explicitly excludes generative-AI QR codes.\nLiam: Where does that leave someone who wants to build something after watching?\nMara: A designer or computing teacher could make a small piece of barcode art and test which changes preserve readability. Keep the destination fixed, change the appearance and compare scanners. That connects an abstract error-correction idea to an observable result.\nJohn: Include a printed copy. Something that scans beautifully from your enormous monitor may become a small collection of regrets on a flyer.\nLiam: The recording has English subtitles and downloadable formats. Follow one example, then see whether your own scanner agrees with your artistic judgment.\nJohn: A rather severe art critic. It either opens the link or stares back.",
+      "why_now": "Lyra Rebane's 39-minute 40C3 talk is dated December 27, 2026. Its Lobsters submission appeared December 28 at 07:42:12.820-06:00 and had 43 points and 6 comments at 2026-12-29T08:00:06.141823+00:00. The primary recording page displayed 9.3k views when retrieved December 29.",
+      "why_early": "The fresh conference recording offers a visual explanation of QR construction, error correction and scanner behavior through unusual barcode art. It explicitly excludes generative-AI QR codes. The description establishes the educational scope, not universal scan reliability for a particular design or a newly invented barcode format.",
+      "watch_next": "Small barcode-art experiments tested across scanners, print sizes and viewing conditions, with failures retained alongside successful scans.",
+      "id": "story-359177060abf",
+      "number": 8,
+      "category": "Offbeat computing",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-28T07:42:12.820-06:00",
+          "observed_at": "2026-12-29T08:00:06.141823+00:00",
+          "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 43,
+            "comments": 6,
+            "url": "https://lobste.rs/s/wqjixk/youre_telling_me_qr_coded_this"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-29T08:00:06.141823+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "Liam: Our thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. More practical possibilities after the pause. Visit intelligrit dot com to explore."
+  }
+}

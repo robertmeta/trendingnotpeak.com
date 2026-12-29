@@ -1,0 +1,88 @@
+TNP - 2026-12-29
+
+Mara: I'm Mara, with our host Liam and John. This is Trending Not Peak for Tuesday, December 29. Today, better ways to check what machines produce. AI helped write this episode, and our voices are synthetic. Explore the stories at trending not peak dot com.
+
+Check the answer and the passage behind it
+
+Liam: First up, ExtractBench has changed what counts as a correct answer. Version one point two accepts multiple valid answers where a document is ambiguous, and every document now has annotations identifying where extracted information came from.
+Mara: That gives document-tool builders two questions to ask separately. Did the system return the right value? And did it find the passage supporting that value? The open benchmark includes scans and handwriting, with systems filling the same JSON Schema.
+John: Accepting more answers can make a leaderboard look healthier without making the extractor any better.
+Mara: Yes, and that's exactly why I'd rescore the old outputs first. LlamaIndex says you can do that without paying for another inference run. Hold the extractor fixed and inspect which judgments changed.
+Liam: Would you combine the new score with results from the previous version?
+Mara: I'd label the evaluation version and keep the comparisons separate. The update also fixes known annotation errors. A changed score might reflect a repaired answer key. Use ExtractBench to rescore saved extraction outputs, then examine the cases that moved.
+John: That's a useful afternoon for a team choosing an extractor. Especially if it reveals that the machine's supposedly wrong answer was one a reasonable person would have given.
+
+Move the compiler itself onto a GPU
+
+Mara: At the compiler bench, gpucc runs the compiler on the GPU. Its experimental CUDA implementation takes C source through preprocessing, parsing, optimization and code generation, producing x-eighty-six sixty-four object files.
+John: So the GPU compiles a program for the CPU. We've given the graphics card a supervisory position.
+Liam: What work does the host processor still do?
+Mara: According to the project, it copies deduplicated source bytes into GPU memory, launches the compiler kernels and writes the resulting objects to disk. C parsing and code generation happen on the GPU. That distinction matters if you're studying where compilation can become parallel.
+John: My first question would be whether the resulting program behaves correctly. A rapid object file can still be a rapid misunderstanding.
+Mara: I'd begin with small C programs whose outputs are already known, compare them with a trusted compiler, then increase the language features. Compiler researchers get an implementation to inspect; build-tool developers get a concrete architecture to investigate.
+Liam: And measure the whole build when testing performance. This is an experimental C ninety-nine and GNU-C compiler. Establish that it handles your program before asking how much time it saves.
+
+Separate a recording into inspectable parts
+
+Liam: Turning to audio, Stem Fission separates a song into vocals, bass, drums and other instruments. The newly introduced model comes from a public repository under Facebook Research.
+Mara: For someone working with their own recordings, that offers a way to inspect parts of a mixed track individually. An audio-tool developer could evaluate how well the separation preserves a quiet instrument when louder sounds overlap it.
+John: The word separates deserves a listening test. A vocal track containing ghostly cymbals is still a fairly crowded vocal track.
+Mara: I'd use a recording with original individual tracks available. Mix them, run the model, then compare the recovered parts with those originals. Listen for sound leaking between parts and details disappearing from the intended instrument.
+Liam: The project describes its quality as state of the art. We don't have a complete comparison here to turn that into a ranking. The practical opening is the model itself and a test you can judge against known material.
+John: And listen to the parts together again. An isolated track may sound odd while still contributing something useful to the reconstructed mix.
+
+Keep the scanned page beside the cleaned text
+
+Mara: Back to documents, Argfolio follows pages as someone turns them under a camera. PageFlow selects a steady frame, PP-OCR version five reads it, and a local MiniCPM three four-B model helps assemble paragraphs and suggest character corrections.
+John: Assemble paragraphs, certainly. Correct characters is where I'd want the original page within reach. Sometimes an unusual word is perfectly innocent.
+Mara: The original image stays available. Argfolio applies rule-based checks before accepting proposed edits, and exports both a searchable PDF preserving scanned pages and text-oriented outputs. That gives someone a path from finding a phrase to checking its exact wording.
+Liam: Who can realistically explore it now?
+Mara: A document-tool or embedded developer comfortable with its CIX-board setup. The repository includes the processing pipeline, a web workbench and client source. It isn't a finished installation package for every device.
+John: Then keep the first stack of paper small. Include a paragraph that crosses printed lines and a word the model might be tempted to improve.
+Liam: Use Argfolio to digitize printed pages, then compare a copied paragraph with the image. For an archive or study workflow, the useful result is searchable text whose wording you can still check.
+
+Thanks to Intelligrit
+
+Liam: Our thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. More practical possibilities after the pause. Visit intelligrit dot com to explore.
+
+Prepare for a faster OpenSSH release rhythm
+
+John: Back from the break, OpenSSH ten point seven brings a maintenance change worth watching. The team says it will make more frequent releases for now, getting fixes into users' hands sooner.
+Liam: What's driving that decision?
+John: More security reports, many involving AI. The maintainers say many reports lack security impact under a realistic threat model, while some genuine bugs are being independently rediscovered. They welcome human analysis, test cases and proposed fixes alongside automated findings.
+Mara: For a platform team, that suggests a useful engineering project: make the update check repeatable. Exercise an ordinary login and file-transfer workflow in a disposable environment, so evaluating another release doesn't become a fresh manual expedition.
+Liam: There's a version-label wrinkle too.
+John: Portable ten point seven accidentally identifies itself as p-two instead of p-one. The team released identical tarballs under both names, and both Git tags point to the same commit. Release engineers can avoid spending the morning searching for the mysterious second patch.
+Mara: The notes also preview future deprecations. That makes this a good moment to identify which SSH behaviors your tools depend on and give those dependencies a small compatibility test.
+
+Let a customer verify what the assistant recognized
+
+Liam: At the shop counter, DeskGreeter offers a concrete multimodal experiment. A customer holds up a smart sensor, and the palm-sized receptionist tries to identify it, displays the matching product photo and reads the owner's price.
+Mara: OpenBMB's spotlight describes a smart-home showroom test with seven hundred thirty-seven catalog products. A local detector wakes the device. A cached greeting plays, then MiniCPM-o five point five handles the live conversation through ModelBest's API.
+John: Seven hundred products can include several nearly identical little white boxes. I'd worry about a confident price for the wrong sensor.
+Mara: That's why the displayed product photo interests me. It gives the customer something to check. The example also describes asking for a closer look when the object is too far away. I'd test similar-looking products and count how often clarification leads to the right match.
+John: Only if people actually look at the picture. A confirmation that everyone skips is decoration.
+Liam: Then the experiment needs people as well as sensors. Can a customer recognize and correct a wrong match before relying on the answer?
+Mara: Exactly. Retail-interface developers get a useful prototype pattern: show the identified object beside the spoken answer. The showroom example gives them a starting workflow to investigate.
+
+Make a cross-build's compatibility target explicit
+
+John: Moving to shipping binaries, cargo-portable brings cross-compilation and compatibility auditing into one documented workflow. Its opening tutorial builds for Linux ARM sixty-four with a glibc two point seventeen baseline.
+Liam: Why should someone care about the baseline as much as the processor?
+Mara: Because choosing the right architecture doesn't establish that the binary can run with the libraries on an older system. The tutorial checks host readiness, pins the target and audits the output. A release engineer can use cargo-portable to cross-compile Rust binaries with a specific compatibility goal.
+John: And then run one. The audit can't hold every opinion the destination machine has about your application.
+Mara: Agreed. I'd take a small existing command-line tool, build for one actual destination and compare its behavior there. The documentation also covers execution through emulators, but an available target machine gives the experiment a direct answer.
+Liam: The prerequisites depend on the project. Most pure Rust targets need rustup, while C and C-plus-plus dependencies and platform SDKs introduce more setup.
+John: Still, cargo-portable makes the release question nicely specific: which machine should this run on, and what have we checked about it?
+
+Give a barcode some artistic ambitions
+
+John: And finally, Lyra Rebane's new forty-C-three talk asks how peculiar a QR code can become while still scanning. The title is You're Telling Me a QR Coded This? A barcode has finally acquired a comedy booking.
+Mara: The thirty-nine-minute recording uses visuals to explain construction, error correction and scanning quirks. It's about the barcode format itself. The description explicitly excludes generative-AI QR codes.
+Liam: Where does that leave someone who wants to build something after watching?
+Mara: A designer or computing teacher could make a small piece of barcode art and test which changes preserve readability. Keep the destination fixed, change the appearance and compare scanners. That connects an abstract error-correction idea to an observable result.
+John: Include a printed copy. Something that scans beautifully from your enormous monitor may become a small collection of regrets on a flyer.
+Liam: The recording has English subtitles and downloadable formats. Follow one example, then see whether your own scanner agrees with your artistic judgment.
+John: A rather severe art critic. It either opens the link or stares back.
+
+John: Explore ExtractBench to rescore saved extraction outputs, Argfolio to digitize printed pages, and cargo-portable to cross-compile Rust binaries. Sources and more discoveries are at trending not peak dot com. I'm John, with Liam and Mara. Thanks for listening to Trending Not Peak. Leave a little room for a barcode with artistic ambitions.
