@@ -1,0 +1,359 @@
+{
+  "date": "2026-12-30",
+  "title": "TNP - 2026-12-30",
+  "intro": "John: I'm John, with our host Liam and Mara. This is Trending Not Peak for Wednesday, December 30. What helps an agent actually fix its mistakes? We'll get specific. AI assisted this episode's writing, and our voices are synthetic. Explore the stories at trending not peak dot com.",
+  "outro": "Mara: Explore Flags to Fixes to repair numerical report errors, Gemini API CLI to call models from scripts, and Uncraq to reduce cracks in paintings. Sources and further discoveries are at trending not peak dot com. I'm Mara, with Liam and John. Thanks for listening to Trending Not Peak. Keep the original painting within reach.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-30-panel-v2.mp3",
+    "duration_seconds": 619.437052,
+    "bytes": 9912932,
+    "embedded_chapters": 11,
+    "sha256": "bef548d6060847ea6d1df359d6727c24e7648f979cc86cd62dbe75436c94d7b9"
+  },
+  "stories": [
+    {
+      "title": "Give the writer a calculated correction",
+      "script": "Liam: First up, Flags to Fixes asks a wonderfully concrete question. Your writing agent puts the wrong number in a report. Should its verifier say what's wrong, calculate the right answer, or explain the mistake as well?\nMara: The researchers held drafts and sources fixed across twelve emissions reports. A Qwen writing agent received different feedback. Identifying the faulty entries and giving repair advice fixed none of thirty-five numerical errors. Calculated values alone fixed thirty-three. Values with diagnoses fixed all thirty-five.\nJohn: Which makes the calculator rather an important member of this writing partnership. How do we know its answer is right?\nMara: We still have to check the program and its source inputs. My bet is that a report-writing team could use Flags to Fixes to repair numerical report errors by keeping a checked calculation available during revision.\nJohn: Available for each report? Writing a separate checker for every paragraph could become an expensive literary hobby.\nMara: They tested reuse. With programs originally written for other reports, the writer got all six requested values correct in ninety-four of ninety-six revisions across eight new country pairs. That's the promising part.\nLiam: And turning the feedback into general writing instructions didn't consistently improve later tasks. Start with one recurring calculation, inspect its inputs, and compare revisions with and without the computed answer.",
+      "why_now": "From Flags to Fixes was submitted December 24, 2026. Its December 28 discovery post at 11:15:02-05:00 had 112 likes, 72 replies and 12703 views at 2026-12-30T08:00:06.042489+00:00. This is one observation of interest, not measured acceleration.",
+      "why_early": "The recent controlled comparison holds drafts and sources fixed while varying verifier feedback to a Qwen writing agent. Results concern twelve emissions reports and eight new country pairs, with reusable calculation programs. They are author-reported research results, not independent evidence of general report-writing reliability or a released production service.",
+      "watch_next": "Independent comparisons on other numerical reports, checking calculation correctness, revision accuracy and the effort required to build reusable checks.",
+      "id": "story-e7e098e67a27",
+      "number": 1,
+      "category": "AI verification research",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.40515",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/omarsar0/status/2137583110653169903",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-28T11:15:02-05:00",
+          "observed_at": "2026-12-30T08:00:06.042489+00:00",
+          "url": "https://arxiv.org/abs/2612.40515",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 112,
+            "comments": 72,
+            "views": 12703,
+            "url": "https://x.com/omarsar0/status/2137583110653169903"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-30T08:00:06.042489+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give an existing agent a model command",
+      "script": "Mara: Next, Gemini API CLI puts model access behind a single stateless command-line binary. The experimental project is intended for coding agents, shell scripts and continuous-integration pipelines. Its latest announcement highlights vertical charts.\nLiam: What does that change for someone who already has an agent they like?\nMara: They can give that agent another command instead of changing its whole working environment. The announcement describes image and video work, speech, decisions and analysis. Use Gemini API CLI to call models from scripts, starting with one input whose result you can inspect.\nJohn: Stateless is a useful property, but it doesn't make a remote request free or repeatable. I'd want to know which invocation produced which output.\nLiam: Then keep the command's inputs and returned artifact together. For a developer adding one model-assisted step to an existing pipeline, that's a manageable integration to examine.",
+      "why_now": "The December 28, 2026 announcement at 20:37:55-05:00 highlighted vertical charts and the gemini-api command's model-access role. It had 187 likes, 9 replies and 12510 views at 2026-12-30T08:00:06.042489+00:00. The December 30 repository reading displayed 6.0k stars and 443 forks; these indicate interest rather than adoption.",
+      "why_early": "The repository explicitly describes an experimental, stateless binary for exposing the Gemini API to existing agents, scripts and CI. The fresh announcement highlights an interface addition, rather than establishing a new model release. Independent workflow reliability and the usefulness of the chart addition remain unmeasured.",
+      "watch_next": "Small reproducible script and CI examples documenting inputs, returned artifacts, error handling and complete API costs.",
+      "id": "story-a124128f9b61",
+      "number": 2,
+      "category": "AI developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/google-gemini/gemini-api-cli",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/lyalindotcom/status/2137724764278210983",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-28T20:37:55-05:00",
+          "observed_at": "2026-12-30T08:00:06.042489+00:00",
+          "url": "https://github.com/google-gemini/gemini-api-cli",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 187,
+            "comments": 9,
+            "views": 12510,
+            "url": "https://x.com/lyalindotcom/status/2137724764278210983"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-30T08:00:06.042489+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Stop gradient updates fighting over the same rows",
+      "script": "John: Down in training, PyTorch's new engineering account begins with repeated user or item identifiers. Recommendation models can avoid doing the same work repeatedly, then use index-select to expand the results back into the original batch.\nLiam: Where does that saving turn into a bottleneck?\nMara: During the backward pass. Many positions add gradients into the same rows. Atomic additions keep those updates coordinated, but heavily repeated identifiers make them contend for the same memory. Meta and AMD contributors replaced direct atomic scatter-adds with sorted, chunked reductions.\nJohn: And the hundred-times headline applies to that kernel?\nMara: Yes. They report a peak of a hundred nineteen times on MI-three-hundred-X, and geometric-mean speedups of five point six to six point seven times across eligible calls on the two tested GPU families. The announcement reports five to eight percent improvement in training-step time on tested production models.\nLiam: That smaller whole-step number is the one a training team can plan around investigating.\nMara: Exactly. If profiling shows this backward operation consuming time, examine how skewed the indices are. Kernel developers also get a transferable experiment: group competing updates, verify the gradients, then measure whether the reduction saves more than its preparation costs.",
+      "why_now": "Meta and AMD contributors published the PyTorch engineering account December 29, 2026. Its announcement at 13:02:51-05:00 had 69 likes, 2 replies and 12978 views at 2026-12-30T08:00:06.042489+00:00. The primary article reports kernel results separately from the announcement's 5%–8% training-step improvement on tested production models.",
+      "why_early": "The new account documents a sorted, chunked reduction strategy under index_add_ for duplicate-heavy index_select backward calls on MI300X and MI350X. Peak kernel gains apply to eligible cases, not arbitrary training jobs. The excerpt does not establish the exact packaged release containing the path or independently reproduce the measurements.",
+      "watch_next": "Reproduction on duplicate-heavy workloads, including sorting overhead, gradient correctness, eligible-call frequency and full training-step timing.",
+      "id": "story-1827059b4726",
+      "number": 3,
+      "category": "GPU training engineering",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/pytorch/status/2137972632288993390",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-29T13:02:51-05:00",
+          "observed_at": "2026-12-30T08:00:06.042489+00:00",
+          "url": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 69,
+            "comments": 2,
+            "views": 12978,
+            "url": "https://x.com/pytorch/status/2137972632288993390"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-30T08:00:06.042489+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Trade more model capacity for local memory",
+      "script": "Liam: Returning to Muse Glimmer, on Monday we covered a pruned multimodal derivative. A new text-only variant halves every feed-forward layer's width and adds distillation and reinforcement learning.\nMara: This one has about seventeen point five billion parameters and an eleven point seven-seven gigabyte NVFP4 checkpoint. Its creator describes running it through vLLM on a single twenty-four-gigabyte GPU, leaving more room for the memory used during generation.\nJohn: What did the extra room cost in answers?\nMara: The announcement reports fifty-one point five percent against sixty percent for the teacher on Knowledge-4. That's a substantial tradeoff. Someone building a local text assistant could test whether their actual task survives it.\nJohn: And the model card has rather ambitious context language. Keeping the attention layers doesn't mean every distant fact remains available when needed.\nMara: Agreed. I'd measure memory while increasing context, then ask questions that require connecting separated passages. The intermediate stages are published on separate branches too. A compression researcher can compare what each restoration step improves or gives back.\nLiam: That makes the release useful beyond the final checkpoint. You can inspect the sequence of tradeoffs and choose a stage by the job it actually completes.",
+      "why_now": "The creator announced this Muse Glimmer derivative December 28, 2026 at 20:19:41-05:00. At 2026-12-30T08:00:06.042489+00:00, the post had 38 likes, 6 replies and 3698 views. The December 30 model card documents the new text-only 17.49B-parameter variant and its staged restoration and post-training branches.",
+      "why_early": "This is a material new derivative of the family covered December 28: more aggressive width pruning, text-only operation and additional distillation and reinforcement learning. The card lists an 11.77 GB NVFP4 checkpoint. Knowledge scores, speed, tool-call performance and long-context agreement are creator measurements; checkpoint size and attention-layer retention do not establish total memory requirements or reliable million-token reasoning.",
+      "watch_next": "Independent comparisons of the released stages on one 24 GB GPU, reporting peak memory, usable context, instruction following and task-level quality.",
+      "id": "story-1215b408f07d",
+      "number": 4,
+      "category": "Local AI experiments",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://huggingface.co/mkurman/muse-glimmer-1.5-pruned-9984",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/mkurman88/status/2137720176346853409",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-28T20:19:41-05:00",
+          "observed_at": "2026-12-30T08:00:06.042489+00:00",
+          "url": "https://huggingface.co/mkurman/muse-glimmer-1.5-pruned-9984",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 38,
+            "comments": 6,
+            "views": 3698,
+            "url": "https://x.com/mkurman88/status/2137720176346853409"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-30T08:00:06.042489+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ],
+      "follow_up": {
+        "previous_date": "2026-12-28",
+        "what_changed": "A new text-only variant halves every feed-forward layer's width and adds distillation and reinforcement learning.",
+        "why_revisit": "The more aggressive derivative changes the memory and capability tradeoff and exposes intermediate training stages for comparison."
+      }
+    },
+    {
+      "title": "Study agents inside an invented network",
+      "script": "John: Back from the break, Trapman offers an invented freight company whose network always has another lead. It's a honeypot maze intended to occupy AI attack agents with an endless succession of simulated services.\nLiam: Is there an actual machine waiting behind those services?\nMara: The project describes a deterministic, low-interaction honeynet. There's no shell and no real system behind it. Each service reveals something that opens another service. It runs on Node twenty or newer, without dependencies or outgoing connections.\nJohn: Whether an agent follows the trail is the interesting measurement. An endless maze isn't much use if the visitor immediately asks for the exit.\nMara: A defensive researcher could run a controlled local trial and inspect when an agent notices the repetition. I'd also measure the host's resource use. The simulation gives researchers a concrete environment for studying that behavior without placing a real company network behind the invitation.",
+      "why_now": "Trapman's Show HN introduction appeared December 29, 2026 at 11:30:35+00:00. It had 103 points and 13 comments at 2026-12-30T08:00:06.042489+00:00. The December 30 repository reading displayed 104 stars, 6 forks and 7 commits. These are launch-interest observations.",
+      "why_early": "The fresh introduction supplies a deterministic, low-interaction honeynet representing an invented freight company. It documents no real shell or backing system, no outgoing connections and a dependency-free Node 20-or-newer runtime. Its intended token-wasting behavior is not independently demonstrated effectiveness against representative attackers.",
+      "watch_next": "Controlled local trials reporting visitor behavior, host resource consumption and whether agents recognize or exit the simulated network.",
+      "id": "story-ed9098a7bc84",
+      "number": 5,
+      "category": "Defensive security tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/colombo-77/trapman",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51102137",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-29T11:30:35+00:00",
+          "observed_at": "2026-12-30T08:00:06.042489+00:00",
+          "url": "https://github.com/colombo-77/trapman",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 103,
+            "comments": 13,
+            "url": "https://news.ycombinator.com/item?id=51102137"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-30T08:00:06.042489+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Write CPU and GPU loops in one experimental language",
+      "script": "Mara: At the language bench, VG introduces an experimental way to coordinate CPU and GPU work. CPU functions organize the job, while GPU functions iterate over matrix elements, grid cells or fragments using the same parallel-for syntax.\nLiam: Which chore is it trying to take off the programmer's desk?\nMara: Moving data and synchronizing the two processors. The project advertises automatic handling of those steps. Someone learning heterogeneous programming could compare a small grid calculation with an existing implementation.\nJohn: Automatic movement still takes time. I'd want to see where the transfers happen, especially if a CPU loop keeps asking for results.\nLiam: That's a useful first exercise: alternate a little CPU work with GPU work, verify the output, and measure the complete run. Language researchers get a compiler and runtime to inspect while testing how much coordination the syntax can hide successfully.",
+      "why_now": "VG's Show HN introduction appeared December 30, 2026 at 02:00:08+00:00. It had 13 points and 0 comments at 2026-12-30T08:00:06.042489+00:00. The repository retrieved that morning displayed 8 stars, 1 fork and 202 commits. This establishes a fresh public introduction, not an independently verified release history.",
+      "why_early": "The MIT-licensed experimental language documents CPU coordination and GPU parallel iteration with automatic data movement and synchronization. Its repository includes compiler, runtime, examples and tests. Independent correctness, supported-hardware coverage and performance against established implementations remain unestablished.",
+      "watch_next": "Reproducible mixed CPU/GPU examples showing data-transfer decisions, synchronization behavior and total execution time on documented hardware.",
+      "id": "story-45dc3e21bf07",
+      "number": 6,
+      "category": "Programming languages",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/Kaiyao-Ge/vg-api",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51113247",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-30T02:00:08+00:00",
+          "observed_at": "2026-12-30T08:00:06.042489+00:00",
+          "url": "https://github.com/Kaiyao-Ge/vg-api",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 13,
+            "comments": 0,
+            "url": "https://news.ycombinator.com/item?id=51113247"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-30T08:00:06.042489+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give investigation work an outcome",
+      "script": "Liam: Turning to the bill, LangChain says about half its coding-agent spend never lands in a pull request. Most of that is investigation work. Its new account proposes tracking cost per completed task alongside cost per merged pull request.\nJohn: Good distinction. Finding out why we shouldn't make a change can be valuable work. A pull-request counter might call it an expensive afternoon of nothing.\nMara: A team could make investigation a task with an explicit deliverable: a reproduced failure, an explanation tied to code, or a decision someone accepts. Then connect the agent spend to that outcome.\nJohn: Accepted by whom? If the agent marks its own report complete, the chart will become extremely encouraging.\nMara: The person who needed the answer should decide. I'd start with one recurring investigation and include the time spent checking it. LangChain's account separates understanding where money went from proving its business value.\nLiam: So engineering leads get a practical measurement project. Separate investigation from implementation before comparing costs. It may reveal a cheaper model opportunity, or show that the expensive step is getting a usable answer through review.",
+      "why_now": "Alexander Lunev published LangChain's coding-agent cost account December 29, 2026. The announcement at 14:44:52-05:00 had 45 likes, 21 replies and 6404 views at 2026-12-30T08:00:06.042489+00:00. The company reports that about half its coding-agent spend does not land in a pull request, mostly because it is investigation work.",
+      "why_early": "The fresh firsthand account proposes cost per completed task and cost per merged pull request, with spending separated by task type and team. It offers an emerging measurement practice, not a controlled productivity study. The company's spending distribution cannot establish waste or returns at other organizations.",
+      "watch_next": "Team trials that define investigation outcomes explicitly and connect agent costs with accepted work and human review effort.",
+      "id": "story-3782e49a94a6",
+      "number": 7,
+      "category": "Developer workflow measurement",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/langchain/status/2137998304147603760",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-29T14:44:52-05:00",
+          "observed_at": "2026-12-30T08:00:06.042489+00:00",
+          "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 45,
+            "comments": 21,
+            "views": 6404,
+            "url": "https://x.com/langchain/status/2137998304147603760"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-30T08:00:06.042489+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Remove painted cracks with a small browser model",
+      "script": "John: And finally, Uncraq tries to remove the fine cracks in images of old paintings. The restoration runs in your browser, on your device. Humpty Dumpty has acquired a modest machine-learning department.\nMara: Daniel O'Malley fine-tuned NAFNet, a small image-restoration model. His training trick was extracting crack patterns from old paintings, placing them over newer paintings with little or no cracking, then teaching the model to undo that damage.\nLiam: Because we don't have photographs of those old paintings before they aged.\nMara: Right. The synthetic examples provide known originals. An image-tool developer could use Uncraq to reduce cracks in paintings, then inspect whether fine brushwork survives. The page includes comparisons and views showing what changed.\nJohn: That last view matters. A smoother sleeve can look pleasing while quietly losing the painter's work. We aren't recovering a verified photograph from five hundred years ago.\nMara: I'd begin with a known clean image and added cracks, so every unwanted edit has somewhere to hide badly. Then compare an old painting at close range. It's an approachable example of building a focused model around the particular damage you want to remove.\nJohn: And keep the original beside it. The sleeve should remain the painter's department.",
+      "why_now": "Uncraq's Show HN introduction appeared December 29, 2026 at 00:28:19+00:00. It had 19 points and 2 comments at 2026-12-30T08:00:06.042489+00:00. Daniel O'Malley's primary page provides a working browser interface and explains its training method.",
+      "why_early": "The new demonstration fine-tunes NAFNet on synthetic crack damage and runs restoration on the user's device. The author's selected comparisons suggest detail preservation, but do not establish recovered historical truth, broad restoration quality or independent conservation validation. Loading an image URL makes a direct browser request to that host.",
+      "watch_next": "Held-out comparisons using known original images, measuring crack removal and unintended changes to brushwork and other fine details.",
+      "id": "story-23e81d72554c",
+      "number": 8,
+      "category": "Offbeat local AI",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://omalled.com/projects/apps/uncraq",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51096951",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-29T00:28:19+00:00",
+          "observed_at": "2026-12-30T08:00:06.042489+00:00",
+          "url": "https://omalled.com/projects/apps/uncraq",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 19,
+            "comments": 2,
+            "url": "https://news.ycombinator.com/item?id=51096951"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-30T08:00:06.042489+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "Liam: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. More concrete experiments follow. Visit intelligrit dot com and explore what catches your interest."
+  }
+}

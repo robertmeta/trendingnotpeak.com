@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 23.458,
+      "title": "Give the writer a calculated correction"
+    },
+    {
+      "startTime": 108.158,
+      "title": "Give an existing agent a model command"
+    },
+    {
+      "startTime": 163.786,
+      "title": "Stop gradient updates fighting over the same rows"
+    },
+    {
+      "startTime": 243.22,
+      "title": "Trade more model capacity for local memory"
+    },
+    {
+      "startTime": 318.523,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 329.851,
+      "title": "Study agents inside an invented network"
+    },
+    {
+      "startTime": 388.976,
+      "title": "Write CPU and GPU loops in one experimental language"
+    },
+    {
+      "startTime": 445.447,
+      "title": "Give investigation work an outcome"
+    },
+    {
+      "startTime": 515.202,
+      "title": "Remove painted cracks with a small browser model"
+    },
+    {
+      "startTime": 595.68,
+      "title": "Closing"
+    }
+  ]
+}
