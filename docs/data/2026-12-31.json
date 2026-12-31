@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-31",
+  "title": "TNP - 2026-12-31",
+  "intro": "Liam: When does adding another agent actually help? This is Trending Not Peak for Thursday, December 31. I'm Liam, with Mara and John. AI helped write this episode, and all our voices are synthetic. Find the projects and sources at trending not peak dot com.",
+  "outro": "Mara: Explore Solo or Spawn to compare delegation strategies, Gleam to check package API changes, and rustc-brr to shorten development builds. Sources and more possibilities are at trending not peak dot com. I'm Mara, with Liam and John. Thanks for listening to Trending Not Peak. Leave a little time for the fox's word.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2026-12-31-panel-v2.mp3",
+    "duration_seconds": 609.887823,
+    "bytes": 9760385,
+    "embedded_chapters": 11,
+    "sha256": "b3b4b71fccd69fe95d8efbd51a8de1a0bfe6bda1d25b27095c7a053794d3b49e"
+  },
+  "stories": [
+    {
+      "title": "Measure when another agent earns its place",
+      "script": "Liam: First up, Solo or Spawn asks whether coding agents know when to ask for help. Its researchers compare eight systems across fifteen continuous-integration repair tasks. Each system's chosen approach faces two alternatives: work alone, or follow a predefined parallel split.\nMara: The useful control is keeping the model and harness the same. Five systems completed every repair when allowed to choose. For each of those five, the researchers found a task where another strategy also succeeded in every run while cutting mean estimated time or model cost by at least half, without increasing the other.\nJohn: So passing every task can conceal a fairly expensive habit. Does telling the agent to delegate fix its judgment?\nMara: It changes its behavior. Explicitly asking Claude Opus five point five to use subagents produced delegation on all three separately tested tasks. Only one became clearly faster under the same CPU budget.\nJohn: Then my objection is to your usual enthusiasm for parallel work. Extra agents can spend their afternoon waiting for the same processor.\nMara: That's a fair objection to making parallelism the default. My experiment tomorrow would use one recurring repair task and run all three strategies. I'd expect some tasks to benefit, and I'd keep solo execution when it wins.\nLiam: Harness developers can use Solo or Spawn to compare delegation strategies. Record successful completion alongside waiting time and model cost. The interesting improvement is choosing the right arrangement before the work begins.",
+      "why_now": "Solo or Spawn was submitted December 25, 2026. Its December 30 discovery post at 10:47:02-05:00 had 84 likes, 84 replies and 11166 views at 2026-12-31T08:00:04.863599+00:00. This is one interest observation, not measured acceleration.",
+      "why_early": "The recent research compares eight coding systems on fifteen CI repair tasks while holding the model and harness fixed across strategy alternatives. Its author-reported results expose measurable delegation choices, but the small task collection does not establish a universal routing policy or savings on unfamiliar development work.",
+      "watch_next": "Repeated comparisons of solo work, a predefined parallel split and agent-chosen delegation on representative tasks under matched resource budgets.",
+      "id": "story-d36c6f21c7c3",
+      "number": 1,
+      "category": "AI systems research",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.41716",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/omarsar0/status/2138300837776826514",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-30T10:47:02-05:00",
+          "observed_at": "2026-12-31T08:00:04.863599+00:00",
+          "url": "https://arxiv.org/abs/2612.41716",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 84,
+            "comments": 84,
+            "views": 11166,
+            "url": "https://x.com/omarsar0/status/2138300837776826514"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-31T08:00:04.863599+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Have the package tool check your version promise",
+      "script": "John: Over at the package counter, Gleam one point twenty checks whether your version number matches your public API changes. During publication, the build tool compares with the previous release and warns when the proposed major, minor or patch bump doesn't fit.\nLiam: What can it catch that a maintainer might forget?\nMara: The release shows changed function arguments, an added public error variant and removed runtime-target support. Library maintainers can use Gleam to check package API changes before publishing. That's especially useful after a long development cycle.\nJohn: There's also a firmer rule. Gleam no longer publishes version-zero packages. Prototypes can remain Git dependencies until they're ready for the production repository.\nLiam: Does that turn version one into a guarantee?\nMara: It makes authors participate in semantic versioning. Behavioral mistakes can still hide behind an unchanged signature. I'd take a small library, change one public function, and inspect the warning before deciding its next version.\nJohn: A useful second pair of eyes on the release number. That number is a promise someone else's build will eventually collect.",
+      "why_now": "Louis Pilfold announced Gleam 1.20.0 December 30, 2026. Its Lobsters submission at 07:00:26.295-06:00 had 92 points and 15 comments at 2026-12-31T08:00:04.863599+00:00. This is a single discussion observation.",
+      "why_early": "The release adds public-API comparison during publication and removes publication support for version-zero packages. These are available tooling and policy changes. API comparison cannot establish that unchanged interfaces preserve all behavior, and the version warning is distinct from enforced rejection of v0 publication.",
+      "watch_next": "Maintainer examples showing which API changes trigger warnings and how experimental packages move between Git dependencies and production publication.",
+      "id": "story-4d40ac8c1484",
+      "number": 2,
+      "category": "Programming languages",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://gleam.run/news/banning-zerover-and-verifying-semver",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-30T07:00:26.295-06:00",
+          "observed_at": "2026-12-31T08:00:04.863599+00:00",
+          "url": "https://gleam.run/news/banning-zerover-and-verifying-semver",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 92,
+            "comments": 15,
+            "url": "https://lobste.rs/s/iylyjo/banning_zerover_verifying_semver_gleam"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-31T08:00:04.863599+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Keep talking while a desktop assistant works",
+      "script": "Mara: Turning to desktop interaction, OpenGenie lets you keep speaking while the assistant works. The macOS project describes pointing at windows, controlling apps and building interactive desktop cards.\nLiam: Where would talking during the action make a useful difference?\nMara: Correcting the target before a task finishes. An interface developer could give it a small assignment, then point at another window and revise the request. Full-duplex means listening and speaking can overlap; the important experiment is whether the work follows the correction.\nJohn: And whether it stops following the old instruction. Adding another sentence is easy. Retracting the first one is where assistants acquire office politics.\nMara: Exactly. I'd begin with disposable documents and a correction whose result is obvious. Real-time voice currently requires MiniCPM-o five point five. Typed commands can use a separate planner through supported model APIs.\nLiam: That gives desktop-tool builders two entry points: inspect the voice interaction, or begin with typed control and watch how the assistant chooses the relevant window.",
+      "why_now": "OpenBMB highlighted OpenGenie December 30, 2026 at 05:58:29-05:00. The post had 56 likes, 3 replies and 3255 views at 2026-12-31T08:00:04.863599+00:00. The repository retrieved December 31 displayed 22 stars, 0 forks and 6 commits.",
+      "why_early": "The fresh spotlight identifies an MIT-licensed macOS assistant with full-duplex voice, app control and desktop cards. The README restricts real-time voice to MiniCPM-o 5.5 and allows typed commands through separate planners. Independent interruption handling, action accuracy and complete local-versus-remote processing requirements are not established.",
+      "watch_next": "Reproducible demonstrations where spoken corrections arrive during an action, documenting whether the intended window and task remain correctly identified.",
+      "id": "story-92062233f0d8",
+      "number": 3,
+      "category": "Multimodal AI prototypes",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/tankgit/OpenGenie",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/openbmb/status/2138228224937406860",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-30T05:58:29-05:00",
+          "observed_at": "2026-12-31T08:00:04.863599+00:00",
+          "url": "https://github.com/tankgit/OpenGenie",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 56,
+            "comments": 3,
+            "views": 3255,
+            "url": "https://x.com/openbmb/status/2138228224937406860"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-31T08:00:04.863599+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Reduce the launches between generated tokens",
+      "script": "Mara: Inside model serving, new TLX kernels reduce the work between generated tokens for Muse Spark Open. Meta and AMD contributors report nineteen to sixty-one percent lower time per output token on eight AMD MI-three-fifty-X GPUs, compared with stock SGLang one point zero.\nJohn: Eight GPUs establishes the size of the experiment nicely. What changed inside them?\nMara: TLX is Meta's hardware-native extension to Triton. At batch sizes one through eight, most decoder layers run as one persistent kernel launch per GPU. Other paths combine operations that previously needed several launches. The rest of the serving stack stays unchanged.\nLiam: So inference engineers get a fairly specific comparison to reproduce.\nJohn: With a memory bill. The reference integration raises weight memory at load from eighty-seven point four to a hundred eighty-six point five gigabytes per GPU.\nMara: Yes. I'd measure that alongside latency. Their paired accuracy evaluations found no statistically clear regression on the listed tests. The open kernels and reproduction recipe let another serving team investigate whether the same tradeoff helps its batch sizes.",
+      "why_now": "Meta and AMD contributors published the TLX decoding account December 30, 2026. Its announcement at 12:03:16-05:00 had 113 likes, 11 replies and 15183 views at 2026-12-31T08:00:04.863599+00:00. The announcement says 19–62% lower time per output token; the primary article reports 19–61%, which is the range used in narration.",
+      "why_early": "Open kernels and a reproduction recipe make the serving implementation inspectable. Reported results compare an MXFP4 Muse Spark Open checkpoint on eight MI350X GPUs with stock SGLang 1.0.0, using medians of three runs. Accuracy intervals include zero paired difference on the listed evaluations; that does not prove identical outputs or universal quality preservation. Load-time weight memory rises substantially in the reference integration.",
+      "watch_next": "Independent reproduction covering batch size, load-time and steady-state memory, output-token latency and the same accuracy evaluations.",
+      "id": "story-8d6b8c10f4c7",
+      "number": 4,
+      "category": "AI inference engineering",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/pytorch/status/2138320024209142140",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-30T12:03:16-05:00",
+          "observed_at": "2026-12-31T08:00:04.863599+00:00",
+          "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 113,
+            "comments": 11,
+            "views": 15183,
+            "url": "https://x.com/pytorch/status/2138320024209142140"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-31T08:00:04.863599+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Make command errors explain the next step",
+      "script": "Liam: Back from the break, LangSmith CLI offers a smaller intervention: make an error tell the agent what to run next. LangChain rebuilt the interface after watching coding agents become its main source of CLI traffic.\nJohn: A vague error gives an agent another opportunity to guess. Each guess arrives with a bill.\nMara: The redesign distinguishes bad input, authentication, missing resources, conflicts, timeouts and other failures. It also packages a common debugging job into langsmith investigate. LangChain reports thirty to seventy-eight percent fewer tokens on its benchmark debugging tasks compared with using the raw API command alone.\nLiam: Would you copy that design into another command-line tool?\nMara: I'd start with its most common failure. Return a specific cause and a concrete next command, then compare how often the agent recovers successfully. Tool authors can test that without rebuilding their whole interface.\nJohn: Keep existing scripts in mind. LangSmith's new exit codes are opt-in today because changing them can break callers. Humans may enjoy a better explanation; shell scripts remain emotionally attached to integers.",
+      "why_now": "LangChain highlighted its LangSmith CLI redesign December 30, 2026 at 13:20:45-05:00. The post had 85 likes, 26 replies and 7480 views at 2026-12-31T08:00:04.863599+00:00. The underlying engineering article is dated December 17, so this is fresh discovery of a recent redesign rather than a December 30 launch.",
+      "why_early": "The account documents actionable errors, categorized exit codes and task-oriented debugging commands. Its 30–78% token reduction is a company benchmark against the raw API command on selected debugging tasks. New exit-code behavior is opt-in pending version 1.0, and independent workflow gains remain unmeasured.",
+      "watch_next": "Matched debugging trials reporting successful diagnosis, model calls, tokens and compatibility with scripts that depend on existing exit codes.",
+      "id": "story-cd48d5936e14",
+      "number": 5,
+      "category": "AI developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/langchain/status/2138339525151572396",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-30T13:20:45-05:00",
+          "observed_at": "2026-12-31T08:00:04.863599+00:00",
+          "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 85,
+            "comments": 26,
+            "views": 7480,
+            "url": "https://x.com/langchain/status/2138339525151572396"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-31T08:00:04.863599+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Trade executable speed for a shorter edit loop",
+      "script": "John: At the Rust workbench, rustc-brr promises faster development builds with patched compiler tooling and a wrapper that skips unnecessary recompilation. Its default path uses Cranelift instead of LLVM. The resulting programs run slower.\nMara: Which can still be a useful trade for an interactive edit loop. The project reports full builds two point three to three point nine times as fast as official Rust one point one hundred, and builds after an edit three to eighteen point six times as fast.\nLiam: How much slower is running the program?\nJohn: The same work took one point four times as long at the median across eleven tasks. In ruff, which requests optimization in development builds, it took three to three point nine times as long. Your test suite may collect the time you saved compiling.\nMara: There's an LLVM option too. The project reports normal execution speed and full builds still one point three to three point five times as fast. A Rust developer could use rustc-brr to shorten development builds, measuring the complete edit-build-test cycle on one familiar project.\nLiam: That complete cycle decides the experiment. A shorter compiler wait matters most when the next useful answer also arrives sooner.",
+      "why_now": "rustc-brr's Show HN introduction appeared December 30, 2026 at 17:09:31+00:00. It had 23 points and 13 comments at 2026-12-31T08:00:04.863599+00:00. The repository retrieved December 31 displayed 20 stars, 0 forks and 348 commits.",
+      "why_early": "The experimental project combines patched rustc and Cargo with a wrapper that skips unneeded recompilation. Its build and runtime comparisons are project-reported against official Rust 1.100. The default Cranelift path produces slower-running programs; an LLVM option retains reported build gains with normal runtime speed. Independent correctness and workload coverage remain open.",
+      "watch_next": "Independent measurements of complete edit-build-test cycles, comparing default Cranelift, the LLVM option and the normal project toolchain.",
+      "id": "story-b8dea1460e82",
+      "number": 6,
+      "category": "Experimental developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/eisbaw/rustc-brr",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51121230",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-30T17:09:31+00:00",
+          "observed_at": "2026-12-31T08:00:04.863599+00:00",
+          "url": "https://github.com/eisbaw/rustc-brr",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 23,
+            "comments": 13,
+            "url": "https://news.ycombinator.com/item?id=51121230"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-31T08:00:04.863599+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Put a failed CI run beside its investigation",
+      "script": "Mara: Across to the terminal workspace, Rex now has plugins for custom panels. Daniel Avila demonstrates one listing GitHub Actions runs and deployments. Select a run, press Enter, and open another panel with Claude Code to investigate it.\nJohn: The panel earns its space if it carries the right failed run into the investigation. Otherwise we've invented a more attractive way to copy an identifier.\nLiam: That's a direct test for someone maintaining CI. Take a failure whose cause is already understood and compare the agent's diagnosis with the logs.\nMara: And inspect what context crosses that panel boundary. The new plugin mechanism gives developers a place to put project-specific information beside the agent. A useful first plugin can be narrow: one view, one selected item, one investigation.",
+      "why_now": "Daniel Avila announced Rex plugins December 29, 2026 at 17:09:49-05:00. The post had 95 likes, 12 replies and 9353 views at 2026-12-31T08:00:04.863599+00:00. It describes ten open-source plugins and demonstrates a GitHub Actions runs-and-deployments panel.",
+      "why_early": "The newly announced extension mechanism adds custom panels and functionality inside Rex. The creator demonstrates opening a selected run in a Claude Code investigation panel. The primary catalog confirms Rex blocks but supplies little implementation detail in the retrieved excerpt; independent context transfer and diagnostic accuracy are unestablished.",
+      "watch_next": "An independent failed-run investigation checking which run details reach the agent and whether the resulting diagnosis matches the logs.",
+      "id": "story-56f3778e1979",
+      "number": 7,
+      "category": "Agent workspace tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.aitmpl.com/ade",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/dani_avila7/status/2138034782021788063",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-29T17:09:49-05:00",
+          "observed_at": "2026-12-31T08:00:04.863599+00:00",
+          "url": "https://www.aitmpl.com/ade",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 95,
+            "comments": 12,
+            "views": 9353,
+            "url": "https://x.com/dani_avila7/status/2138034782021788063"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-31T08:00:04.863599+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fold a word away and change what remains",
+      "script": "John: And finally, Foxmot asks you to remove words until a fox's answer remains. Several words start joined together. Fold away a word of at least three letters, and the gap closes, potentially creating another word.\nLiam: So each removal changes your next options?\nMara: Yes. The fox supplies a clue to the final word. You can undo a move, start again or ask for a hint. A puzzle designer gets a compact example of a changing search space, where deleting something creates a new possibility.\nJohn: It also lets you type an answer instead of swiping. With a screen reader, pressing Enter announces what's left. High-contrast mode adds shapes to distinguish the starting words.\nMara: An accessible-game developer could follow one complete puzzle using only the input box, checking whether each changed state stays understandable. There's an archive when one fox isn't enough.\nJohn: First solve the current fox. They're already quite confident about the answer.",
+      "why_now": "Foxmot's Show HN introduction appeared December 29, 2026 at 14:11:20+00:00. It had 19 points and 11 comments at 2026-12-31T08:00:04.863599+00:00. The primary page documents the playable word-folding mechanic, difficulty settings and screen-reader input.",
+      "why_early": "The fresh introduction offers a concrete daily puzzle built around removing words and joining the remaining letters. The page documents keyboard input, spoken feedback, high-contrast settings and progress-file transfer. These features do not establish independently tested accessibility across assistive technologies or long-term player engagement.",
+      "watch_next": "Player and accessibility reports showing how keyboard input and remaining-letter feedback work across complete puzzles.",
+      "id": "story-8d44358f1851",
+      "number": 8,
+      "category": "Offbeat browser play",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://foxmot.com",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51103957",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-29T14:11:20+00:00",
+          "observed_at": "2026-12-31T08:00:04.863599+00:00",
+          "url": "https://foxmot.com",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 19,
+            "comments": 11,
+            "url": "https://news.ycombinator.com/item?id=51103957"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2026-12-31T08:00:04.863599+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "John: Thanks to Intelligrit, this episode's sponsor. We appreciate your support for Trending Not Peak. Visit intelligrit dot com, then join us for more useful experiments."
+  }
+}

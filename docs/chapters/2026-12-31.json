@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 17.955,
+      "title": "Measure when another agent earns its place"
+    },
+    {
+      "startTime": 112.168,
+      "title": "Have the package tool check your version promise"
+    },
+    {
+      "startTime": 182.412,
+      "title": "Keep talking while a desktop assistant works"
+    },
+    {
+      "startTime": 246.018,
+      "title": "Reduce the launches between generated tokens"
+    },
+    {
+      "startTime": 316.365,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 328.769,
+      "title": "Make command errors explain the next step"
+    },
+    {
+      "startTime": 400.112,
+      "title": "Trade executable speed for a shorter edit loop"
+    },
+    {
+      "startTime": 477.899,
+      "title": "Put a failed CI run beside its investigation"
+    },
+    {
+      "startTime": 525.705,
+      "title": "Fold a word away and change what remains"
+    },
+    {
+      "startTime": 587.16,
+      "title": "Closing"
+    }
+  ]
+}
