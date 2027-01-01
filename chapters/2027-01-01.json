@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 23.857,
+      "title": "Give one small model several compute budgets"
+    },
+    {
+      "startTime": 105.544,
+      "title": "Reach the dialog SSH cannot answer"
+    },
+    {
+      "startTime": 183.885,
+      "title": "Treat model weights as something a model can learn"
+    },
+    {
+      "startTime": 269.31,
+      "title": "Make a developer security audit reviewable"
+    },
+    {
+      "startTime": 346.054,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 356.049,
+      "title": "Follow a tensor operation into the engine"
+    },
+    {
+      "startTime": 421.402,
+      "title": "Write code that steers a generator internally"
+    },
+    {
+      "startTime": 498.326,
+      "title": "Give cookie edge cases a clearer specification"
+    },
+    {
+      "startTime": 576.881,
+      "title": "Give a raster rabbit editable ears"
+    },
+    {
+      "startTime": 641.678,
+      "title": "Closing"
+    }
+  ]
+}

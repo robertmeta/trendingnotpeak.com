@@ -1,0 +1,353 @@
+{
+  "date": "2027-01-01",
+  "title": "TNP - 2027-01-01",
+  "intro": "John: I'm John, alongside Mara and our host Liam. This is Trending Not Peak for Friday, January 1. Today, one model with several compute budgets, and a rabbit with editable ears. AI assisted the writing; our voices are synthetic. Explore the stories at trending not peak dot com.",
+  "outro": "Mara: Explore Strict to view dialogs, Raxis to inspect gradients, and VectorRabbit to trace drawings. The projects and sources are at trending not peak dot com. I'm Mara, with Liam and John. Thanks for listening to Trending Not Peak. See what one small experiment opens up.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2027-01-01-panel-v2.mp3",
+    "duration_seconds": 660.66746,
+    "bytes": 10572884,
+    "embedded_chapters": 11,
+    "sha256": "8f79d18863f588122e1dd96b0b71edcd90bccfe6847a1fd87f18f0819d566415"
+  },
+  "stories": [
+    {
+      "title": "Give one small model several compute budgets",
+      "script": "Mara: First up, Dory2.0 lets the same four-billion-parameter model spend more computation on each token. A shared block runs between one and four times. You choose the loop count without loading a larger checkpoint.\nLiam: What does the extra trip through those layers buy?\nMara: Across thirteen benchmarks, the authors report an average score rising from forty-three point three with one loop to fifty-eight point six with four. They also train the shallower settings to imitate the same model running deeper. The largest improvement from that training comes at one loop.\nJohn: Four trips still sound like four trips. A small checkpoint can occupy quite a lot of your afternoon.\nMara: That's the experiment. Four-loop outputs were forty-four percent shorter in their comparison, and their self-speculative decoding reaches up to one point seven-eight times standard four-loop throughput. Neither number tells us the complete waiting time for your task.\nJohn: Would you choose a loop count for each request? Because a second model deciding how hard the first should think could eat the saving.\nMara: I'd start with fixed settings. Use Dory2.0 to compare loop settings on a local assistant's recurring tasks. Measure which answers improve enough to justify the wait. Routing can come after we know there's a useful difference.\nLiam: The weights are released in BF16, NVFP4 and GGUF. That gives model builders a concrete way to investigate a compute dial while keeping the underlying checkpoint fixed.",
+      "why_now": "Dory2.0 was submitted December 29, 2026 at 19:02:41 UTC. Its December 31 discovery post at 10:09:02-05:00 had 134 likes, 43 replies and 12742 views at 2027-01-01T08:00:03.293092+00:00. This is a single interest observation, not measured acceleration.",
+      "why_early": "The recent paper releases a 4B-parameter recurrent model in BF16, NVFP4 and GGUF formats. Its author-reported comparisons support testing different compute budgets with one checkpoint. Benchmark averages, shorter outputs and peak speculative-decoding throughput do not establish task-specific latency or quality on independent hardware.",
+      "watch_next": "Independent one-through-four-loop comparisons reporting answer quality, complete latency, output length and peak memory on the same tasks.",
+      "id": "story-a687e0205029",
+      "number": 1,
+      "category": "Open model research",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.47240",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/omarsar0/status/2138653662260146354",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-31T10:09:02-05:00",
+          "observed_at": "2027-01-01T08:00:03.293092+00:00",
+          "url": "https://arxiv.org/abs/2612.47240",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 134,
+            "comments": 43,
+            "views": 12742,
+            "url": "https://x.com/omarsar0/status/2138653662260146354"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-01T08:00:03.293092+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Reach the dialog SSH cannot answer",
+      "script": "John: Over at the headless Mac, Strict addresses the moment SSH stops being enough. Xcode wants a dialog answered, Keychain wants attention, or somebody needs to inspect the iOS Simulator. Strict offers screen sharing over your existing Tailscale network.\nLiam: Does that require adopting its whole fleet-management service?\nJohn: The documented standalone setup needs no Strict account or CI runner. Its native path uses two Apple Silicon Macs running macOS twenty-six or newer. It's an independent product built over Tailscale.\nMara: A developer maintaining a spare build Mac could use Strict to view dialogs remotely. The implementation combines Apple's ScreenCaptureKit and VideoToolbox. There's also a browser viewer for Linux and Windows, giving a mixed-platform team another path to examine.\nLiam: What's the recovery boundary?\nJohn: Apple's built-in Screen Sharing reaches the pre-login and FileVault screen after reboot. Strict explicitly gives that advantage to Apple and includes a button to open its client. I'd test an ordinary development interruption, then test how I get back after restarting.\nMara: That's a useful acceptance check: can the person who owns the build machine finish the awkward graphical step and return to the automated job?",
+      "why_now": "Strict published its screen-sharing engineering account December 28, 2026. Its Show HN introduction appeared December 30 at 19:16:35+00:00 and had 76 points and 34 comments at 2027-01-01T08:00:03.293092+00:00. These are discovery observations.",
+      "why_early": "The newly introduced standalone workflow documents Apple Silicon screen capture and encoding over an existing Tailscale network. The native path requires two Apple Silicon Macs running macOS 26 or newer. The page explicitly distinguishes Apple's built-in recovery advantages; independent reliability and complete comparative codec results are not established here.",
+      "watch_next": "A headless development-machine trial covering ordinary dialogs, reconnects and recovery after reboot, with the native and browser paths documented separately.",
+      "id": "story-b374323a084a",
+      "number": 2,
+      "category": "Developer infrastructure",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51122864",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-30T19:16:35+00:00",
+          "observed_at": "2027-01-01T08:00:03.293092+00:00",
+          "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 76,
+            "comments": 34,
+            "url": "https://news.ycombinator.com/item?id=51122864"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-01T08:00:03.293092+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Treat model weights as something a model can learn",
+      "script": "Liam: Turning to a different kind of model input, Theta learns from neural-network weights. Weight Space Labs and University of St.Gallen researchers encode those weights into a smaller representation, then decode them back into a working network.\nMara: They trained on fifty thousand curated models, using about a hundred seventy billion weight tokens. The representation is differentiable, so researchers can adjust a network by moving through that learned space.\nJohn: Working is doing some work there. How much of the original network survives the round trip?\nMara: Their ImageNet ResNet-fifty starts at seventy-six point three percent top-one accuracy. Reconstruction gets sixty point four. Ten refinement steps raise it to sixty-seven point four. That's a clear loss, even after recovery.\nLiam: Then where's the useful opening for a researcher?\nMara: Studying what the representation preserves, and whether moving through it offers useful updates. I'd reconstruct one small network, inspect which examples change, then compare latent refinement with ordinary training under the same compute budget.\nJohn: The same compute budget matters. Their optimization experiments use fewer updates, but each latent update costs more. Counting steps alone could declare victory while the GPU is still busy.\nMara: Agreed. Code and checkpoints make that comparison possible. I'm interested in the experiment before the grand prediction about making training obsolete.",
+      "why_now": "Weight Space Labs dates Theta's release December 8, 2026. A December 31 discovery post at 04:05:00-05:00 had 71 likes, 3 replies and 2744 views at 2027-01-01T08:00:03.293092+00:00. This is fresh discovery of a recent research release, not a January 1 launch.",
+      "why_early": "The authored research report provides code and checkpoints for encoding and reconstructing neural-network weights. Its reconstructed ResNet-50 remains materially below original accuracy after refinement. Fewer optimization updates do not establish lower wall-clock cost, and broad claims about replacing training remain speculative.",
+      "watch_next": "Independent reconstruction and latent-optimization tests reporting retained accuracy, complete compute cost and behavior on networks outside the curated training collection.",
+      "id": "story-b5c656f20056",
+      "number": 3,
+      "category": "AI research",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://weightspacelabs.ai/theta",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/jiqizhixin/status/2138562052977279378",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-31T04:05:00-05:00",
+          "observed_at": "2027-01-01T08:00:03.293092+00:00",
+          "url": "https://weightspacelabs.ai/theta",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 71,
+            "comments": 3,
+            "views": 2744,
+            "url": "https://x.com/jiqizhixin/status/2138562052977279378"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-01T08:00:03.293092+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Make a developer security audit reviewable",
+      "script": "Liam: Back at your own machine, Hugging Face's Open Defense turns a broad security worry into an audit playbook. There's a short guide for the person, and a longer prompt for the coding agent.\nJohn: What decisions stay with the person? An agent tidying my permissions could make tomorrow rather quiet.\nMara: The project is read-only by default and finishes with proposed fixes and explanations. Its announced scope includes machines, accounts, agent permissions, the home network and fingerprinting components in installed AI apps. Deterministic parsers handle the checks.\nJohn: A parser can consistently report the wrong thing. I'd want a finding tied to the setting it actually inspected.\nMara: Yes. A developer could begin with a disposable environment containing one known configuration problem. Compare the report with that setting, and ask whether the explanation makes the proposed change understandable. I'd rather learn how one finding works before accepting a machine-wide report.\nLiam: There is also an optional active-testing mode using local open-weight models. That's separate from the default audit. The immediately useful path is the human guide followed by a reviewable report about a setup you own.\nJohn: A security checklist that leaves you understanding your own machine would be a worthwhile result.",
+      "why_now": "Thomas Wolf announced Open Defense December 31, 2026 at 14:23:50-05:00. The post had 220 likes, 40 replies and 13414 views at 2027-01-01T08:00:03.293092+00:00. The repository displayed 53 stars, 3 forks and 23 commits when retrieved January 1 at 08:03:08.118727+00:00. These are launch-interest observations.",
+      "why_early": "The fresh Apache-2.0 project combines a human guide, agent prompt and audit tooling. Read-only defaults and deterministic parsing are project-described properties, rather than independent guarantees of audit completeness. Continuous monitoring and cross-model auditing are proposed directions, distinct from the current playbook.",
+      "watch_next": "Reproducible audits of disposable developer environments with known configuration issues, measuring missed findings, false alarms and the clarity of proposed fixes.",
+      "id": "story-ab0ee0a8cccb",
+      "number": 4,
+      "category": "Defensive developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/huggingface/open-defense",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/thom_wolf/status/2138717784775225413",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-31T14:23:50-05:00",
+          "observed_at": "2027-01-01T08:00:03.293092+00:00",
+          "url": "https://github.com/huggingface/open-defense",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 220,
+            "comments": 40,
+            "views": 13414,
+            "url": "https://x.com/thom_wolf/status/2138717784775225413"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-01T08:00:03.293092+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Follow a tensor operation into the engine",
+      "script": "John: Back from the break, Raxis rebuilds PyTorch's core to make it easier to study. It's a C-plus-plus-twenty implementation of tensors and automatic differentiation, with Python bindings.\nMara: The project retains techniques such as vectorized kernels and runtime CPU dispatch. A developer who understands tensor operations from Python can follow how an implementation chooses and executes the lower-level work.\nLiam: What would you trace first?\nMara: Use Raxis to inspect gradients from one small forward calculation. Compare the values with PyTorch, then follow the corresponding operation through Raxis. That connects the mathematical operation, the tensor machinery and the backward calculation in a bounded exercise.\nJohn: The project aims at PyTorch-level performance. That remains an ambition. Its immediate appeal is being readable enough to ask why a particular piece exists.\nLiam: For framework learners and systems programmers, that offers a concrete alternative to treating automatic differentiation as a sealed box. Keep the example small enough that you can explain every result.",
+      "why_now": "Raxis's Show HN introduction appeared December 30, 2026 at 14:05:21+00:00. It had 51 points and 2 comments at 2027-01-01T08:00:03.293092+00:00. The repository displayed 68 stars, 5 forks and 443 commits when retrieved January 1 at 08:03:27.581783+00:00.",
+      "why_early": "The newly introduced educational implementation exposes ATen-style tensors and autograd in C++20 with Python bindings. PyTorch-level performance is an aim, not an established result. The description identifies runtime CPU dispatch and vectorized kernels but does not establish broad operator coverage or drop-in compatibility.",
+      "watch_next": "Small examples tracing forward operations and gradients, with numerical checks against PyTorch and documented operator coverage.",
+      "id": "story-8879c066f32c",
+      "number": 5,
+      "category": "Educational AI tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/pgmesa/raxis",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51119028",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-30T14:05:21+00:00",
+          "observed_at": "2027-01-01T08:00:03.293092+00:00",
+          "url": "https://github.com/pgmesa/raxis",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 51,
+            "comments": 2,
+            "url": "https://news.ycombinator.com/item?id=51119028"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-01T08:00:03.293092+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Write code that steers a generator internally",
+      "script": "Mara: Inside the generator, Latent Space Programming gives a language model access to intermediate representations during generation. The Carnegie Mellon project has it write code, run that code, inspect the result and revise. The generator's weights stay fixed.\nLiam: Theta reconstructed weights earlier. Here, what does the program actually change?\nMara: Internal states such as noisy representations and attention patterns while an output is being formed. One demonstration uses sixteen phone photographs of a building entrance to generate a navigable scene with requested interactions. The authors say they used no simulator or three-dimensional reconstruction model.\nJohn: A convincing generated walk could still contain a door that leads somewhere geometrically impossible. Would you use it to train a robot?\nMara: I'd first test a visible constraint in a short clip. Can the program preserve one object's placement while changing another? Retain failed attempts and compare with ordinary prompting. Robotics training is a possible application to evaluate, rather than something the walkthrough settles.\nLiam: And the full paper is still forthcoming.\nMara: Yes. Generative-tool researchers can explore the demonstrated control pattern now. The exciting possibility is a programmable interface inside generation, where a requested change has an inspectable intervention behind it.",
+      "why_now": "Carnegie Mellon's Latent Space Programming project page is dated December 29, 2026. Its December 31 discovery post at 15:39:29-05:00 had 37 likes, 6 replies and 4029 views at 2027-01-01T08:00:03.293092+00:00. This is one observation of early interest.",
+      "why_early": "The project demonstrates programs modifying generative-model internal states while weights remain fixed. Its primary page says the full paper will be released soon. Demonstrations support an experimental control mechanism, while independent reproduction, physical fidelity and downstream robotics benefits remain unresolved.",
+      "watch_next": "The full paper and reproducible experiments comparing requested constraints, generated outputs and failures under matched generation budgets.",
+      "id": "story-0cd1361cec00",
+      "number": 6,
+      "category": "Generative AI experiments",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://latent-space-programming.github.io",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/thehumanoidhub/status/2138736825221230959",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-31T15:39:29-05:00",
+          "observed_at": "2027-01-01T08:00:03.293092+00:00",
+          "url": "https://latent-space-programming.github.io",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 37,
+            "comments": 6,
+            "views": 4029,
+            "url": "https://x.com/thehumanoidhub/status/2138736825221230959"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-01T08:00:03.293092+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give cookie edge cases a clearer specification",
+      "script": "John: On the web plumbing side, cookies have a refreshed specification: RFC ten thousand twenty-five. Daniel Stenberg walks through changes from RFC sixty-two sixty-five, including several details that can make two implementations disagree.\nLiam: Give a web-library maintainer something concrete to check.\nJohn: Cookie names are explicitly case sensitive. Other properties are case insensitive, so different capitalization of HttpOnly should be treated alike. The update also explicitly says nameless cookies shouldn't be sent.\nMara: That becomes a small conformance exercise for an HTTP client or cookie library. Feed it names differing only in case, then vary an attribute's capitalization and inspect what it stores and sends.\nLiam: Anything relevant to application data?\nMara: The article highlights clarification of US-ASCII cookie values. If an application carries UTF-eight or binary data, it needs an encoding. Check the round trip instead of assuming every client accepts the same bytes.\nJohn: The specification also includes the Secure and Host name prefixes that curl has supported since twenty nineteen. So this is a new reference document, with useful clarification around behavior that's partly already deployed.",
+      "why_now": "Daniel Stenberg's account of RFC 10025 is dated January 1, 2027. Its Lobsters submission appeared December 31 at 18:34:36.366-06:00 and had 8 points and 0 comments at 2027-01-01T08:00:03.293092+00:00. The article describes a newly published replacement for RFC 6265.",
+      "why_early": "The fresh specification update documents existing cookie practices and clarifies edge cases. Stenberg explicitly says curl already supported the __Secure- and __Host- prefixes since 2019 and leaves curl's implications from SameSite open. Publication does not establish a simultaneous implementation change across browsers or clients.",
+      "watch_next": "Client and library conformance reports covering cookie-name case, attribute case, nameless cookies and value encoding.",
+      "id": "story-cc03bfafe43d",
+      "number": 7,
+      "category": "Web standards",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/yvvcny/cookies_refreshed_rfc_10025",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-31T18:34:36.366-06:00",
+          "observed_at": "2027-01-01T08:00:03.293092+00:00",
+          "url": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 8,
+            "comments": 0,
+            "url": "https://lobste.rs/s/yvvcny/cookies_refreshed_rfc_10025"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-01T08:00:03.293092+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give a raster rabbit editable ears",
+      "script": "John: And finally, VectorRabbit turns a raster picture into editable SVG shapes in your browser. Its examples include rabbits in hats. Apparently the ears weren't generating enough design decisions.\nMara: You can recolor shapes, organize named groups and edit gradients. The project says processing stays on your device, with no account required. Designers could use VectorRabbit to trace drawings, then open the editable SVGs in their usual design tool.\nLiam: What makes a useful first picture?\nMara: A simple icon or drawing whose shapes you recognize. Export it, change one shape in another editor, and compare the result at a larger size. The site says photographs need many more shapes, making larger files.\nJohn: So start with the rabbit rather than a photograph of every hair on the rabbit.\nLiam: There's a practical bridge here for someone with a small illustration trapped in pixels. See whether the traced shapes are easier to work with than redrawing it.\nMara: And inspect the grouping. A picture becoming editable is most useful when you can actually find the ear you wanted to change.",
+      "why_now": "VectorRabbit's Show HN introduction appeared January 1, 2027 at 01:48:44+00:00. It had 12 points and 1 comment at 2027-01-01T08:00:03.293092+00:00. The primary site supplies an interactive converter and rabbit examples.",
+      "why_early": "The fresh introduction provides browser-local raster tracing with editable shapes, grouping and gradients. The site identifies logos, icons, lettering and drawings as its strongest inputs; photographs require more shapes and larger files. Independent tracing fidelity, export compatibility and performance remain unmeasured.",
+      "watch_next": "Round-trip tests opening exported SVGs in design tools, checking gradients, grouping, visual fidelity and file size.",
+      "id": "story-b1cf36cee41a",
+      "number": 8,
+      "category": "Offbeat browser tools",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://off-by-some.github.io/VectorRabbit",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51141609",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2027-01-01T01:48:44+00:00",
+          "observed_at": "2027-01-01T08:00:03.293092+00:00",
+          "url": "https://off-by-some.github.io/VectorRabbit",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 12,
+            "comments": 1,
+            "url": "https://news.ycombinator.com/item?id=51141609"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-01T08:00:03.293092+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "Liam: Thanks to Intelligrit, this episode's sponsor, for helping us bring these possibilities to your ears. Take a look at intelligrit dot com. More experiments follow."
+  }
+}

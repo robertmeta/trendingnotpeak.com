@@ -1,0 +1,90 @@
+TNP - 2027-01-01
+
+John: I'm John, alongside Mara and our host Liam. This is Trending Not Peak for Friday, January 1. Today, one model with several compute budgets, and a rabbit with editable ears. AI assisted the writing; our voices are synthetic. Explore the stories at trending not peak dot com.
+
+Give one small model several compute budgets
+
+Mara: First up, Dory2.0 lets the same four-billion-parameter model spend more computation on each token. A shared block runs between one and four times. You choose the loop count without loading a larger checkpoint.
+Liam: What does the extra trip through those layers buy?
+Mara: Across thirteen benchmarks, the authors report an average score rising from forty-three point three with one loop to fifty-eight point six with four. They also train the shallower settings to imitate the same model running deeper. The largest improvement from that training comes at one loop.
+John: Four trips still sound like four trips. A small checkpoint can occupy quite a lot of your afternoon.
+Mara: That's the experiment. Four-loop outputs were forty-four percent shorter in their comparison, and their self-speculative decoding reaches up to one point seven-eight times standard four-loop throughput. Neither number tells us the complete waiting time for your task.
+John: Would you choose a loop count for each request? Because a second model deciding how hard the first should think could eat the saving.
+Mara: I'd start with fixed settings. Use Dory2.0 to compare loop settings on a local assistant's recurring tasks. Measure which answers improve enough to justify the wait. Routing can come after we know there's a useful difference.
+Liam: The weights are released in BF16, NVFP4 and GGUF. That gives model builders a concrete way to investigate a compute dial while keeping the underlying checkpoint fixed.
+
+Reach the dialog SSH cannot answer
+
+John: Over at the headless Mac, Strict addresses the moment SSH stops being enough. Xcode wants a dialog answered, Keychain wants attention, or somebody needs to inspect the iOS Simulator. Strict offers screen sharing over your existing Tailscale network.
+Liam: Does that require adopting its whole fleet-management service?
+John: The documented standalone setup needs no Strict account or CI runner. Its native path uses two Apple Silicon Macs running macOS twenty-six or newer. It's an independent product built over Tailscale.
+Mara: A developer maintaining a spare build Mac could use Strict to view dialogs remotely. The implementation combines Apple's ScreenCaptureKit and VideoToolbox. There's also a browser viewer for Linux and Windows, giving a mixed-platform team another path to examine.
+Liam: What's the recovery boundary?
+John: Apple's built-in Screen Sharing reaches the pre-login and FileVault screen after reboot. Strict explicitly gives that advantage to Apple and includes a button to open its client. I'd test an ordinary development interruption, then test how I get back after restarting.
+Mara: That's a useful acceptance check: can the person who owns the build machine finish the awkward graphical step and return to the automated job?
+
+Treat model weights as something a model can learn
+
+Liam: Turning to a different kind of model input, Theta learns from neural-network weights. Weight Space Labs and University of St.Gallen researchers encode those weights into a smaller representation, then decode them back into a working network.
+Mara: They trained on fifty thousand curated models, using about a hundred seventy billion weight tokens. The representation is differentiable, so researchers can adjust a network by moving through that learned space.
+John: Working is doing some work there. How much of the original network survives the round trip?
+Mara: Their ImageNet ResNet-fifty starts at seventy-six point three percent top-one accuracy. Reconstruction gets sixty point four. Ten refinement steps raise it to sixty-seven point four. That's a clear loss, even after recovery.
+Liam: Then where's the useful opening for a researcher?
+Mara: Studying what the representation preserves, and whether moving through it offers useful updates. I'd reconstruct one small network, inspect which examples change, then compare latent refinement with ordinary training under the same compute budget.
+John: The same compute budget matters. Their optimization experiments use fewer updates, but each latent update costs more. Counting steps alone could declare victory while the GPU is still busy.
+Mara: Agreed. Code and checkpoints make that comparison possible. I'm interested in the experiment before the grand prediction about making training obsolete.
+
+Make a developer security audit reviewable
+
+Liam: Back at your own machine, Hugging Face's Open Defense turns a broad security worry into an audit playbook. There's a short guide for the person, and a longer prompt for the coding agent.
+John: What decisions stay with the person? An agent tidying my permissions could make tomorrow rather quiet.
+Mara: The project is read-only by default and finishes with proposed fixes and explanations. Its announced scope includes machines, accounts, agent permissions, the home network and fingerprinting components in installed AI apps. Deterministic parsers handle the checks.
+John: A parser can consistently report the wrong thing. I'd want a finding tied to the setting it actually inspected.
+Mara: Yes. A developer could begin with a disposable environment containing one known configuration problem. Compare the report with that setting, and ask whether the explanation makes the proposed change understandable. I'd rather learn how one finding works before accepting a machine-wide report.
+Liam: There is also an optional active-testing mode using local open-weight models. That's separate from the default audit. The immediately useful path is the human guide followed by a reviewable report about a setup you own.
+John: A security checklist that leaves you understanding your own machine would be a worthwhile result.
+
+Thanks to Intelligrit
+
+Liam: Thanks to Intelligrit, this episode's sponsor, for helping us bring these possibilities to your ears. Take a look at intelligrit dot com. More experiments follow.
+
+Follow a tensor operation into the engine
+
+John: Back from the break, Raxis rebuilds PyTorch's core to make it easier to study. It's a C-plus-plus-twenty implementation of tensors and automatic differentiation, with Python bindings.
+Mara: The project retains techniques such as vectorized kernels and runtime CPU dispatch. A developer who understands tensor operations from Python can follow how an implementation chooses and executes the lower-level work.
+Liam: What would you trace first?
+Mara: Use Raxis to inspect gradients from one small forward calculation. Compare the values with PyTorch, then follow the corresponding operation through Raxis. That connects the mathematical operation, the tensor machinery and the backward calculation in a bounded exercise.
+John: The project aims at PyTorch-level performance. That remains an ambition. Its immediate appeal is being readable enough to ask why a particular piece exists.
+Liam: For framework learners and systems programmers, that offers a concrete alternative to treating automatic differentiation as a sealed box. Keep the example small enough that you can explain every result.
+
+Write code that steers a generator internally
+
+Mara: Inside the generator, Latent Space Programming gives a language model access to intermediate representations during generation. The Carnegie Mellon project has it write code, run that code, inspect the result and revise. The generator's weights stay fixed.
+Liam: Theta reconstructed weights earlier. Here, what does the program actually change?
+Mara: Internal states such as noisy representations and attention patterns while an output is being formed. One demonstration uses sixteen phone photographs of a building entrance to generate a navigable scene with requested interactions. The authors say they used no simulator or three-dimensional reconstruction model.
+John: A convincing generated walk could still contain a door that leads somewhere geometrically impossible. Would you use it to train a robot?
+Mara: I'd first test a visible constraint in a short clip. Can the program preserve one object's placement while changing another? Retain failed attempts and compare with ordinary prompting. Robotics training is a possible application to evaluate, rather than something the walkthrough settles.
+Liam: And the full paper is still forthcoming.
+Mara: Yes. Generative-tool researchers can explore the demonstrated control pattern now. The exciting possibility is a programmable interface inside generation, where a requested change has an inspectable intervention behind it.
+
+Give cookie edge cases a clearer specification
+
+John: On the web plumbing side, cookies have a refreshed specification: RFC ten thousand twenty-five. Daniel Stenberg walks through changes from RFC sixty-two sixty-five, including several details that can make two implementations disagree.
+Liam: Give a web-library maintainer something concrete to check.
+John: Cookie names are explicitly case sensitive. Other properties are case insensitive, so different capitalization of HttpOnly should be treated alike. The update also explicitly says nameless cookies shouldn't be sent.
+Mara: That becomes a small conformance exercise for an HTTP client or cookie library. Feed it names differing only in case, then vary an attribute's capitalization and inspect what it stores and sends.
+Liam: Anything relevant to application data?
+Mara: The article highlights clarification of US-ASCII cookie values. If an application carries UTF-eight or binary data, it needs an encoding. Check the round trip instead of assuming every client accepts the same bytes.
+John: The specification also includes the Secure and Host name prefixes that curl has supported since twenty nineteen. So this is a new reference document, with useful clarification around behavior that's partly already deployed.
+
+Give a raster rabbit editable ears
+
+John: And finally, VectorRabbit turns a raster picture into editable SVG shapes in your browser. Its examples include rabbits in hats. Apparently the ears weren't generating enough design decisions.
+Mara: You can recolor shapes, organize named groups and edit gradients. The project says processing stays on your device, with no account required. Designers could use VectorRabbit to trace drawings, then open the editable SVGs in their usual design tool.
+Liam: What makes a useful first picture?
+Mara: A simple icon or drawing whose shapes you recognize. Export it, change one shape in another editor, and compare the result at a larger size. The site says photographs need many more shapes, making larger files.
+John: So start with the rabbit rather than a photograph of every hair on the rabbit.
+Liam: There's a practical bridge here for someone with a small illustration trapped in pixels. See whether the traced shapes are easier to work with than redrawing it.
+Mara: And inspect the grouping. A picture becoming editable is most useful when you can actually find the ear you wanted to change.
+
+Mara: Explore Strict to view dialogs, Raxis to inspect gradients, and VectorRabbit to trace drawings. The projects and sources are at trending not peak dot com. I'm Mara, with Liam and John. Thanks for listening to Trending Not Peak. See what one small experiment opens up.
