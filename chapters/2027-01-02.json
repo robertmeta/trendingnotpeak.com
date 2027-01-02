@@ -1,0 +1,49 @@
+{
+  "version": "1.2.0",
+  "chapters": [
+    {
+      "startTime": 0.0,
+      "title": "Opening"
+    },
+    {
+      "startTime": 20.894,
+      "title": "Give an RSS reader a reply button"
+    },
+    {
+      "startTime": 99.469,
+      "title": "Test a small model's backprop-free improvement"
+    },
+    {
+      "startTime": 179.695,
+      "title": "Wait for the edit before running remotely"
+    },
+    {
+      "startTime": 242.068,
+      "title": "Inspect what a Supabase public key can reach"
+    },
+    {
+      "startTime": 311.956,
+      "title": "Thanks to Intelligrit"
+    },
+    {
+      "startTime": 324.458,
+      "title": "Give an agent evidence it can test"
+    },
+    {
+      "startTime": 415.157,
+      "title": "Study stable sorting without the usual machinery"
+    },
+    {
+      "startTime": 483.278,
+      "title": "Make a grocery assistant remember each batch"
+    },
+    {
+      "startTime": 563.228,
+      "title": "Fit a pirate adventure onto a Game Boy Advance"
+    },
+    {
+      "startTime": 634.937,
+      "title": "Closing"
+    }
+  ]
+}

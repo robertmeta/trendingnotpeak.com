@@ -1,0 +1,378 @@
+{
+  "date": "2027-01-02",
+  "title": "TNP - 2027-01-02",
+  "intro": "Mara: I'm Mara, with John and our host Liam. This is Trending Not Peak for Saturday, January 2. Today, RSS replies and a remote command that waits for your edits. AI helped write this episode; all three voices are synthetic. Explore the stories at trending not peak dot com.",
+  "outro": "John: Explore Big Wide to reply across feeds, Yonder to run current code remotely, and PineaFresh to track grocery batches. The projects and sources are at trending not peak dot com. I'm John, with Mara and Liam. Thanks for listening to Trending Not Peak. If your next experiment involves a tiny pirate adventure, leave time for playtesting.",
+  "schema_version": 1,
+  "audio": {
+    "url": "https://trendingnotpeak.com/audio/trending-not-peak-2027-01-02-panel-v2.mp3",
+    "duration_seconds": 660.861769,
+    "bytes": 10575810,
+    "embedded_chapters": 11,
+    "sha256": "a60eb53a0f8f390d6fbaddd05310babefb722efdcf3141d5c824f8bac7475db8"
+  },
+  "stories": [
+    {
+      "title": "Give an RSS reader a reply button",
+      "script": "Liam: First up, Big Wide gives RSS a reply button. Read a post, answer it from your feed reader, and keep the conversation connected to independently published sites. Mara, how much of that can somebody actually try?\nMara: Downread already supports following, posting, replying, reacting and notifications. Big Wide extends feeds with profiles, discussions and photo and video cards. There's also a WordPress plugin available for testing. A publisher could use Big Wide to reply across feeds without moving every conversation into a separate social platform.\nJohn: Provided the other person uses the one reader that understands the conversation. A decentralized party can still have one usable front door.\nMara: That's the adoption problem, and the project names it plainly. More readers and podcast apps are missing. My experiment tomorrow would be two small sites exchanging a reply through Downread, checking where the comment appears and whether its author gets notified.\nLiam: Would you start by building another reader?\nMara: I'd start with one interaction against the draft specifications. Feed-reader and CMS developers have something working to compare with. A second implementation would tell us much more about interoperability.\nJohn: Good. Get two front doors opening onto the same conversation. That's a small milestone with rather large possibilities for publishers.",
+      "why_now": "Big Wide's Show HN introduction appeared December 31, 2026 at 16:57:51 UTC. It had 134 points and 40 comments at 2027-01-02T08:00:06.179664+00:00. This is a single observation of early interest, not measured acceleration. The primary page distinguishes working components from missing integrations.",
+      "why_early": "Downread provides a working reader implementation, rssmention supplies comments and reactions, and a WordPress plugin is available for testing. Specifications remain drafts, and the project explicitly needs more supporting readers, podcast apps, CMS plugins and participating sites. Cross-implementation interoperability and operating experience remain unestablished.",
+      "watch_next": "A complete reply-and-notification exchange between independently operated sites, followed by support in a second reader.",
+      "id": "story-9b89124fc576",
+      "number": 1,
+      "category": "Open web tools",
+      "role": "anchor",
+      "sources": [
+        {
+          "url": "https://bigwide.net",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51135410",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2026-12-31T16:57:51+00:00",
+          "observed_at": "2027-01-02T08:00:06.179664+00:00",
+          "url": "https://bigwide.net",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 134,
+            "comments": 40,
+            "url": "https://news.ycombinator.com/item?id=51135410"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-02T08:00:06.179664+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Test a small model's backprop-free improvement",
+      "script": "Mara: Turning to small models, LFM3-1.7B-Zorai is a released derivative of Liquid AI's one-point-seven-billion-parameter base model. Its creator reports post-training it on one RTX thirty-ninety Ti without backpropagation or gradient-based optimizer states.\nJohn: An intriguing training claim. What can someone compare today?\nMara: The two checkpoints. Across the creator's eleven held-out benchmark suites, the composite rises from forty-four point five-one percent to sixty-one point eight-four. The card describes greedy evaluation with identical prompts, harnesses and verifiers.\nLiam: What would make that useful beyond reproducing the score?\nMara: A local-agent developer could give both models an unfamiliar tool workflow and inspect completed tasks. The creator also reports fewer responses getting cut off inside unfinished reasoning. I'd check whether that improvement carries into actual tool exchanges.\nJohn: And separate using the checkpoint from reproducing its training. A model card's account doesn't automatically give you a repeatable post-training recipe.\nMara: Agreed. The reported optimization took about seven point nine hours to reach the peak checkpoint, with at most six point six gibibytes of GPU memory. Those are measurements to reproduce. The immediate opening is testing whether this small derivative finishes a job the base model struggles with.",
+      "why_now": "The creator announced LFM3-1.7B-Zorai December 31, 2026 at 17:57:23-05:00. The post had 85 likes, 9 replies and 3474 views at 2027-01-02T08:00:06.179664+00:00. The January 2 model-card reading documents the derivative, evaluation conditions and reported optimization footprint.",
+      "why_early": "The released derivative offers a concrete comparison with LiquidAI/LFM3-1.7B. Its eleven-suite composite, memory use and optimization time are creator-reported. The card calls the evaluations held out and describes identical prompts, harnesses and verifiers, but independent reproduction, broader task transfer and training-method reproducibility remain unresolved.",
+      "watch_next": "Independent base-versus-derivative evaluations on unfamiliar tool workflows, reporting completion, malformed responses, latency and peak memory.",
+      "id": "story-d78f086ab290",
+      "number": 2,
+      "category": "Local model experiments",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://huggingface.co/mkurman/lfm3-1.7b-zorai",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/mkurman88/status/2138771529513013249",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-31T17:57:23-05:00",
+          "observed_at": "2027-01-02T08:00:06.179664+00:00",
+          "url": "https://huggingface.co/mkurman/lfm3-1.7b-zorai",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 85,
+            "comments": 9,
+            "views": 3474,
+            "url": "https://x.com/mkurman88/status/2138771529513013249"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-02T08:00:06.179664+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Wait for the edit before running remotely",
+      "script": "John: Over on the remote development box, Yonder addresses an irritating little race: you save locally, run a remote test, and discover the test used yesterday's understanding of your file.\nMara: Yonder live-syncs directories over SSH. Its remote command waits for your latest changes to propagate before running. Developers and coding agents can keep editing locally while execution happens on another machine.\nLiam: How would you check that the waiting actually protects the workflow?\nMara: Change a recognizable value and immediately run a remote command that reads it. Repeat with quick successive edits. Use Yonder to run current code remotely, then inspect which version the command actually saw.\nJohn: Include a dropped connection. The happy path is the part synchronization tools tend to enjoy demonstrating.\nLiam: For someone using a remote machine's build environment, that's a focused trial. The useful promise is coordination between saving and executing. One small project can show whether that removes a recurring source of misleading test results.",
+      "why_now": "Yonder's Show HN introduction appeared January 1, 2027 at 17:07:50 UTC. It had 26 points and 3 comments at 2027-01-02T08:00:06.179664+00:00. The repository retrieved January 2 displayed 20 stars, 2 forks and 188 commits. These are discovery observations, not adoption measurements.",
+      "why_early": "The fresh introduction documents real-time directory synchronization over SSH and a command path that waits for the latest changes before remote execution. Independent reconnect behavior, synchronization correctness and performance are not established in the available excerpt.",
+      "watch_next": "A reproducible edit-sync-run trial checking the exact file contents used remotely, including rapid edits and a disconnected connection.",
+      "id": "story-288c287d7a00",
+      "number": 3,
+      "category": "Developer infrastructure",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/calebj0seph/yonder",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51148930",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2027-01-01T17:07:50+00:00",
+          "observed_at": "2027-01-02T08:00:06.179664+00:00",
+          "url": "https://github.com/calebj0seph/yonder",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 26,
+            "comments": 3,
+            "url": "https://news.ycombinator.com/item?id=51148930"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-02T08:00:06.179664+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Inspect what a Supabase public key can reach",
+      "script": "Liam: At the database boundary, Audit Supabase Security asks what a stranger with your public key can actually reach. Daniel Avila's new skill reads a project's configuration and logs through its Supabase MCP connection.\nMara: It examines grants, row-level security policies and privileged functions, alongside authentication protections and suspicious activity. Its report orders proposed fixes and explains what each could break. The documented workflow waits for approval before making changes.\nJohn: What each fix could break is the part I'd read first. Closing a policy hole by preventing every customer from using the application is an admirably complete solution to the wrong problem.\nLiam: How does a small app team evaluate the report?\nMara: Start with a disposable Supabase project containing one known policy mistake. Check whether the report identifies the affected role and table, then compare its explanation with the application's intended access. A useful finding should let the owner understand the permission.\nJohn: And check a legitimate policy too. Otherwise we've only established that the auditor can find the problem we carefully left on the doorstep.",
+      "why_now": "Daniel Avila announced Audit Supabase Security January 1, 2027 at 12:45:59-05:00. The post had 36 likes, 24 replies and 4030 views at 2027-01-02T08:00:06.179664+00:00. The primary listing identifies version 1.0, five files and 43.1 KB.",
+      "why_early": "The new skill documents a Supabase-specific read-only audit through Supabase MCP, including logs, Auth protections, grants, row-level security and privileged functions. This is a distinct workflow from earlier AI Templates contribution checks and Hugging Face's machine-audit playbook. Read-only behavior and finding quality have not been independently validated; the listed security scan does not establish completeness.",
+      "watch_next": "A disposable-project evaluation with known role and policy mistakes, measuring missed findings, false alarms and the accuracy of proposed compatibility impacts.",
+      "id": "story-c39403185807",
+      "number": 4,
+      "category": "Defensive developer tools",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://www.aitmpl.com/component/skills/security/audit-supabase-security",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/dani_avila7/status/2139055548137943134",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2027-01-01T12:45:59-05:00",
+          "observed_at": "2027-01-02T08:00:06.179664+00:00",
+          "url": "https://www.aitmpl.com/component/skills/security/audit-supabase-security",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 36,
+            "comments": 24,
+            "views": 4030,
+            "url": "https://x.com/dani_avila7/status/2139055548137943134"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-02T08:00:06.179664+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Give an agent evidence it can test",
+      "script": "Liam: Back from the break, Armin Ronacher's Agents Don't Hallucinate describes an agent learning an unfamiliar programming language from a compiler binary. The title is provocative. The experiment is more specific: guesses meet executable feedback.\nMara: The agent inspected help, strings and symbols, found embedded standard-library source, and compiled small programs. When syntax guesses failed, it grouped compiler errors and narrowed the possibilities. Ronacher reports preliminary documentation and an example program after about five minutes.\nJohn: That's evidence that errors can be recoverable. It doesn't establish that an agent stops making unsupported claims. And who understands the resulting program after the experiment?\nMara: That's a separate outcome worth measuring. Tool authors could use this pattern to help an agent explore an unfamiliar interface: give it a bounded environment where each guess produces informative feedback.\nJohn: Bert Hubert's new essay worries about exactly the understanding part. His argument is that generating code faster than people study it can leave a team unable to manage its complexity.\nMara: Then add a maintenance round. Have a person use the generated documentation to explain one behavior and change it. Compiler acceptance answers one question. That exercise asks whether useful knowledge reached the maintainer.\nLiam: I'd keep both results. A successful agent experiment can expand what a team attempts, while the handoff determines whether the team can keep working on it.",
+      "why_now": "Armin Ronacher published his account January 1, 2027. Its Lobsters submission at 09:22:21.831-06:00 had 72 points and 47 comments at 2027-01-02T08:00:06.179664+00:00. Bert Hubert's related essay is dated December 31, 2026; its supplied Lobsters observation had 24 points and 29 comments. These are separate discussions, not evidence of a direct exchange between the authors.",
+      "why_early": "Ronacher's firsthand compiler experiment makes tool-feedback-driven learning concrete; Hubert's essay raises a distinct concern about maintainers retaining understanding. Neither is a controlled study of general agent reliability or long-term maintenance. The useful emerging practice is a testable feedback loop with explicit human comprehension checks.",
+      "watch_next": "Repeated unfamiliar-language experiments followed by maintenance tasks, separating successful examples, accurate documentation and a human maintainer's ability to explain the result.",
+      "id": "story-9770fe21b9d3",
+      "number": 5,
+      "category": "AI development methods",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/y8xygr/agents_don_t_hallucinate",
+          "kind": "source"
+        },
+        {
+          "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/wptag8/how_software_development_lost_its_way_how",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2027-01-01T09:22:21.831-06:00",
+          "observed_at": "2027-01-02T08:00:06.179664+00:00",
+          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 72,
+            "comments": 47,
+            "url": "https://lobste.rs/s/y8xygr/agents_don_t_hallucinate"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-02T08:00:06.179664+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        },
+        {
+          "kind": "hacker_news",
+          "published_at": "2027-01-02T07:48:56+00:00",
+          "observed_at": "2027-01-02T08:00:06.179664+00:00",
+          "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 24,
+            "comments": 29,
+            "url": "https://lobste.rs/s/wptag8/how_software_development_lost_its_way_how"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-02T08:00:06.179664+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Study stable sorting without the usual machinery",
+      "script": "John: For a change of scale, Anchorsort offers an understandable approach to stable sorting with worst-case n log n time. Stable means equal items keep their original order. That matters when a previous ordering carries information you want to preserve.\nLiam: What's the new opening for someone studying algorithms?\nMara: The author presents a mergesort-based method intended to fit in fewer than a hundred lines. It avoids some elaborate machinery used by other stable in-place approaches. The article walks through arranging sorted blocks and merging them.\nJohn: There's a storage qualification: the first presentation uses logarithmically many machine words. And the author explicitly hasn't tried to make it fast in practice.\nMara: Which makes it a good learning project. Tag equal values with their original positions, follow the animation, then check that an implementation preserves those positions. Algorithm students get a concrete way to connect stability, merging and memory accounting.\nJohn: A sorting article that tells you understanding is the goal. Refreshingly, your production sorting function can enjoy the afternoon off.",
+      "why_now": "The Anchorsort article is dated December 31, 2026. Its Lobsters submission at 13:55:40.971-06:00 had 23 points and 0 comments at 2027-01-02T08:00:06.179664+00:00. This is one discovery observation.",
+      "why_early": "The author presents a potentially novel stable sorting algorithm with worst-case O(n log n) time, prioritizing understandability over practical speed. The initial presentation uses O(log n) machine words, an explicit qualification to its in-place description. Novelty and practical performance are not independently established.",
+      "watch_next": "Independent correctness and complexity reviews, including duplicate-heavy inputs and explicit accounting of auxiliary storage.",
+      "id": "story-fb76d997eb16",
+      "number": 6,
+      "category": "Algorithms",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://orlp.net/blog/anchorsort",
+          "kind": "source"
+        },
+        {
+          "url": "https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "lobsters",
+          "published_at": "2026-12-31T13:55:40.971-06:00",
+          "observed_at": "2027-01-02T08:00:06.179664+00:00",
+          "url": "https://orlp.net/blog/anchorsort",
+          "metrics": {},
+          "community": {
+            "family": "lobsters",
+            "score": 23,
+            "comments": 0,
+            "url": "https://lobste.rs/s/wxgxpq/anchorsort_simple_stable_place_o_n_log_n"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-02T08:00:06.179664+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Make a grocery assistant remember each batch",
+      "script": "Mara: Into the kitchen, PineaFresh turns a camera and voice interface into a grocery inventory. Show ingredients one at a time, or scan a receipt and review its list. MiniCPM handles the multimodal work in the cloud; SQLite keeps the inventory locally.\nJohn: Identifying a tomato is the pleasant demonstration. Remembering which tomatoes arrived last week is the household argument.\nMara: The project records separate batches. Removing an item defaults to the oldest batch, and a partial removal preserves its original storage time. A prototype builder could use PineaFresh to track grocery batches and study how conversation updates persistent records.\nLiam: What happens when recognition gets something wrong?\nMara: The documented workflow supports cancellation and confirmed reversal of the latest recorded operation. Receipt entry can be reversed as a whole. Single additions and removals are repeated back and wait for explicit confirmation.\nJohn: Continuous scanning behaves differently. The instructions say to move each recorded item away for at least two seconds before presenting the next. That's a habit the person has to learn.\nLiam: Then test the whole loop with two purchases of the same ingredient. Add them, remove part of one batch, correct a mistake and inspect the browser dashboard. That tells an interface developer whether the conversation leaves behind a dependable record.",
+      "why_now": "OpenBMB highlighted PineaFresh December 31, 2026 at 09:01:04-05:00. The post had 27 likes, 1 reply and 1621 views at 2027-01-02T08:00:06.179664+00:00. The repository describes version 1.0.0 as its first public version and reports real-device validation of scanning, receipt entry, inventory queries and recipe synchronization.",
+      "why_early": "The new application combines cloud multimodal interaction with local SQLite inventory and explicit batch operations. This is distinct from previously covered MiniCPM desktop and retail prototypes. Device validation is project-reported, and independent recognition accuracy, duplicate prevention and sustained household use remain unmeasured. Storage-duration reminders are not food-safety determinations.",
+      "watch_next": "A complete add-remove-correct trial using repeated purchases of the same ingredient, receipt retries and dashboard checks.",
+      "id": "story-9e98f6ad3349",
+      "number": 7,
+      "category": "Multimodal AI prototypes",
+      "role": "story",
+      "sources": [
+        {
+          "url": "https://github.com/Jiangzzzzl/PineaFresh",
+          "kind": "source"
+        },
+        {
+          "url": "https://x.com/openbmb/status/2138636558827958570",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "x",
+          "published_at": "2026-12-31T09:01:04-05:00",
+          "observed_at": "2027-01-02T08:00:06.179664+00:00",
+          "url": "https://github.com/Jiangzzzzl/PineaFresh",
+          "metrics": {},
+          "community": {
+            "family": "x",
+            "score": 27,
+            "comments": 1,
+            "views": 1621,
+            "url": "https://x.com/openbmb/status/2138636558827958570"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-02T08:00:06.179664+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fit a pirate adventure onto a Game Boy Advance",
+      "script": "John: And finally, mi1gba presents a way to play your copy of The Secret of Monkey Island on a Game Boy Advance. A perfectly reasonable destination for a pirate: a handheld with considerably fewer buttons than opinions.\nLiam: The development account connects rather neatly with our earlier discussion about understanding generated code.\nMara: The author says the code was entirely AI-generated over two days, about twelve thousand lines, without direct code oversight. Their contribution was product management, interface design, playtesting and knowledge of the game's edge cases and the homebrew ecosystem.\nJohn: That's a candid account of who supplied which knowledge. It also leaves plenty for a playthrough to discover.\nMara: For a homebrew developer, the interesting possibility is testing an unlikely adaptation quickly enough to see whether its interface works. Start with one scene and inspect how the original interactions fit the handheld controls.\nLiam: The repository is the place to explore the implementation and its requirements. A complete adventure is a much larger acceptance test than one successful scene.\nJohn: Fortunately, this one gives somebody a fairly enjoyable reason to keep testing.",
+      "why_now": "mi1gba's Show HN introduction appeared January 1, 2027 at 16:56:17 UTC. It had 25 points and 2 comments at 2027-01-02T08:00:06.179664+00:00. The January 2 repository reading displayed 9 stars, 0 forks and 5 commits.",
+      "why_early": "The fresh homebrew project presents a way to play the user's copy of The Secret of Monkey Island on a Game Boy Advance. The author reports two days of development and approximately 12000 lines generated entirely by AI without direct code oversight. Their reported role included product decisions, interface design and playtesting. Complete compatibility, hardware behavior and code quality are not independently established.",
+      "watch_next": "Independent hardware playthrough reports documenting controls, edge cases and progression failures using a user's own game copy.",
+      "id": "story-af687730c6b4",
+      "number": 8,
+      "category": "Offbeat homebrew",
+      "role": "closer",
+      "sources": [
+        {
+          "url": "https://github.com/iamjackg/mi1gba",
+          "kind": "source"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=51148773",
+          "kind": "source"
+        }
+      ],
+      "observations": [
+        {
+          "kind": "hacker_news",
+          "published_at": "2027-01-01T16:56:17+00:00",
+          "observed_at": "2027-01-02T08:00:06.179664+00:00",
+          "url": "https://github.com/iamjackg/mi1gba",
+          "metrics": {},
+          "community": {
+            "family": "hacker_news",
+            "score": 25,
+            "comments": 2,
+            "url": "https://news.ycombinator.com/item?id=51148773"
+          },
+          "momentum": {
+            "type": "early_community_activity",
+            "observed_at": "2027-01-02T08:00:06.179664+00:00",
+            "caveat": "Single observation of early interest; not measured acceleration"
+          }
+        }
+      ]
+    }
+  ],
+  "interlude": {
+    "after_story": 4,
+    "title": "Thanks to Intelligrit",
+    "script": "Liam: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. Explore intelligrit dot com. After the break, we'll ask what an agent's successful experiment actually teaches us."
+  }
+}

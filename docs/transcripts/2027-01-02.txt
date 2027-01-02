@@ -1,0 +1,86 @@
+TNP - 2027-01-02
+
+Mara: I'm Mara, with John and our host Liam. This is Trending Not Peak for Saturday, January 2. Today, RSS replies and a remote command that waits for your edits. AI helped write this episode; all three voices are synthetic. Explore the stories at trending not peak dot com.
+
+Give an RSS reader a reply button
+
+Liam: First up, Big Wide gives RSS a reply button. Read a post, answer it from your feed reader, and keep the conversation connected to independently published sites. Mara, how much of that can somebody actually try?
+Mara: Downread already supports following, posting, replying, reacting and notifications. Big Wide extends feeds with profiles, discussions and photo and video cards. There's also a WordPress plugin available for testing. A publisher could use Big Wide to reply across feeds without moving every conversation into a separate social platform.
+John: Provided the other person uses the one reader that understands the conversation. A decentralized party can still have one usable front door.
+Mara: That's the adoption problem, and the project names it plainly. More readers and podcast apps are missing. My experiment tomorrow would be two small sites exchanging a reply through Downread, checking where the comment appears and whether its author gets notified.
+Liam: Would you start by building another reader?
+Mara: I'd start with one interaction against the draft specifications. Feed-reader and CMS developers have something working to compare with. A second implementation would tell us much more about interoperability.
+John: Good. Get two front doors opening onto the same conversation. That's a small milestone with rather large possibilities for publishers.
+
+Test a small model's backprop-free improvement
+
+Mara: Turning to small models, LFM3-1.7B-Zorai is a released derivative of Liquid AI's one-point-seven-billion-parameter base model. Its creator reports post-training it on one RTX thirty-ninety Ti without backpropagation or gradient-based optimizer states.
+John: An intriguing training claim. What can someone compare today?
+Mara: The two checkpoints. Across the creator's eleven held-out benchmark suites, the composite rises from forty-four point five-one percent to sixty-one point eight-four. The card describes greedy evaluation with identical prompts, harnesses and verifiers.
+Liam: What would make that useful beyond reproducing the score?
+Mara: A local-agent developer could give both models an unfamiliar tool workflow and inspect completed tasks. The creator also reports fewer responses getting cut off inside unfinished reasoning. I'd check whether that improvement carries into actual tool exchanges.
+John: And separate using the checkpoint from reproducing its training. A model card's account doesn't automatically give you a repeatable post-training recipe.
+Mara: Agreed. The reported optimization took about seven point nine hours to reach the peak checkpoint, with at most six point six gibibytes of GPU memory. Those are measurements to reproduce. The immediate opening is testing whether this small derivative finishes a job the base model struggles with.
+
+Wait for the edit before running remotely
+
+John: Over on the remote development box, Yonder addresses an irritating little race: you save locally, run a remote test, and discover the test used yesterday's understanding of your file.
+Mara: Yonder live-syncs directories over SSH. Its remote command waits for your latest changes to propagate before running. Developers and coding agents can keep editing locally while execution happens on another machine.
+Liam: How would you check that the waiting actually protects the workflow?
+Mara: Change a recognizable value and immediately run a remote command that reads it. Repeat with quick successive edits. Use Yonder to run current code remotely, then inspect which version the command actually saw.
+John: Include a dropped connection. The happy path is the part synchronization tools tend to enjoy demonstrating.
+Liam: For someone using a remote machine's build environment, that's a focused trial. The useful promise is coordination between saving and executing. One small project can show whether that removes a recurring source of misleading test results.
+
+Inspect what a Supabase public key can reach
+
+Liam: At the database boundary, Audit Supabase Security asks what a stranger with your public key can actually reach. Daniel Avila's new skill reads a project's configuration and logs through its Supabase MCP connection.
+Mara: It examines grants, row-level security policies and privileged functions, alongside authentication protections and suspicious activity. Its report orders proposed fixes and explains what each could break. The documented workflow waits for approval before making changes.
+John: What each fix could break is the part I'd read first. Closing a policy hole by preventing every customer from using the application is an admirably complete solution to the wrong problem.
+Liam: How does a small app team evaluate the report?
+Mara: Start with a disposable Supabase project containing one known policy mistake. Check whether the report identifies the affected role and table, then compare its explanation with the application's intended access. A useful finding should let the owner understand the permission.
+John: And check a legitimate policy too. Otherwise we've only established that the auditor can find the problem we carefully left on the doorstep.
+
+Thanks to Intelligrit
+
+Liam: Thanks to Intelligrit, this episode's sponsor, for supporting Trending Not Peak. Explore intelligrit dot com. After the break, we'll ask what an agent's successful experiment actually teaches us.
+
+Give an agent evidence it can test
+
+Liam: Back from the break, Armin Ronacher's Agents Don't Hallucinate describes an agent learning an unfamiliar programming language from a compiler binary. The title is provocative. The experiment is more specific: guesses meet executable feedback.
+Mara: The agent inspected help, strings and symbols, found embedded standard-library source, and compiled small programs. When syntax guesses failed, it grouped compiler errors and narrowed the possibilities. Ronacher reports preliminary documentation and an example program after about five minutes.
+John: That's evidence that errors can be recoverable. It doesn't establish that an agent stops making unsupported claims. And who understands the resulting program after the experiment?
+Mara: That's a separate outcome worth measuring. Tool authors could use this pattern to help an agent explore an unfamiliar interface: give it a bounded environment where each guess produces informative feedback.
+John: Bert Hubert's new essay worries about exactly the understanding part. His argument is that generating code faster than people study it can leave a team unable to manage its complexity.
+Mara: Then add a maintenance round. Have a person use the generated documentation to explain one behavior and change it. Compiler acceptance answers one question. That exercise asks whether useful knowledge reached the maintainer.
+Liam: I'd keep both results. A successful agent experiment can expand what a team attempts, while the handoff determines whether the team can keep working on it.
+
+Study stable sorting without the usual machinery
+
+John: For a change of scale, Anchorsort offers an understandable approach to stable sorting with worst-case n log n time. Stable means equal items keep their original order. That matters when a previous ordering carries information you want to preserve.
+Liam: What's the new opening for someone studying algorithms?
+Mara: The author presents a mergesort-based method intended to fit in fewer than a hundred lines. It avoids some elaborate machinery used by other stable in-place approaches. The article walks through arranging sorted blocks and merging them.
+John: There's a storage qualification: the first presentation uses logarithmically many machine words. And the author explicitly hasn't tried to make it fast in practice.
+Mara: Which makes it a good learning project. Tag equal values with their original positions, follow the animation, then check that an implementation preserves those positions. Algorithm students get a concrete way to connect stability, merging and memory accounting.
+John: A sorting article that tells you understanding is the goal. Refreshingly, your production sorting function can enjoy the afternoon off.
+
+Make a grocery assistant remember each batch
+
+Mara: Into the kitchen, PineaFresh turns a camera and voice interface into a grocery inventory. Show ingredients one at a time, or scan a receipt and review its list. MiniCPM handles the multimodal work in the cloud; SQLite keeps the inventory locally.
+John: Identifying a tomato is the pleasant demonstration. Remembering which tomatoes arrived last week is the household argument.
+Mara: The project records separate batches. Removing an item defaults to the oldest batch, and a partial removal preserves its original storage time. A prototype builder could use PineaFresh to track grocery batches and study how conversation updates persistent records.
+Liam: What happens when recognition gets something wrong?
+Mara: The documented workflow supports cancellation and confirmed reversal of the latest recorded operation. Receipt entry can be reversed as a whole. Single additions and removals are repeated back and wait for explicit confirmation.
+John: Continuous scanning behaves differently. The instructions say to move each recorded item away for at least two seconds before presenting the next. That's a habit the person has to learn.
+Liam: Then test the whole loop with two purchases of the same ingredient. Add them, remove part of one batch, correct a mistake and inspect the browser dashboard. That tells an interface developer whether the conversation leaves behind a dependable record.
+
+Fit a pirate adventure onto a Game Boy Advance
+
+John: And finally, mi1gba presents a way to play your copy of The Secret of Monkey Island on a Game Boy Advance. A perfectly reasonable destination for a pirate: a handheld with considerably fewer buttons than opinions.
+Liam: The development account connects rather neatly with our earlier discussion about understanding generated code.
+Mara: The author says the code was entirely AI-generated over two days, about twelve thousand lines, without direct code oversight. Their contribution was product management, interface design, playtesting and knowledge of the game's edge cases and the homebrew ecosystem.
+John: That's a candid account of who supplied which knowledge. It also leaves plenty for a playthrough to discover.
+Mara: For a homebrew developer, the interesting possibility is testing an unlikely adaptation quickly enough to see whether its interface works. Start with one scene and inspect how the original interactions fit the handheld controls.
+Liam: The repository is the place to explore the implementation and its requirements. A complete adventure is a much larger acceptance test than one successful scene.
+John: Fortunately, this one gives somebody a fairly enjoyable reason to keep testing.
+
+John: Explore Big Wide to reply across feeds, Yonder to run current code remotely, and PineaFresh to track grocery batches. The projects and sources are at trending not peak dot com. I'm John, with Mara and Liam. Thanks for listening to Trending Not Peak. If your next experiment involves a tiny pirate adventure, leave time for playtesting.
